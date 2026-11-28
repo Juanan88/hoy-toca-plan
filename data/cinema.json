@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:07:57+00:00",
+  "updated_at": "2026-11-28T19:06:55+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -79,7 +79,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "17:00",
             "19:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -482,9 +481,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "16:00",
-            "17:00",
-            "18:00",
             "18:30",
             "19:15",
             "20:15",
@@ -1051,16 +1047,6 @@
         },
         {
           "date": "2026-11-28",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:15",
-            "18:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-11-28",
           "cinema": "Yelmo Cines Plaza Mayor",
           "town": "Málaga",
           "times": [
@@ -1294,15 +1280,6 @@
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
       "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
       "showtimes": [
-        {
-          "date": "2026-11-28",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
         {
           "date": "2026-11-29",
           "cinema": "Multicines Rosaleda",
