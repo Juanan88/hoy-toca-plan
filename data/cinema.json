@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T16:12:20+00:00",
+  "updated_at": "2026-11-29T19:32:35+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -69,7 +69,6 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "13:15",
             "15:50",
             "18:20"
           ],
@@ -95,16 +94,6 @@
             "17:55"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-11-29",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "13:15",
-            "16:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2026-11-29",
@@ -419,8 +408,6 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "12:30",
-            "13:10",
             "15:50",
             "16:00",
             "18:30",
@@ -468,14 +455,6 @@
           "cinema": "Yelmo Cines Vialia",
           "town": "Málaga",
           "times": [
-            "12:15",
-            "13:30",
-            "13:45",
-            "14:45",
-            "16:05",
-            "16:30",
-            "17:15",
-            "18:25",
             "18:55",
             "19:40",
             "20:50",
@@ -951,15 +930,6 @@
             "17:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-11-29",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "16:05"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2026-11-29",
