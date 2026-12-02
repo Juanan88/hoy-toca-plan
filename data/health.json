@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-11-28T00:09:19+00:00",
+  "generated_at": "2026-12-02T07:03:26+00:00",
   "level": "attention",
-  "events": 161,
+  "events": 159,
   "sources": 86,
   "catalog_drift": false,
   "last_scan_snapshot": {
-    "events": 161,
+    "events": 159,
     "sources": 86
   },
-  "discoveries_pending": 798,
-  "discoveries_unresolved": 879,
-  "unverified_events": 32,
-  "known_age": 14,
+  "discoveries_pending": 822,
+  "discoveries_unresolved": 892,
+  "unverified_events": 35,
+  "known_age": 13,
   "sources_never_checked": 3,
-  "sources_failed": 12,
+  "sources_failed": 10,
   "source_errors": [
     {
       "name": "Teatro Cervantes y Echegaray",
@@ -36,11 +36,6 @@
       "category": "method_not_allowed"
     },
     {
-      "name": "Ayuntamiento Mijas",
-      "detail": "robots.txt no permite o no pudo comprobarse",
-      "category": "access_restricted"
-    },
-    {
       "name": "Ayuntamiento Torremolinos",
       "detail": "robots.txt no permite o no pudo comprobarse",
       "category": "access_restricted"
@@ -51,12 +46,7 @@
       "category": "server_error"
     },
     {
-      "name": "Laberintus Park · eventos y Halloween",
-      "detail": "robots.txt no permite o no pudo comprobarse",
-      "category": "access_restricted"
-    },
-    {
-      "name": "Mijas · noticias y actividades municipales",
+      "name": "Sala Mirari · magia familiar",
       "detail": "robots.txt no permite o no pudo comprobarse",
       "category": "access_restricted"
     },
@@ -76,52 +66,47 @@
       "category": "access_restricted"
     }
   ],
-  "last_full_scan": "2026-11-26T00:19:34+00:00",
-  "days_since_full_scan": 2.0,
-  "last_radar": "2026-11-28T00:03:51+00:00",
-  "days_since_radar": 0.0,
-  "last_verifier": "2026-11-28T00:07:12+00:00",
-  "days_since_verifier": 0.0,
-  "cases_total": 530,
-  "cases_to_investigate": 27,
-  "cases_high_confidence": 27,
-  "cases_stale_high_confidence": 23,
-  "cases_uninvestigated_high_confidence": 4,
-  "last_case_investigation": "2026-11-28T00:06:13+00:00",
-  "last_broad_scout": "2026-11-28T00:03:51+00:00",
-  "broad_scout_new_leads": 2,
-  "ai_hunt_brief_generated": "2026-11-28T00:08:46+00:00",
+  "last_full_scan": "2026-11-30T19:30:00+00:00",
+  "days_since_full_scan": 1.5,
+  "last_radar": "2026-12-01T01:57:02+00:00",
+  "days_since_radar": 1.2,
+  "last_verifier": "2026-12-01T01:59:37+00:00",
+  "days_since_verifier": 1.2,
+  "cases_total": 483,
+  "cases_to_investigate": 21,
+  "cases_high_confidence": 21,
+  "cases_stale_high_confidence": 21,
+  "cases_uninvestigated_high_confidence": 10,
+  "last_case_investigation": "2026-12-01T01:58:50+00:00",
+  "last_broad_scout": "2026-12-01T01:57:02+00:00",
+  "broad_scout_new_leads": 28,
+  "ai_hunt_brief_generated": "2026-12-01T02:00:43+00:00",
   "ai_hunt_broad_candidates": 22,
-  "ai_independent_published": 43,
-  "ai_case_published": 13,
-  "age_missing": 147,
-  "municipalities_with_events": 21,
+  "ai_independent_published": 42,
+  "ai_case_published": 14,
+  "age_missing": 146,
+  "municipalities_with_events": 16,
   "coverage_by_town": {
-    "Málaga": 89,
-    "Benalmádena": 18,
-    "Vélez-Málaga": 8,
-    "Fuengirola": 7,
+    "Málaga": 93,
+    "Benalmádena": 16,
+    "Fuengirola": 8,
     "Marbella": 7,
-    "Ronda": 5,
+    "Ronda": 6,
+    "Estepona": 5,
+    "Rincón de la Victoria": 4,
     "Nerja": 4,
-    "Campillos": 3,
-    "Rincón de la Victoria": 3,
     "Mijas": 3,
     "Antequera": 3,
-    "Estepona": 2,
-    "Colmenar": 1,
-    "Alhaurín el Grande": 1,
-    "Cártama": 1,
+    "Vélez-Málaga": 3,
+    "Torremolinos": 2,
+    "Álora": 2,
     "Coín": 1,
-    "Cañete la Real": 1,
-    "Yunquera": 1,
-    "Ojén": 1,
-    "Torrox": 1,
-    "Torremolinos": 1
+    "Campillos": 1,
+    "Torrox": 1
   },
   "alerts": [
-    "12 fuentes con error en su última consulta",
+    "10 fuentes con error en su última consulta",
     "3 fuentes aún sin primera revisión",
-    "4 casos de alta confianza llevan más de 48 h sin investigar"
+    "10 casos de alta confianza llevan más de 48 h sin investigar"
   ]
 }
