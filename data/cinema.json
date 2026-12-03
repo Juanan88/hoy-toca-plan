@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T13:49:27+00:00",
+  "updated_at": "2026-12-03T15:01:59+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -289,9 +289,9 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "12:20",
-            "16:10",
-            "18:40"
+            "12:35",
+            "16:45",
+            "18:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
@@ -591,9 +591,8 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "16:15",
-            "18:50",
-            "21:30"
+            "16:55",
+            "18:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
@@ -692,8 +691,7 @@
             "12:30",
             "13:20",
             "16:15",
-            "18:50",
-            "21:30"
+            "18:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
@@ -792,8 +790,7 @@
           "town": "Marbella",
           "times": [
             "16:15",
-            "18:50",
-            "21:30"
+            "18:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
@@ -898,11 +895,10 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "12:15",
-            "13:20",
+            "12:30",
+            "13:15",
             "16:15",
-            "18:50",
-            "21:30"
+            "18:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
@@ -1008,8 +1004,7 @@
           "town": "Marbella",
           "times": [
             "16:15",
-            "18:50",
-            "21:30"
+            "18:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
