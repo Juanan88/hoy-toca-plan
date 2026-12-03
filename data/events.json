@@ -132,7 +132,7 @@
     "status": "publicada_en_fuente",
     "details": "Taller de cerámica infantil con Candeá, impartido por Paula Valencia Escribano: modelado de piezas en barro y decoración. Incluye materiales, cocción y esmaltado; recogida de las piezas aproximadamente un mes después. Se requiere inscripción mediante formulario del organizador.",
     "first_seen": "2026-10-12",
-    "last_checked": "2026-10-15T10:08:25+00:00",
+    "last_checked": "2026-11-30T19:31:07+00:00",
     "origin": "agenda oficial La Térmica contrastada con formulario de inscripción",
     "schedule_unconfirmed": false,
     "occurrences": [
@@ -141,7 +141,10 @@
       "2026-12-12"
     ],
     "secondary_sources": [
-      "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-10-17"
+      "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-10-17",
+      "https://latermicamalaga.com/taller-de-ceramica-infantil-12diciembre/",
+      "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-11-28",
+      "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-12-12"
     ],
     "duration_minutes": 150,
     "address": "avenida de los Guindos, 48",
@@ -191,7 +194,11 @@
     "session_count": 3,
     "age_source_url": "https://latermicamalaga.com/taller-de-ceramica-infantil-28noviembre/",
     "age_quote": "De 10:30 a 13:00 horas | De 6 a 12 años",
-    "schedule_change_pending_review": true
+    "schedule_change_pending_review": true,
+    "aliases": [
+      "EVT-IA-42BE89425A",
+      "EVT-A07E4BFA8279"
+    ]
   },
   {
     "id": "EVT-072291328300",
@@ -667,51 +674,6 @@
     "origin": "json-ld"
   },
   {
-    "id": "EVT-IA-42BE89425A",
-    "title": "Taller de cerámica infantil con Candeá",
-    "start": "2026-11-28",
-    "end": "2026-12-12",
-    "time": "10:30",
-    "town": "Málaga",
-    "venue": "La Térmica",
-    "category": "Otros planes familiares",
-    "age_min": 6,
-    "age_max": 12,
-    "age_label": "6–12 años",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "La Térmica",
-    "source_url": "https://latermicamalaga.com/taller-de-ceramica-infantil-12diciembre/",
-    "secondary_sources": [
-      "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-11-28"
-    ],
-    "details": "Los niños modelan piezas de barro mediante pellizco, plancha y churros, y las decoran con engobes, texturas y sellos. Inscripciones mediante enlace de La Térmica.",
-    "evidence": "La Térmica anuncia el sábado 28 de noviembre de 2026, de 10:30 a 13:00, su taller infantil de cerámica para niños y niñas de 6 a 12 años en Málaga.",
-    "first_seen": "2026-10-28",
-    "last_checked": "2026-11-09T09:17:41+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente",
-    "occurrences": [
-      "2026-11-28",
-      "2026-12-12"
-    ],
-    "interval_kind": "recurring_dates",
-    "schedule_note": "Solo los días concretos indicados.",
-    "duration_minutes": null,
-    "address": "avenida de los Guindos, 48",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-11-28",
-        "quote": "avenida de los Guindos, 48",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "schedule_unconfirmed": false,
-    "schedule_change_pending_review": true
-  },
-  {
     "venue": "La Térmica",
     "town": "Málaga",
     "category": "Talleres y aprendizaje",
@@ -902,76 +864,6 @@
     }
   },
   {
-    "id": "EVT-03C2ADD746F5",
-    "title": "Las luces de La Concepción 2026/ 2027. «Navidad en el Jardín de OZ»",
-    "start": "2026-11-30",
-    "end": "2026-12-02",
-    "time": "18:30",
-    "town": "Málaga",
-    "venue": "J. B. La Concepción",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "Más Málaga",
-    "source_url": "https://mmalaga.es/agenda/luces-navidad-concepcion-malaga/",
-    "status": "publicada_en_fuente",
-    "details": "Navidad en el Jardín de Oz 2026-27 en Málaga: luces, fantasía y naturaleza en La Concepción La Navidad en Málaga vuelve a sumar uno de sus planes más esperados con el regreso de Navidad en el Jardín de Oz, una experiencia inmersiva que transforma el histórico Jardín Botánico-Histórico La Concepción en un recorrido nocturno lleno de luz, música y fantasía. Inspirado en el universo de El maravilloso Mago de Oz, el espectáculo invita a visitantes de",
-    "schedule_unconfirmed": false,
-    "occurrences": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02"
-    ],
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:32:01+00:00",
-    "origin": "json-ld",
-    "secondary_sources": [],
-    "interval_kind": "recurring_dates",
-    "schedule_note": "Solo los días concretos indicados."
-  },
-  {
-    "id": "EVT-68F3CC9254AD",
-    "title": "Navidad en Muelle Uno",
-    "start": "2026-11-30",
-    "end": "2026-12-02",
-    "time": "10:00",
-    "town": "Málaga",
-    "venue": "Muelle Uno",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "Más Málaga",
-    "source_url": "https://mmalaga.es/agenda/zoco-muelleuno-malaga/",
-    "status": "publicada_en_fuente",
-    "details": "El Mercado de Navidad más bonito en Muelle Uno, Puerto de Málaga ✨🎄 La magia navideña vuelve a brillar frente al mar con uno de los planes imprescindibles de estas fechas: el Mercado de Navidad de Muelle Uno, abierto todos los días de 10:00 a 22:00h en el Puerto de Málaga. Pasear por el Mercado de Navidad de Muelle Uno es como entrar en un cuento: encontrarás puestos de moda, complementos artesanales, decoración navideña, juguetes, ideas para reg",
-    "schedule_unconfirmed": false,
-    "occurrences": [
-      "2026-11-30",
-      "2026-12-01",
-      "2026-12-02"
-    ],
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:32:01+00:00",
-    "origin": "json-ld",
-    "secondary_sources": [],
-    "interval_kind": "recurring_dates",
-    "schedule_note": "Solo los días concretos indicados."
-  },
-  {
     "id": "EVT-16C5E612BF5B",
     "title": "AGENDA: Navidad en McArthurGlen Málaga, ludoteca, talleres creativos y visitas de Papá Noel",
     "start": "2026-12-01",
@@ -1072,40 +964,6 @@
     "evidence": "actividad concreta · evento multidía con fechas explícitas · público infantil/familiar · municipio malagueño explícito · corroboración independiente · titular coherente con la pista"
   },
   {
-    "id": "EVT-FA63084D3B96",
-    "title": "AGENDA: Consultoría educativa gratis para niños y adolescentes: gestión del tiempo y productividad en el estudio",
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "time": "17:00",
-    "town": "Málaga",
-    "venue": "Biblioteca Cánovas del Castillo",
-    "category": "Lectura y cuentos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "C. Ollerías, 34",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://ladiversiva.com/actividad/agenda-consultoria-educativa-gratis-para-ninos-y-adolescentes-gestion-del-tiempo-y-productividad-en-el-estudio-2/2026-12-02/",
-        "quote": "C. Ollerías, 34",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "La Diversiva",
-    "source_url": "https://ladiversiva.com/actividad/agenda-consultoria-educativa-gratis-para-ninos-y-adolescentes-gestion-del-tiempo-y-productividad-en-el-estudio-2/2026-12-02/",
-    "status": "publicada_en_fuente",
-    "details": "La Biblioteca Cánovas del Castillo de la Diputación de Málaga organiza sesiones de consultoría educativa gratis durante todo el año 2026 (excepto junio, julio y agosto). A lo largo de cada mes habrá cuatro sesiones de esta actividad, que irán alternando en horario de mañana y de tarde, para adaptarse a todos los usuarios. Descubre más información sobre […]",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:05+00:00",
-    "origin": "json-ld"
-  },
-  {
     "id": "EVT-7DE25FB6CBFF",
     "title": "Encendido escalonado del alumbrado en Mijas",
     "start": "2026-12-02",
@@ -1134,31 +992,6 @@
     "origin": "json-ld"
   },
   {
-    "id": "EVT-IA-1F1C8E4FEE",
-    "title": "Tardes de Biblioteca · Cuentacuentos familiar (diciembre)",
-    "start": "2026-12-02",
-    "end": "2026-12-02",
-    "time": "17:30",
-    "town": "Benalmádena",
-    "venue": "Plaza de la Cruz · junto a Biblioteca Manuel Altolaguirre",
-    "category": "Lectura y cuentos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Benalmádena · Agenda cultural",
-    "source_url": "https://www.benalmadena.es/agenda/A8084/TARDES-DE-BIBLIOTECA.html",
-    "secondary_sources": [],
-    "details": "Cuentacuentos para toda la familia en la plaza de la Cruz, junto a la Biblioteca Manuel Altolaguirre. Acceso hasta completar aforo.",
-    "evidence": "La ficha municipal del 02/12/2026 a las 17:30 anuncia un cuentacuentos en la plaza de la Cruz, junto a la Biblioteca Manuel Altolaguirre, expresamente 'Para toda la familia'.",
-    "first_seen": "2026-10-29",
-    "last_checked": "2026-10-29T09:52:26+00:00",
-    "origin": "Investigación IA independiente, con fuente",
-    "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
-  },
-  {
     "id": "EVT-3C514E068A4B",
     "title": "AGENDA: Navidad 2026 en el Jardín Botánico Histórico La Concepción de Málaga",
     "start": "2026-12-03",
@@ -1179,12 +1012,79 @@
     "source_name": "La Diversiva",
     "source_url": "https://ladiversiva.com/actividad/agenda-navidad-2026-en-el-jardin-botanico-historico-la-concepcion-de-malaga/2026-12-03/",
     "status": "publicada_en_fuente",
-    "details": "Luces, compras, comidas y prisas. La Navidad a veces pasa tan rápido que casi no da tiempo a disfrutarla. Por eso el Jardín Botánico-Histórico La Concepción de Málaga nos invita a bajar el ritmo y vivir estas fiestas de otra manera, más tranquila, más consciente y rodeados de naturaleza. ¿Y qué mejor compañía para hacerlo […]",
+    "details": "Luces, compras, comidas y prisas. La Navidad a veces pasa tan rápido que casi no da tiempo a disfrutarla. Por eso el Jardín Botánico-Histórico La Concepción de Málaga nos invita […]",
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:05+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:50:28+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-AD2936818719",
+    "title": "Las luces de La Concepción 2026/ 2027. «Navidad en el Jardín de OZ»",
+    "start": "2026-12-03",
+    "end": "2026-12-03",
+    "time": "18:30",
+    "town": "Málaga",
+    "venue": "J. B. La Concepción",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/luces-navidad-concepcion-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "Navidad en el Jardín de Oz 2026-27 en Málaga: luces, fantasía y naturaleza en La Concepción La Navidad en Málaga vuelve a sumar uno de sus planes más esperados con el regreso de Navidad en el Jardín de Oz, una experiencia inmersiva que transforma el histórico Jardín Botánico-Histórico La Concepción en un recorrido nocturno lleno de luz, música y fantasía. Inspirado en el universo de El maravilloso Mago de Oz, el espectáculo invita a visitantes de",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:56+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-A3DF78FDC77F",
+    "title": "Navidad en Muelle Uno",
+    "start": "2026-12-03",
+    "end": "2026-12-04",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "Muelle Uno",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/zoco-muelleuno-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "El Mercado de Navidad más bonito en Muelle Uno, Puerto de Málaga ✨🎄 La magia navideña vuelve a brillar frente al mar con uno de los planes imprescindibles de estas fechas: el Mercado de Navidad de Muelle Uno, abierto todos los días de 10:00 a 22:00h en el Puerto de Málaga. Pasear por el Mercado de Navidad de Muelle Uno es como entrar en un cuento: encontrarás puestos de moda, complementos artesanales, decoración navideña, juguetes, ideas para reg",
+    "schedule_unconfirmed": false,
+    "occurrences": [
+      "2026-12-03",
+      "2026-12-04"
+    ],
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:56+00:00",
+    "origin": "json-ld",
+    "secondary_sources": [],
+    "aliases": [
+      "EVT-837210E22B4A"
+    ],
+    "interval_kind": "recurring_dates",
+    "schedule_note": "Solo los días concretos indicados."
   },
   {
     "id": "EVT-540845377F8C",
@@ -1211,7 +1111,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-14",
-    "last_checked": "2026-11-16T11:07:57+00:00",
+    "last_checked": "2026-12-03T07:52:56+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1246,7 +1146,42 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:05+00:00",
+    "last_checked": "2026-12-03T07:50:28+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-A1234294C007",
+    "title": "AGENDA: La navidad llega a Carretera de Cádiz con actividades gratis para todos los públicos",
+    "start": "2026-12-04",
+    "end": "2027-01-03",
+    "time": "00:00",
+    "town": "Málaga",
+    "venue": "Carretera de Cádiz",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Carretera de Cádiz",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://ladiversiva.com/actividad/la-navidad-llega-a-carretera-de-cadiz-con-actividades-gratis-para-todos-los-publicos/",
+        "quote": "Carretera de Cádiz",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "La Diversiva",
+    "source_url": "https://ladiversiva.com/actividad/la-navidad-llega-a-carretera-de-cadiz-con-actividades-gratis-para-todos-los-publicos/",
+    "status": "pendiente",
+    "details": "Carretera de Cádiz se suma a las actividades navideñas con una programación gratis del 4 de diciembre al 3 de enero. En La Diversiva os contamos todo. · Fechas de programación: consultar los días concretos de función.",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:50:28+00:00",
     "origin": "json-ld"
   },
   {
@@ -1280,9 +1215,43 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:05+00:00",
+    "last_checked": "2026-12-03T07:50:28+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-C5935420C105",
+    "title": "AGENDA: Patinaje sobre hielo gratis en Torremolinos",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "Parque de la Bateria",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": "Av. del Carmelo, 29620 Torremolinos, Málaga",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://ladiversiva.com/actividad/agenda-patinaje-sobre-hielo-gratis-en-torremolinos/2026-12-04/",
+        "quote": "Av. del Carmelo, 29620 Torremolinos, Málaga",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "La Diversiva",
+    "source_url": "https://ladiversiva.com/actividad/agenda-patinaje-sobre-hielo-gratis-en-torremolinos/2026-12-04/",
+    "status": "publicada_en_fuente",
+    "details": "Del 4 al 8 de diciembre, el Parque de la Batería acoge una pista de patinaje sobre hielo de acceso gratuito. Abre de 10:00 a 14:00 h y de 17:00 a 21:00 h. La primera hora de cada turno es sin música, para que los peques más sensibles al ruido también puedan patinar tranquilos. Para […]",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:50:28+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-FA8A0AA5FDDD",
@@ -1315,7 +1284,42 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:05+00:00",
+    "last_checked": "2026-12-03T07:50:28+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-7D3C7575D753",
+    "title": "Animación, arte y diseño gráfico para manga, anime y videojuegos. Con EducaGamer",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "17:00",
+    "town": "Málaga",
+    "venue": "La Térmica",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "avenida de los Guindos, 48",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-04",
+        "quote": "avenida de los Guindos, 48",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-04",
+    "status": "publicada_en_fuente",
+    "details": "Infantil en La Térmica, Málaga, el 4 de diciembre a las 17:00.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld"
   },
   {
@@ -1525,7 +1529,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1558,6 +1562,62 @@
     "origin": "json-ld"
   },
   {
+    "id": "EVT-D98E25B1975B",
+    "title": "Tarde de colchonetas navideñas y pintacaras para los más pequeños",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "16:30",
+    "town": "Arriate",
+    "venue": "Arriate",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/tarde-de-colchonetas-navidenas-y-pintacaras-para-los-mas-pequenos-2026-12-04",
+    "status": "publicada_en_fuente",
+    "details": "Actividad infantil con colchonetas navideñas y pintacaras.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-69366B2A6BB2",
+    "title": "Te Invito a Mi Calle. Arroyo de la Miel",
+    "start": "2026-12-04",
+    "end": "2026-12-04",
+    "time": "10:00",
+    "town": "Benalmádena",
+    "venue": "Arroyo de la Miel",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/te-invito-a-mi-calle-benalmadena/",
+    "status": "publicada_en_fuente",
+    "details": "Te Invito a Mi Calle vuelve a Arroyo de la Miel con mercadillos, conciertos y talleres familiares Arroyo de la Miel volverá a llenarse de actividad este otoño con una nueva edición de ‘Te Invito a Mi Calle’, una propuesta que combina cultura, artesanía, música en directo y actividades para todos los públicos en las calles del Centro Comercial Abierto de Benalmádena. La programación se desarrollará entre el 13 de noviembre y el 19 de diciembre, co",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:56+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-F69F1E5B4C20",
     "title": "Aldea de Papá Noel",
     "start": "2026-12-05",
@@ -1585,13 +1645,14 @@
       "2026-12-06"
     ],
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld",
     "secondary_sources": [
       "https://informalaga.es/agenda/aldea-de-papa-noel-2026-12-06"
     ],
     "interval_kind": "recurring_dates",
-    "schedule_note": "Solo los días concretos indicados."
+    "schedule_note": "Solo los días concretos indicados.",
+    "schedule_change_pending_review": true
   },
   {
     "id": "EVT-5D0F8ED17D34",
@@ -1624,7 +1685,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1650,7 +1711,7 @@
     "details": "Espectáculo infantil de canciones, humor, baile y circo musical.",
     "evidence": "Turismo municipal anuncia el 5 de diciembre de 2026 el espectáculo CantaJuego El Payaso Tallarín - Su Gran Circo para familias; la cartelera oficial del Lope de Vega confirma las 17:00.",
     "first_seen": "2026-11-02",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -1731,6 +1792,34 @@
     "last_checked": "2026-11-26T00:21:17+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-91BB31D37BC1",
+    "title": "Fiesta infantil en el Parque Gregorio Sánchez «Chiquito de la Calzada»",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "11:00",
+    "town": "Málaga",
+    "venue": "Parque Gregorio Sánchez «Chiquito de la Calzada»",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/fiesta-infantil-en-el-parque-gregorio-sanchez-chiquito-de-la-calzada-mz01r",
+    "status": "publicada_en_fuente",
+    "details": "Fiesta infantil con casa hinchable de Papá Noel, talleres, nieve artificial, buzón de cartas, photocall y música ambiente.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-5D01087D3553",
@@ -1861,7 +1950,42 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-2AAB53723900",
+    "title": "Programación de videojuegos con Roblox y Unity",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "La Térmica",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "avenida de los Guindos, 48",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/programacion-de-videojuegos-con-roblox-y-unity-2026-12-05",
+        "quote": "avenida de los Guindos, 48",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/programacion-de-videojuegos-con-roblox-y-unity-2026-12-05",
+    "status": "publicada_en_fuente",
+    "details": "Infantil en La Térmica, Málaga, el 5 de diciembre a las 10:00.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld"
   },
   {
@@ -1900,7 +2024,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-09",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1940,7 +2064,36 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-23",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-3B1A1FB29FE4",
+    "title": "Aldea de Papá Noel",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "11:30",
+    "town": "Torremolinos",
+    "venue": "Centro Cultural Pablo Ruiz Picasso",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/aldea-de-papa-noel-2026-12-06",
+    "status": "publicada_en_fuente",
+    "details": "Actividades navideñas para familias en la Aldea de Papá Noel del Centro Cultural Pablo Ruiz Picasso de Torremolinos. Entrada gratuita.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1963,7 +2116,7 @@
     "status": "publicada_en_fuente",
     "details": "Drilo Rock, de La pandilla de Drilo, llega al Teatro Echegaray de Málaga el domingo 6 de diciembre de 2026, a las 18:00. Drilo organiza un gran concierto y llama a toda su pandilla: Guau a la batería, Peligre al bajo, Pom-pom a los teclados, Era a las maracas, Huga al ukelele y Rafa a la trompeta.",
     "first_seen": "2026-10-12",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "schedule_unconfirmed": false,
     "occurrences": null,
@@ -1983,6 +2136,40 @@
         "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
       }
     }
+  },
+  {
+    "id": "EVT-AF461B28D204",
+    "title": "Fiesta infantil en la calle Tres Cruces",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "11:00",
+    "town": "Málaga",
+    "venue": "calle Tres Cruces, calle Tres Cruces",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "calle Tres Cruces, calle Tres Cruces",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/fiesta-infantil-en-la-calle-tres-cruces-wp6a9",
+        "quote": "calle Tres Cruces, calle Tres Cruces",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/fiesta-infantil-en-la-calle-tres-cruces-wp6a9",
+    "status": "publicada_en_fuente",
+    "details": "Fiesta infantil con casa hinchable de Papá Noel, talleres, nieve artificial, buzón de cartas, photocall y música ambiente.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-78BFEA0804",
@@ -2006,7 +2193,7 @@
     "details": "Espectáculo navideño musical en el que los elfos y Papá Noel intentan impedir que el Grinch arruine la Navidad. La descripción oficial confirma público familiar.",
     "evidence": "La ficha oficial de GTM anuncia el domingo 6 de diciembre de 2026 a las 12:30 en Auditorio AM de Málaga y describe expresamente una aventura navideña de elfos, Papá Noel y el Grinch con magia y música para toda la familia.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-12-02T07:06:31+00:00",
+    "last_checked": "2026-12-03T08:00:46+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -2028,6 +2215,35 @@
     },
     "schedule_unconfirmed": false,
     "occurrences": null
+  },
+  {
+    "id": "EVT-F05EF10A5DA9",
+    "title": "Tarde con Nanny especial Navidad en Parada en la Granja",
+    "start": "2026-12-06",
+    "end": "2026-12-06",
+    "time": "14:30",
+    "town": "Rincón de la Victoria",
+    "venue": "Parada en la Granja",
+    "category": "Talleres y aprendizaje",
+    "age_min": 3,
+    "age_max": 6,
+    "age_label": "3–6 años",
+    "price_label": "4 EUR",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/tarde-con-nanny-especial-navidad-en-parada-en-la-granja-2026-12-06",
+    "status": "publicada_en_fuente",
+    "details": "Tarde de juegos navideños, talleres y manualidades para niños de 3 a 6 años.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-29D1BA195EEE",
@@ -2060,7 +2276,36 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-824E19AD6AEF",
+    "title": "Fiesta infantil en La Luz",
+    "start": "2026-12-07",
+    "end": "2026-12-07",
+    "time": "11:00",
+    "town": "Málaga",
+    "venue": "La Luz",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/fiesta-infantil-en-la-luz-mbsxt",
+    "status": "publicada_en_fuente",
+    "details": "Fiesta infantil con casa hinchable de Papá Noel, talleres, nieve artificial, buzón de cartas, photocall y música ambiente.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld"
   },
   {
@@ -2088,8 +2333,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-7FB924EAF650",
@@ -2144,8 +2390,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-DDA55C7245BA",
@@ -2178,8 +2425,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:31:07+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-7CD85406E26E",
@@ -2532,7 +2780,7 @@
     "status": "publicada_en_fuente",
     "details": "El bosque de Coco, de La Buena Compañía, se representa en el Teatro Cánovas de Málaga el sábado 12 de diciembre a las 19:00 y el domingo 13 de diciembre de 2026 a las 12:00. Existe un bosque cuyos árboles se iluminan con la chispa del pensamiento, un lugar mágico donde viven las ideas, los recuerdo",
     "first_seen": "2026-10-12",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "occurrences": [
       "2026-12-12",
@@ -2580,47 +2828,12 @@
     "details": "Musical en directo protagonizado por los personajes Momonsters: canciones, bailes, humor y aventura sobre los talentos personales, la amistad y el trabajo en equipo. Público infantil y familiar.",
     "evidence": "La cartelera oficial GTM fija sábado 12 de diciembre de 2026 a las 17:00 en Auditorio AM, Málaga; la sinopsis presenta un musical interactivo en vivo donde los más pequeños cantan y bailan con Momonsters.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-12-02T07:06:31+00:00",
+    "last_checked": "2026-12-03T08:00:46+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
     "reservation_required": true,
     "reservation_url": "https://gtmmalaga.com/evento/a_56679-momonsters-mi-primer-musical-en-malaga"
-  },
-  {
-    "id": "EVT-A07E4BFA8279",
-    "title": "Taller de cerámica infantil",
-    "start": "2026-12-12",
-    "end": "2026-12-12",
-    "time": "10:30",
-    "town": "Málaga",
-    "venue": "La Térmica",
-    "category": "Talleres y aprendizaje",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "avenida de los Guindos, 48",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-12-12",
-        "quote": "avenida de los Guindos, 48",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/agenda/taller-de-ceramica-infantil-2026-12-12",
-    "status": "publicada_en_fuente",
-    "details": "Infantil en La Térmica, Málaga, el 12 de diciembre a las 10:30.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-23",
-    "last_checked": "2026-11-30T19:31:07+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
   },
   {
     "id": "EVT-IA-3D6EB245F8",
@@ -2816,6 +3029,41 @@
     "status": "publicada_en_fuente"
   },
   {
+    "id": "EVT-1E0B476E428F",
+    "title": "La Bella y La Bestia",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "Por confirmar",
+    "town": "Ronda",
+    "venue": "Por confirmar",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": "https://ayuntamientoronda.es/eventos/la-bella-y-la-bestia/",
+    "field_sources": {
+      "reservation_url": {
+        "source_url": "https://ayuntamientoronda.es/eventos/la-bella-y-la-bestia/",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Ayuntamiento Ronda",
+    "source_url": "https://ayuntamientoronda.es/eventos/la-bella-y-la-bestia/",
+    "status": "publicada_en_fuente",
+    "details": "Un clásico eterno renace sobre el escenario, inspirada en la fábula del siglo XVIII, este espectáculo musical envuelve al público en una puesta en escena mágica, con personajes inolvidables, voces en directo y una selección de las canciones más reconocibles del universo musical. En este espectáculo pequeños y mayores vivirán una experiencia única: una historia para sentir, reír y soñar en familia. Una invitación a mirar con el corazón, porque cua",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:55:16+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
     "id": "EVT-IA-81B75D279E",
     "title": "Pinocha, el musical · La Ratonera Teatro y Dubbi Kids",
     "start": "2026-12-13",
@@ -2839,6 +3087,56 @@
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente"
+  },
+  {
+    "id": "EVT-TXT-31E957112F",
+    "title": "¿NAVIDAD?¿EZO QUE EEEEEEEEH?",
+    "start": "2026-12-13",
+    "end": "2026-12-13",
+    "time": "Por confirmar",
+    "town": "Málaga",
+    "venue": "Por confirmar",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_required": null,
+    "reservation_url": null,
+    "field_sources": {
+      "start": {
+        "source_url": "https://teatromalaga.com/cartelera/navidad-ezo-que-eeeeeeeeh-la-cochera-malaga",
+        "quote": "na obra de teatro infantil que se representa en La Cochera Cabaret (Málaga capital) del 29 de noviembre de 2026 al 13 de diciembre de 2026 (2 funciones) . Entradas Desde 10 € . En ",
+        "evidence": "Fecha futura explícita vinculada al evento."
+      },
+      "town": {
+        "source_url": "https://teatromalaga.com/cartelera/navidad-ezo-que-eeeeeeeeh-la-cochera-malaga",
+        "quote": "Málaga",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
+      },
+      "audience": {
+        "source_url": "https://teatromalaga.com/cartelera/navidad-ezo-que-eeeeeeeeh-la-cochera-malaga",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
+      }
+    },
+    "audience": "Infantil y familiar",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/navidad-ezo-que-eeeeeeeeh-la-cochera-malaga",
+    "status": "publicada_en_fuente",
+    "details": "Venta de entradas: ¿Navidad?¿Ezo Que Eeeeeeeeh?, obra de teatro infantil en La Cochera Cabaret (Málaga), domingo, 29 de noviembre de 2026, 12:00 h. ¿Navidad?…",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "interval_kind": null,
+    "schedule_note": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T08:04:11+00:00",
+    "origin": "evidencia textual automatizada",
+    "confidence_score": 95,
+    "verification_method": "evidencia textual fuerte",
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
   },
   {
     "id": "EVT-IA-A4526C41DD",
@@ -2884,7 +3182,7 @@
     "status": "publicada_en_fuente",
     "details": "Nova. Más allá de la imaginación, de la compañía malagueña Índigo Teatro, se representa en el Teatro Echegaray de Málaga el 15 y 16 de diciembre de 2026 a las 18:00. A Nova le encanta leer, y un día se queda dormida con su libro favorito entre las manos. Al despertar está en el mundo de la imaginac",
     "first_seen": "2026-10-12",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "occurrences": [
       "2026-12-15",
@@ -3048,7 +3346,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-10-27",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3079,28 +3377,47 @@
   },
   {
     "id": "EVT-IA-E762682456",
-    "title": "Taller padres con niños: Especial galletas de Navidad",
+    "title": "Taller padres con niños: Especial galletas de navidad",
     "start": "2026-12-18",
     "end": "2026-12-18",
-    "time": "18:00–20:00",
+    "time": "18:00",
     "town": "Málaga",
-    "venue": "Picofino Málaga · Av. María Victoria Atencia, 17",
-    "category": "Otros planes familiares",
+    "venue": "Picofino Málaga",
+    "category": "Talleres y aprendizaje",
     "age_min": null,
     "age_max": null,
     "age_label": "No indicada",
-    "price_label": "40 €",
-    "audience": "Infantil y familiar",
-    "source_name": "Picofino Escuela Málaga",
-    "source_url": "https://picofinoescuelamalaga.com/talleres-y-cursos/mes/2026-12/",
-    "secondary_sources": [],
-    "details": "Taller conjunto para padres e hijos de preparación y decoración de galletas navideñas.",
+    "price_label": "40 EUR",
+    "audience": "Consultar organizador",
+    "source_name": "Picofino Escuela Málaga · talleres infantiles",
+    "source_url": "https://picofinoescuelamalaga.com/reservas/taller-galletas-navidad-malaga/",
+    "secondary_sources": [
+      "https://picofinoescuelamalaga.com/talleres-y-cursos/mes/2026-12/"
+    ],
+    "details": "Una experiencia para disfrutar juntos, mancharse las manos, reírse y crear unas galletas navideñas preciosas para llevar a casa. Durante el taller, padres e hijos trabajarán en equipo para preparar y decorar sus propias galletas de Navidad, aprendiendo trucos sencillos de repostería y dando rienda suelta a la creatividad. 👩‍🍳 ¿Qué haremos? Prepararemos nuestra masa […]",
     "evidence": "Calendario oficial de Picofino diciembre 2026: viernes 18, 18:00–20:00, «Taller padres con niños: Especial galletas de navidad», 40 €. Descripción específica: padres e hijos prepararán y decorarán galletas navideñas en equipo.",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-07T09:43:24+00:00",
-    "origin": "Investigación IA programada, con fuente",
+    "last_checked": "2026-12-03T07:56:32+00:00",
+    "origin": "json-ld",
     "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "duration_minutes": null,
+    "address": "Av. María Victoria Atencia, 17",
+    "reservation_url": "https://picofinoescuelamalaga.com/reservas/taller-galletas-navidad-malaga/",
+    "field_sources": {
+      "address": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-galletas-navidad-malaga/",
+        "quote": "Av. María Victoria Atencia, 17",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-galletas-navidad-malaga/",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "schedule_unconfirmed": false,
+    "occurrences": null
   },
   {
     "id": "EVT-5E36CB506FDD",
@@ -3138,7 +3455,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-10-19",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3294,7 +3611,7 @@
       "2026-12-20"
     ],
     "first_seen": "2026-10-13",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "schedule_note": "Dos funciones: sábado 19 de diciembre a las 19:00 y domingo 20 a las 12:00.",
     "schedule_verification": "oficial Junta de Andalucía",
@@ -3341,6 +3658,45 @@
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente"
+  },
+  {
+    "id": "EVT-EEA26DE87BC0",
+    "title": "Taller Especial de Canapés",
+    "start": "2026-12-19",
+    "end": "2026-12-19",
+    "time": "18:00",
+    "town": "Málaga",
+    "venue": "Picofino Málaga",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "55 EUR",
+    "duration_minutes": null,
+    "address": "Av. María Victoria Atencia, 17",
+    "reservation_url": "https://picofinoescuelamalaga.com/reservas/taller-canapes-malaga/",
+    "field_sources": {
+      "address": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-canapes-malaga/",
+        "quote": "Av. María Victoria Atencia, 17",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-canapes-malaga/",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Picofino Escuela Málaga · talleres infantiles",
+    "source_url": "https://picofinoescuelamalaga.com/reservas/taller-canapes-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "¿Quieres sorprender estas Navidades con aperitivos originales, vistosos y deliciosos? En Picofino te proponemos un taller muy especial para aprender a preparar canapés y pequeños bocados que convertirán cualquier celebración en una ocasión especial. Aprenderemos diferentes técnicas de elaboración y presentación para crear una selección de aperitivos artesanos, cuidando tanto el sabor como los detalles. […]",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-03T07:56:32+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-D5044E123E",
@@ -3561,7 +3917,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3649,7 +4005,7 @@
     "details": "El fantástico viaje de Jonás el espermatozoide, de El Espejo Negro, se representa en el Teatro Echegaray de Málaga el 21 y 22 de diciembre de 2026 a las 18:00. Jonás es un espermatozoide diminuto y perezoso que no tiene ninguna intención de participar en la gran carrera de la fecundación: prefiere",
     "evidence": "La programación oficial del Teatro Echegaray incluye esta obra de títeres en teatro infantil los días 21 y 22 de diciembre de 2026 a las 18:00. La sinopsis narra la aventura de Jonás en busca del óvulo; la Red Aragonesa de Espacios Escénicos clasifica la obra para público infantil de 3 a 6 años.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -3729,25 +4085,42 @@
     "title": "Navidad en la cocina para niños",
     "start": "2026-12-24",
     "end": "2026-12-24",
-    "time": "11:00–13:00",
+    "time": "11:00",
     "town": "Málaga",
-    "venue": "Picofino Málaga · Av. María Victoria Atencia, 17",
-    "category": "Otros planes familiares",
+    "venue": "Picofino Málaga",
+    "category": "Talleres y aprendizaje",
     "age_min": null,
     "age_max": null,
     "age_label": "No indicada",
-    "price_label": "30 €",
-    "audience": "Infantil y familiar",
-    "source_name": "Picofino Escuela Málaga",
+    "price_label": "30 EUR",
+    "audience": "Consultar organizador",
+    "source_name": "Picofino Escuela Málaga · talleres infantiles",
     "source_url": "https://picofinoescuelamalaga.com/reservas/taller-navidad-ninos-malaga/",
     "secondary_sources": [],
-    "details": "Taller infantil de cocina navideña: elaboración y decoración de recetas en Picofino.",
+    "details": "La Navidad también se cocina… ¡y los peques tienen mucho que decir! En este taller especial de Navidad, los niños se convertirán en pequeños chefs para disfrutar de una experiencia llena de cocina, creatividad y espíritu navideño. Aprenderán, cocinarán, decorarán y, sobre todo, se lo pasarán en grande entre harinas, sabores y mucha magia navideña. […]",
     "evidence": "Ficha oficial de Picofino «Navidad en la cocina para niños»: 24 diciembre 2026, 11:00–13:00, 30 €, recinto Picofino Málaga. Los niños cocinarán, decorarán y aprenderán recetas navideñas.",
     "first_seen": "2026-11-07",
-    "last_checked": "2026-11-07T09:43:24+00:00",
-    "origin": "Investigación IA programada, con fuente",
+    "last_checked": "2026-12-03T07:56:32+00:00",
+    "origin": "json-ld",
     "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "duration_minutes": null,
+    "address": "Av. María Victoria Atencia, 17",
+    "reservation_url": "https://picofinoescuelamalaga.com/reservas/taller-navidad-ninos-malaga/",
+    "field_sources": {
+      "address": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-navidad-ninos-malaga/",
+        "quote": "Av. María Victoria Atencia, 17",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/taller-navidad-ninos-malaga/",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "schedule_unconfirmed": false,
+    "occurrences": null
   },
   {
     "id": "EVT-IA-F34481B8D2",
@@ -3771,7 +4144,7 @@
     "details": "CantaJuego presenta El Payaso Tallarín en el Auditorio Felipe VI de Estepona el sábado 26 de diciembre de 2026, con pases a las 16:30 y a las 18:30. El Payaso Tallarín y su troupe descubren que no hace falta una carpa gigante para montar un gran circo: en el suyo, pequeño, caben la amistad, el resp",
     "evidence": "La cartelera oficial del Teatro Felipe VI confirma el 26 de diciembre de 2026 dos funciones a las 16:30 y 18:30 de CantaJuego presenta El Payaso Tallarín. La sinopsis describe un espectáculo musical con payasos, Coco y Pepe, canciones, juegos y valores infantiles.",
     "first_seen": "2026-11-01",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -3854,8 +4227,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:59+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:51:53+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-70692E7AD2",
@@ -3984,7 +4358,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4113,7 +4487,7 @@
     "details": "Yo quiero ser…, el nuevo espectáculo de CantaJuego, llega al Teatro Cervantes de Málaga el sábado 26 de diciembre de 2026, con funciones a las 16:30 y a las 19:00. Coco, Pepe y Buby invitan a los niños a jugar a lo que quieren ser de mayores: jardinero, astronauta, médico, profesor… o más fuerte, m",
     "evidence": "El Teatro Cervantes anuncia para el sábado 26 de diciembre de 2026 dos sesiones a las 16:30 y 19:00. La sinopsis de CantaJuego describe canciones, bailes y juegos interactivos con Coco, Pepe y Buby para disfrutar en familia.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -4171,7 +4545,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-26",
-    "last_checked": "2026-11-26T00:27:23+00:00",
+    "last_checked": "2026-12-03T07:58:47+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4211,8 +4585,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:59+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:51:53+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-6BF9A16FBC",
@@ -4237,37 +4612,6 @@
     "last_checked": "2026-10-30T09:55:49+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
-  },
-  {
-    "id": "EVT-IA-3A1669DDBD",
-    "occurrences": [
-      "2026-12-28",
-      "2026-12-29",
-      "2026-12-30",
-      "2026-12-31"
-    ],
-    "title": "Campamento de cocina navideña para niños (28–31 diciembre)",
-    "start": "2026-12-28",
-    "end": "2026-12-31",
-    "time": "09:00–13:00",
-    "town": "Málaga",
-    "venue": "Picofino Málaga · Av. María Victoria Atencia, 17",
-    "category": "Otros planes familiares",
-    "age_min": 6,
-    "age_max": 13,
-    "age_label": "6–13 años",
-    "price_label": "85 € (oferta anunciada)",
-    "audience": "Infantil y familiar",
-    "source_name": "Picofino Escuela Málaga",
-    "source_url": "https://picofinoescuelamalaga.com/reservas/campamento-navidad-ninos-reposteria-cocina/",
-    "secondary_sources": [],
-    "details": "Campamento de cocina y repostería navideña con galletas de jengibre, trufas, cupcakes y manualidades culinarias. Materiales incluidos.",
-    "evidence": "Ficha oficial Picofino: «Campamento/Taller para niños en Navidad (SEMANA DEL 28 AL 31 DE DICIEMBRE)», del 28 diciembre 2026 09:00 al 31 diciembre 13:00, edad recomendada 6 a 13 años, precio mostrado 100 € tachado y 85 € vigente. Cocina y repostería infantil.",
-    "first_seen": "2026-11-07",
-    "last_checked": "2026-11-07T09:43:24+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
     "status": "publicada_en_fuente"
   },
   {
@@ -4298,6 +4642,53 @@
     "status": "publicada_en_fuente",
     "interval_kind": "continuous_days",
     "schedule_unconfirmed": false
+  },
+  {
+    "id": "EVT-IA-3A1669DDBD",
+    "occurrences": [
+      "2026-12-28",
+      "2026-12-29",
+      "2026-12-30",
+      "2026-12-31"
+    ],
+    "title": "Campamento/Taller para niños en Navidad ( SEMANA DEL 28 AL 31 DE DICIEMBRE)",
+    "start": "2026-12-28",
+    "end": "2026-12-31",
+    "time": "09:00",
+    "town": "Málaga",
+    "venue": "Picofino Málaga",
+    "category": "Talleres y aprendizaje",
+    "age_min": 6,
+    "age_max": 13,
+    "age_label": "6–13 años",
+    "price_label": "100 EUR",
+    "audience": "Consultar organizador",
+    "source_name": "Picofino Escuela Málaga · talleres infantiles",
+    "source_url": "https://picofinoescuelamalaga.com/reservas/campamento-navidad-ninos-reposteria-cocina/",
+    "secondary_sources": [],
+    "details": "¡Inscripciones abiertas!Llega nuestro Campamento Taller de Cocina Navideña para Niños, un lugar donde los pequeños chefs podrán vivir la magia de la Navidad mientras preparan deliciosas recetas.Aprenderán paso a paso a cocinar, decorar y crear postres navideños, todo en un ambiente seguro, divertido y lleno de sabor. ¡Cupos limitados! Campamento Taller de Cocina Navideña para […]",
+    "evidence": "Ficha oficial Picofino: «Campamento/Taller para niños en Navidad (SEMANA DEL 28 AL 31 DE DICIEMBRE)», del 28 diciembre 2026 09:00 al 31 diciembre 13:00, edad recomendada 6 a 13 años, precio mostrado 100 € tachado y 85 € vigente. Cocina y repostería infantil.",
+    "first_seen": "2026-11-07",
+    "last_checked": "2026-12-03T07:56:32+00:00",
+    "origin": "json-ld",
+    "discovery_channel": "ai_case",
+    "status": "publicada_en_fuente",
+    "duration_minutes": null,
+    "address": "Av. María Victoria Atencia, 17",
+    "reservation_url": "https://picofinoescuelamalaga.com/reservas/campamento-navidad-ninos-reposteria-cocina/",
+    "field_sources": {
+      "address": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/campamento-navidad-ninos-reposteria-cocina/",
+        "quote": "Av. María Victoria Atencia, 17",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://picofinoescuelamalaga.com/reservas/campamento-navidad-ninos-reposteria-cocina/",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "schedule_unconfirmed": true
   },
   {
     "id": "EVT-IA-3D9CECBF4B",
@@ -4486,8 +4877,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:59+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:51:53+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-B52F845312",
@@ -4625,7 +5017,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-16",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4777,7 +5169,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-19",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4870,8 +5262,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:59+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:51:53+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-C6703C1875D3",
@@ -4909,7 +5302,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-23",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4949,39 +5342,28 @@
     "time": "17:00 y 20:00",
     "town": "Nerja",
     "venue": "Centro Cultural Villa de Nerja",
-    "category": "Otros planes familiares",
+    "category": "Teatro y espectáculos",
     "age_min": null,
     "age_max": null,
     "age_label": "No indicada",
-    "price_label": "Por confirmar",
+    "price_label": "12 EUR",
     "audience": "Infantil y familiar",
     "source_name": "TakaTicket · agenda cultural",
     "source_url": "https://takaticket.es/evento/la-magia-de-las-guerreras-kpop",
     "secondary_sources": [
-      "https://cronicasdelaaxarquia.com/agenda/magia-guerreras-kpop"
+      "https://cronicasdelaaxarquia.com/agenda/magia-guerreras-kpop",
+      "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja"
     ],
-    "details": "Espectáculo familiar de temática K-pop con dos pases confirmados.",
+    "details": "Espectáculo familiar de temática K-pop con dos pases confirmados. Entradas a 12 €. La magia de las guerreras kpop llega al Centro Cultural Villa de Nerja el lunes 4 de enero de 2027, con pases a las 17:00 y a las 20:00. Un espectáculo familiar para las vísperas de Reyes. Entradas a 12 €.",
     "evidence": "TakaTicket confirma 4 de enero de 2027 a las 17:00 en Centro Cultural Villa de Nerja como espectáculo familiar; Crónicas de la Axarquía confirma fecha, recinto, público y dos funciones a las 17:00 y 20:00.",
     "first_seen": "2026-11-02",
-    "last_checked": "2026-11-02T09:32:28+00:00",
+    "last_checked": "2026-11-23T10:10:16+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
-  },
-  {
-    "id": "EVT-2B187A4B7CE4",
-    "title": "La magia de las guerreras kpop",
-    "start": "2027-01-04",
-    "end": "2027-01-04",
-    "time": "17:00",
-    "town": "Nerja",
-    "venue": "Centro Cultural Villa de Nerja",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "12 EUR",
-    "duration_minutes": null,
+    "status": "publicada_en_fuente",
+    "aliases": [
+      "EVT-2B187A4B7CE4"
+    ],
     "address": "Calle Granada, 45, Nerja",
     "reservation_url": "https://cultura.nerja.es/",
     "field_sources": {
@@ -4996,16 +5378,7 @@
         "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
       }
     },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja",
-    "status": "publicada_en_fuente",
-    "details": "La magia de las guerreras kpop llega al Centro Cultural Villa de Nerja el lunes 4 de enero de 2027, con pases a las 17:00 y a las 20:00. Un espectáculo familiar para las vísperas de Reyes. Entradas a 12 €. Las entradas se compran en la taquilla del centro, de lunes a viernes de 11:00 a 14:00 y dos",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-23",
-    "last_checked": "2026-11-23T10:10:16+00:00",
-    "origin": "json-ld"
+    "schedule_unconfirmed": false
   },
   {
     "id": "EVT-494BE740C29E",
@@ -5043,8 +5416,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-11-30T19:30:59+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-03T07:51:53+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-8DE67CFD68",
@@ -5118,7 +5492,7 @@
     "details": "Viaje a Oz. El musical, de Trencadís Produccions, llega al Teatro Cervantes de Málaga el 4 de enero a las 17:00 y el 5 de enero de 2027 a las 12:00. A Dora le encanta dibujar espantapájaros, castillos hechos con latas o leones de peluche. El día que llega una profesora nueva, un tornado obliga a to",
     "evidence": "La ficha oficial del Teatro Cervantes confirma funciones lunes 4 de enero de 2027 a las 17:00 y martes 5 de enero a las 12:00, en Málaga. Describe un teatro musical para todos los públicos, premiado como musical infantil/familiar.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-11-30T19:30:59+00:00",
+    "last_checked": "2026-12-03T07:51:53+00:00",
     "origin": "json-ld",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",

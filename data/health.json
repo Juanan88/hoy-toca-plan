@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-02T10:47:34+00:00",
+  "generated_at": "2026-12-03T08:06:21+00:00",
   "level": "attention",
-  "events": 169,
+  "events": 178,
   "sources": 86,
   "catalog_drift": false,
   "last_scan_snapshot": {
-    "events": 169,
+    "events": 178,
     "sources": 86
   },
-  "discoveries_pending": 802,
-  "discoveries_unresolved": 888,
-  "unverified_events": 36,
+  "discoveries_pending": 772,
+  "discoveries_unresolved": 869,
+  "unverified_events": 37,
   "known_age": 13,
   "sources_never_checked": 3,
-  "sources_failed": 10,
+  "sources_failed": 9,
   "source_errors": [
     {
       "name": "Teatro Cervantes y Echegaray",
@@ -32,8 +32,8 @@
     },
     {
       "name": "Turismo Costa del Sol",
-      "detail": "405 Client Error: Not Allowed for url: https://www.visitacostadelsol.com/",
-      "category": "method_not_allowed"
+      "detail": "robots.txt no permite o no pudo comprobarse",
+      "category": "access_restricted"
     },
     {
       "name": "Ayuntamiento Torremolinos",
@@ -42,11 +42,6 @@
     },
     {
       "name": "Ayuntamiento Vélez-Málaga",
-      "detail": "503 Server Error: Service Unavailable for url: https://www.velezmalaga.es/",
-      "category": "server_error"
-    },
-    {
-      "name": "Sala Mirari · magia familiar",
       "detail": "robots.txt no permite o no pudo comprobarse",
       "category": "access_restricted"
     },
@@ -66,46 +61,47 @@
       "category": "access_restricted"
     }
   ],
-  "last_full_scan": "2026-11-30T19:30:00+00:00",
-  "days_since_full_scan": 1.6,
-  "last_radar": "2026-12-02T07:07:44+00:00",
-  "days_since_radar": 0.2,
-  "last_verifier": "2026-12-02T07:10:23+00:00",
-  "days_since_verifier": 0.2,
-  "cases_total": 478,
-  "cases_to_investigate": 26,
-  "cases_high_confidence": 26,
-  "cases_stale_high_confidence": 21,
+  "last_full_scan": "2026-12-03T07:50:21+00:00",
+  "days_since_full_scan": 0.0,
+  "last_radar": "2026-12-03T08:01:47+00:00",
+  "days_since_radar": 0.0,
+  "last_verifier": "2026-12-03T08:04:41+00:00",
+  "days_since_verifier": 0.0,
+  "cases_total": 481,
+  "cases_to_investigate": 29,
+  "cases_high_confidence": 29,
+  "cases_stale_high_confidence": 19,
   "cases_uninvestigated_high_confidence": 4,
-  "last_case_investigation": "2026-12-02T07:09:30+00:00",
-  "last_broad_scout": "2026-12-02T07:07:44+00:00",
-  "broad_scout_new_leads": 9,
-  "ai_hunt_brief_generated": "2026-12-02T07:11:22+00:00",
+  "last_case_investigation": "2026-12-03T08:03:52+00:00",
+  "last_broad_scout": "2026-12-03T08:01:47+00:00",
+  "broad_scout_new_leads": 5,
+  "ai_hunt_brief_generated": "2026-12-03T08:05:57+00:00",
   "ai_hunt_broad_candidates": 22,
-  "ai_independent_published": 47,
-  "ai_case_published": 19,
-  "age_missing": 156,
-  "municipalities_with_events": 16,
+  "ai_independent_published": 46,
+  "ai_case_published": 18,
+  "age_missing": 165,
+  "municipalities_with_events": 17,
   "coverage_by_town": {
-    "Málaga": 93,
+    "Málaga": 99,
     "Benalmádena": 16,
     "Fuengirola": 11,
     "Marbella": 11,
     "Estepona": 7,
-    "Ronda": 6,
+    "Ronda": 7,
+    "Rincón de la Victoria": 5,
     "Vélez-Málaga": 4,
-    "Rincón de la Victoria": 4,
-    "Nerja": 4,
     "Mijas": 3,
     "Antequera": 3,
-    "Torremolinos": 2,
+    "Torremolinos": 3,
+    "Nerja": 3,
     "Álora": 2,
     "Coín": 1,
+    "Arriate": 1,
     "Campillos": 1,
     "Torrox": 1
   },
   "alerts": [
-    "10 fuentes con error en su última consulta",
+    "9 fuentes con error en su última consulta",
     "3 fuentes aún sin primera revisión",
     "4 casos de alta confianza llevan más de 48 h sin investigar"
   ]
