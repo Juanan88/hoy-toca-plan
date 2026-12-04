@@ -992,64 +992,6 @@
     "origin": "json-ld"
   },
   {
-    "id": "EVT-3C514E068A4B",
-    "title": "AGENDA: Navidad 2026 en el Jardín Botánico Histórico La Concepción de Málaga",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "time": "08:00",
-    "town": "Málaga",
-    "venue": "Jardín Botánico Histórico La Concepción de Málaga",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "La Diversiva",
-    "source_url": "https://ladiversiva.com/actividad/agenda-navidad-2026-en-el-jardin-botanico-historico-la-concepcion-de-malaga/2026-12-03/",
-    "status": "publicada_en_fuente",
-    "details": "Luces, compras, comidas y prisas. La Navidad a veces pasa tan rápido que casi no da tiempo a disfrutarla. Por eso el Jardín Botánico-Histórico La Concepción de Málaga nos invita […]",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-12-03T07:50:28+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
-    "id": "EVT-AD2936818719",
-    "title": "Las luces de La Concepción 2026/ 2027. «Navidad en el Jardín de OZ»",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "time": "18:30",
-    "town": "Málaga",
-    "venue": "J. B. La Concepción",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "Más Málaga",
-    "source_url": "https://mmalaga.es/agenda/luces-navidad-concepcion-malaga/",
-    "status": "publicada_en_fuente",
-    "details": "Navidad en el Jardín de Oz 2026-27 en Málaga: luces, fantasía y naturaleza en La Concepción La Navidad en Málaga vuelve a sumar uno de sus planes más esperados con el regreso de Navidad en el Jardín de Oz, una experiencia inmersiva que transforma el histórico Jardín Botánico-Histórico La Concepción en un recorrido nocturno lleno de luz, música y fantasía. Inspirado en el universo de El maravilloso Mago de Oz, el espectáculo invita a visitantes de",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-03",
-    "last_checked": "2026-12-03T07:52:56+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
     "id": "EVT-A3DF78FDC77F",
     "title": "Navidad en Muelle Uno",
     "start": "2026-12-03",
@@ -1085,35 +1027,6 @@
     ],
     "interval_kind": "recurring_dates",
     "schedule_note": "Solo los días concretos indicados."
-  },
-  {
-    "id": "EVT-540845377F8C",
-    "title": "Teatro, música y planes para toda la familia: así será la Navidad en el Cervantes y el Echegaray",
-    "start": "2026-12-03",
-    "end": "2026-12-03",
-    "time": "21:00",
-    "town": "Málaga",
-    "venue": "Teatro Cervantes",
-    "category": "Fiestas y eventos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "Más Málaga",
-    "source_url": "https://mmalaga.es/agenda/navidad-teatro-cervantes-y-echegaray-malaga/",
-    "status": "publicada_en_fuente",
-    "details": "La programación de Navidad del Teatro Cervantes y el Teatro Echegaray vuelve a situar a Málaga como uno de los grandes referentes culturales del sur de España durante las fiestas. A lo largo de diciembre y enero, ambos espacios reúnen conciertos, teatro, danza, musicales y espectáculos familiares que permiten disfrutar de la Navidad más allá de las tradicionales actividades al aire libre. ¿Por qué merece la pena asistir? Esta selección de propues",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-14",
-    "last_checked": "2026-12-03T07:52:56+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
   },
   {
     "id": "EVT-223E2E282D21",
@@ -1320,7 +1233,10 @@
     "occurrences": null,
     "first_seen": "2026-12-03",
     "last_checked": "2026-12-03T07:52:01+00:00",
-    "origin": "json-ld"
+    "origin": "json-ld",
+    "secondary_sources": [
+      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-04"
+    ]
   },
   {
     "id": "EVT-206153969E7F",
@@ -1587,7 +1503,10 @@
     "occurrences": null,
     "first_seen": "2026-12-03",
     "last_checked": "2026-12-03T07:52:01+00:00",
-    "origin": "json-ld"
+    "origin": "json-ld",
+    "secondary_sources": [
+      "https://informalaga.es/agenda/tarde-de-colchonetas-navidenas-y-pintacaras-para-los-mas-pequenos-2026-12-04"
+    ]
   },
   {
     "id": "EVT-69366B2A6BB2",
@@ -1648,11 +1567,46 @@
     "last_checked": "2026-12-03T07:52:01+00:00",
     "origin": "json-ld",
     "secondary_sources": [
-      "https://informalaga.es/agenda/aldea-de-papa-noel-2026-12-06"
+      "https://informalaga.es/agenda/aldea-de-papa-noel-2026-12-06",
+      "https://informalaga.es/agenda/aldea-de-papa-noel-2026-12-05"
     ],
     "interval_kind": "recurring_dates",
     "schedule_note": "Solo los días concretos indicados.",
     "schedule_change_pending_review": true
+  },
+  {
+    "id": "EVT-D9E2D28DB86B",
+    "title": "Bailajuegos infantiles en la plaza Al-Ándalus",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "13:00",
+    "town": "Rincón de la Victoria",
+    "venue": "Plaza Al-Ándalus",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Plaza Al-Ándalus",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/bailajuegos-infantiles-en-la-plaza-al-andalus-1r7ij",
+        "quote": "Plaza Al-Ándalus",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/bailajuegos-infantiles-en-la-plaza-al-andalus-1r7ij",
+    "status": "publicada_en_fuente",
+    "details": "Bailes y juegos para los niños junto al Mercado Navideño de la plaza Al-Ándalus.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04T15:08:33+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-5D0F8ED17D34",
@@ -1794,6 +1748,40 @@
     "secondary_sources": []
   },
   {
+    "id": "EVT-740C788A2366",
+    "title": "Fiesta de inauguración del parking de El Carmen",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "12:00",
+    "town": "Estepona",
+    "venue": "Parking de El Carmen",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": "Junto a la iglesia del Carmen",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/fiesta-de-inauguracion-del-parking-de-el-carmen-8efnz",
+        "quote": "Junto a la iglesia del Carmen",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/fiesta-de-inauguracion-del-parking-de-el-carmen-8efnz",
+    "status": "publicada_en_fuente",
+    "details": "El sábado 5 de diciembre, a partir de las 12:00, se inaugura el aparcamiento subterráneo de El Carmen, junto a la iglesia del Carmen, con una fiesta infantil con castillos hinchables y un taller de tatuajes navideños.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04T15:08:33+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-91BB31D37BC1",
     "title": "Fiesta infantil en el Parque Gregorio Sánchez «Chiquito de la Calzada»",
     "start": "2026-12-05",
@@ -1819,6 +1807,43 @@
     "occurrences": null,
     "first_seen": "2026-12-03",
     "last_checked": "2026-12-03T07:52:01+00:00",
+    "origin": "json-ld",
+    "secondary_sources": [
+      "https://informalaga.es/agenda/fiesta-infantil-en-el-parque-gregorio-sanchez-chiquito-de-la-calzada-mz01r"
+    ]
+  },
+  {
+    "id": "EVT-63D43F725FE7",
+    "title": "Jornada de juegos y diversión en familia en el Bulevar José Iturbi",
+    "start": "2026-12-05",
+    "end": "2026-12-05",
+    "time": "12:00",
+    "town": "Málaga",
+    "venue": "Bulevar José Iturbi",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Bulevar José Iturbi",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/jornada-de-juegos-y-diversion-en-familia-en-el-bulevar-jose-iturbi-2026-12-05",
+        "quote": "Bulevar José Iturbi",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/jornada-de-juegos-y-diversion-en-familia-en-el-bulevar-jose-iturbi-2026-12-05",
+    "status": "publicada_en_fuente",
+    "details": "Jornada de actividades lúdicas para todas las edades en el Bulevar José Iturbi.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04T15:08:33+00:00",
     "origin": "json-ld"
   },
   {
@@ -1986,7 +2011,10 @@
     "occurrences": null,
     "first_seen": "2026-12-03",
     "last_checked": "2026-12-03T07:52:01+00:00",
-    "origin": "json-ld"
+    "origin": "json-ld",
+    "secondary_sources": [
+      "https://informalaga.es/agenda/programacion-de-videojuegos-con-roblox-y-unity-2026-12-05"
+    ]
   },
   {
     "id": "EVT-3A1A07B9ECE7",
@@ -2193,7 +2221,7 @@
     "details": "Espectáculo navideño musical en el que los elfos y Papá Noel intentan impedir que el Grinch arruine la Navidad. La descripción oficial confirma público familiar.",
     "evidence": "La ficha oficial de GTM anuncia el domingo 6 de diciembre de 2026 a las 12:30 en Auditorio AM de Málaga y describe expresamente una aventura navideña de elfos, Papá Noel y el Grinch con magia y música para toda la familia.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-12-03T08:00:46+00:00",
+    "last_checked": "2026-12-04T15:04:16+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -2520,6 +2548,34 @@
     "origin": "json-ld"
   },
   {
+    "id": "EVT-555DE415E0F5",
+    "title": "Presentación del libro infantil «El trastero encantado»",
+    "start": "2026-12-10",
+    "end": "2026-12-10",
+    "time": "17:30",
+    "town": "Frigiliana",
+    "venue": "Biblioteca municipal Mármol Carvajal",
+    "category": "Lectura y cuentos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/presentacion-del-libro-infantil-el-trastero-encantado-2026-12-10",
+    "status": "publicada_en_fuente",
+    "details": "Presentación del libro infantil «El trastero encantado», de María Pereiro Díaz de la Espina, con ilustraciones de Carmen Álvarez.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-04",
+    "last_checked": "2026-12-04T15:08:34+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-AF1CF0C46551",
     "title": "Taller infantil \"La aventura del reino de los colores\"",
     "start": "2026-12-10",
@@ -2828,7 +2884,7 @@
     "details": "Musical en directo protagonizado por los personajes Momonsters: canciones, bailes, humor y aventura sobre los talentos personales, la amistad y el trabajo en equipo. Público infantil y familiar.",
     "evidence": "La cartelera oficial GTM fija sábado 12 de diciembre de 2026 a las 17:00 en Auditorio AM, Málaga; la sinopsis presenta un musical interactivo en vivo donde los más pequeños cantan y bailan con Momonsters.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-12-03T08:00:46+00:00",
+    "last_checked": "2026-12-04T15:04:16+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -3309,6 +3365,56 @@
     "origin": "Investigación IA programada, con fuente",
     "discovery_channel": "ai_case",
     "status": "publicada_en_fuente"
+  },
+  {
+    "id": "EVT-TXT-9D326EAED9",
+    "title": "La Tenencia de Alcaldía de El Boquetillo acogerá el 18 de diciembre un taller gratuito de pintura en tela dirigido a niños de 6 a 12 años",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "Por confirmar",
+    "town": "Fuengirola",
+    "venue": "Por confirmar",
+    "category": "Talleres y aprendizaje",
+    "age_min": 6,
+    "age_max": 12,
+    "age_label": "6–12 años",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_required": null,
+    "reservation_url": null,
+    "field_sources": {
+      "start": {
+        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
+        "quote": "La Tenencia de Alcaldía de El Boquetillo acogerá el 18 de diciembre un taller gratuito de pintura en tela dirigido a niños de 6 a 12 años Fuengirola Más de 6.700 jóvenes han partic",
+        "evidence": "Fecha futura explícita vinculada al evento."
+      },
+      "town": {
+        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
+        "quote": "Fuengirola",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
+      },
+      "audience": {
+        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
+      }
+    },
+    "audience": "Infantil y familiar",
+    "source_name": "Ayuntamiento Fuengirola",
+    "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
+    "status": "publicada_en_fuente",
+    "details": "Fuengirola",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "interval_kind": null,
+    "schedule_note": null,
+    "first_seen": "2026-12-03",
+    "last_checked": "2026-12-04T15:08:27+00:00",
+    "origin": "evidencia textual automatizada",
+    "confidence_score": 95,
+    "verification_method": "evidencia textual fuerte",
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
   },
   {
     "id": "EVT-5E4877C90BD8",
