@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-04T23:21:02.607932+00:00",
+  "generated_at": "2026-12-05T09:08:20.186936+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
-    "event": "schedule",
+    "event": "issues",
     "schedule_cron": null,
-    "run_id": "47445191122",
+    "run_id": "47502630959",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/47445191122",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/47502630959",
     "job_status": "success"
   },
   "last_success": {
@@ -18,7 +18,7 @@
     "case_investigation": "2026-12-04T23:18:38+00:00"
   },
   "catalog": {
-    "events": 171,
+    "events": 183,
     "drift": false
   },
   "radar": {
@@ -39,7 +39,7 @@
     "low_priority": 232,
     "ai_queue": 20,
     "high_priority": 23,
-    "stale_high_confidence": 12
+    "stale_high_confidence": 19
   },
   "investigation": {
     "examined": 12,
