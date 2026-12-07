@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T20:27:01.289918+00:00",
+  "generated_at": "2026-12-07T09:40:36.660375+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
-    "event": "schedule",
+    "event": "issues",
     "schedule_cron": null,
-    "run_id": "47697666426",
+    "run_id": "47789702952",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/47697666426",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/47789702952",
     "job_status": "success"
   },
   "last_success": {
-    "full_scan": "2026-12-03T07:50:21+00:00",
-    "radar": "2026-12-06T09:06:30+00:00",
-    "verifier": "2026-12-06T09:08:43+00:00",
-    "cases": "2026-12-06T09:09:34+00:00",
-    "case_investigation": "2026-12-06T09:07:54+00:00"
+    "full_scan": "2026-12-07T09:25:09+00:00",
+    "radar": "2026-12-07T09:35:22+00:00",
+    "verifier": "2026-12-07T09:38:41+00:00",
+    "cases": "2026-12-07T09:40:09+00:00",
+    "case_investigation": "2026-12-07T09:37:58+00:00"
   },
   "catalog": {
-    "events": 180,
+    "events": 203,
     "drift": false
   },
   "radar": {
-    "examined": 307,
-    "new_candidates": 8,
-    "warnings_count": 1
+    "examined": 1178,
+    "new_candidates": 109,
+    "warnings_count": 0
   },
   "verifier": {
     "examined": 30,
-    "published": 1,
-    "inaccessible": 2
+    "published": 2,
+    "inaccessible": 1
   },
   "cases": {
-    "total": 503,
+    "total": 493,
     "investigate": 25,
-    "resolved": 32,
-    "monitor": 222,
-    "low_priority": 222,
+    "resolved": 27,
+    "monitor": 232,
+    "low_priority": 206,
     "ai_queue": 20,
     "high_priority": 25,
-    "stale_high_confidence": 24
+    "stale_high_confidence": 20
   },
   "investigation": {
-    "examined": 10,
-    "new_evidence": 56,
-    "skipped_same_day": 10,
+    "examined": 15,
+    "new_evidence": 26,
+    "skipped_same_day": 15,
     "warnings_count": 0
   },
-  "sources_failed": 9
+  "sources_failed": 8
 }
