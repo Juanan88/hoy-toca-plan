@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T01:56:09+00:00",
+  "updated_at": "2026-12-08T19:29:05+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -24,15 +24,6 @@
         },
         {
           "date": "2026-12-08",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-08",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
@@ -43,31 +34,12 @@
         },
         {
           "date": "2026-12-08",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "12:00",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-08",
           "cinema": "Yelmo Cines Plaza Mayor",
           "town": "Málaga",
           "times": [
             "15:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-12-08",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "12:35"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2026-12-08",
@@ -83,7 +55,6 @@
           "cinema": "mk2 Cines El Ingenio",
           "town": "Vélez-Málaga",
           "times": [
-            "12:15",
             "16:35"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
@@ -192,8 +163,6 @@
           "cinema": "mk2 Cines Miramar",
           "town": "Fuengirola",
           "times": [
-            "12:10",
-            "12:20",
             "15:45",
             "16:45",
             "18:00",
@@ -217,9 +186,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "12:00",
-            "12:30",
-            "16:00",
             "17:00",
             "18:15",
             "19:00",
@@ -245,11 +211,6 @@
           "cinema": "Yelmo Cines Vialia",
           "town": "Málaga",
           "times": [
-            "12:00",
-            "13:20",
-            "14:20",
-            "15:45",
-            "17:05",
             "18:10",
             "20:40"
           ],
@@ -272,8 +233,6 @@
           "cinema": "mk2 Cines El Ingenio",
           "town": "Vélez-Málaga",
           "times": [
-            "12:05",
-            "12:25",
             "15:45",
             "16:45",
             "18:00",
@@ -486,32 +445,12 @@
         },
         {
           "date": "2026-12-08",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:05"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-08",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "12:15",
-            "16:00",
             "17:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-08",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "12:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2026-12-08",
@@ -527,7 +466,6 @@
           "cinema": "mk2 Cines El Ingenio",
           "town": "Vélez-Málaga",
           "times": [
-            "12:20",
             "16:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
@@ -588,52 +526,6 @@
         }
       ],
       "id": "MOV-F48E7E463787"
-    },
-    {
-      "title": "RAY GUNN",
-      "classification": "7 años",
-      "duration_minutes": 119,
-      "genres": [
-        "Animación"
-      ],
-      "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
-      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
-      "showtimes": [
-        {
-          "date": "2026-12-08",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "12:00",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        }
-      ],
-      "id": "MOV-A2DF3BEF571C"
-    },
-    {
-      "title": "SUPERTHINGS: LA PELÍCULA",
-      "classification": "Apta",
-      "duration_minutes": 93,
-      "genres": [
-        "Animación",
-        "Aventuras"
-      ],
-      "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
-      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
-      "showtimes": [
-        {
-          "date": "2026-12-08",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        }
-      ],
-      "id": "MOV-C640C48C4EA1"
     }
   ],
   "sources_checked": 9,
