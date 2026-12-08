@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:20:48+00:00",
+  "updated_at": "2026-12-08T22:37:14+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -31,6 +31,16 @@
             "18:40"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2026-12-08",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "12:00",
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-09",
@@ -173,10 +183,9 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "17:00",
-            "18:15",
-            "19:00",
-            "20:00"
+            "12:00",
+            "12:30",
+            "16:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -232,7 +241,7 @@
             "17:00",
             "18:15",
             "18:45",
-            "19:00"
+            "19:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -321,7 +330,7 @@
             "17:00",
             "18:15",
             "18:45",
-            "19:00"
+            "19:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -444,7 +453,8 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "17:45"
+            "12:15",
+            "16:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -531,6 +541,52 @@
         }
       ],
       "id": "MOV-F48E7E463787"
+    },
+    {
+      "title": "RAY GUNN",
+      "classification": "7 años",
+      "duration_minutes": 119,
+      "genres": [
+        "Animación"
+      ],
+      "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
+      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
+      "showtimes": [
+        {
+          "date": "2026-12-08",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "12:00",
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        }
+      ],
+      "id": "MOV-A2DF3BEF571C"
+    },
+    {
+      "title": "SUPERTHINGS: LA PELÍCULA",
+      "classification": "Apta",
+      "duration_minutes": 93,
+      "genres": [
+        "Animación",
+        "Aventuras"
+      ],
+      "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
+      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
+      "showtimes": [
+        {
+          "date": "2026-12-08",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        }
+      ],
+      "id": "MOV-C640C48C4EA1"
     }
   ],
   "sources_checked": 9,
