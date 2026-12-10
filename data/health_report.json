@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-09T09:17:09.771393+00:00",
+  "generated_at": "2026-12-10T00:21:16.342945+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
-    "event": "issues",
+    "event": "schedule",
     "schedule_cron": null,
-    "run_id": "48269117960",
+    "run_id": "48436107938",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/48269117960",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/48436107938",
     "job_status": "success"
   },
   "last_success": {
-    "full_scan": "2026-12-07T09:25:09+00:00",
-    "radar": "2026-12-08T23:31:47+00:00",
-    "verifier": "2026-12-08T23:34:13+00:00",
-    "cases": "2026-12-08T23:35:02+00:00",
-    "case_investigation": "2026-12-08T23:33:18+00:00"
+    "full_scan": "2026-12-10T00:02:57+00:00",
+    "radar": "2026-12-10T00:15:46+00:00",
+    "verifier": "2026-12-10T00:18:54+00:00",
+    "cases": "2026-12-10T00:20:29+00:00",
+    "case_investigation": "2026-12-10T00:18:14+00:00"
   },
   "catalog": {
-    "events": 199,
+    "events": 208,
     "drift": false
   },
   "radar": {
-    "examined": 185,
-    "new_candidates": 0,
-    "warnings_count": 1
+    "examined": 1080,
+    "new_candidates": 84,
+    "warnings_count": 0
   },
   "verifier": {
     "examined": 30,
-    "published": 2,
+    "published": 1,
     "inaccessible": 1
   },
   "cases": {
-    "total": 494,
-    "investigate": 24,
-    "resolved": 18,
-    "monitor": 220,
-    "low_priority": 228,
+    "total": 521,
+    "investigate": 31,
+    "resolved": 27,
+    "monitor": 242,
+    "low_priority": 217,
     "ai_queue": 20,
-    "high_priority": 23,
-    "stale_high_confidence": 16
+    "high_priority": 30,
+    "stale_high_confidence": 22
   },
   "investigation": {
-    "examined": 10,
-    "new_evidence": 64,
-    "skipped_same_day": 10,
+    "examined": 11,
+    "new_evidence": 29,
+    "skipped_same_day": 11,
     "warnings_count": 0
   },
-  "sources_failed": 8
+  "sources_failed": 9
 }
