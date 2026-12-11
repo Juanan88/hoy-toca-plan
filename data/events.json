@@ -1,62 +1,5 @@
 [
   {
-    "id": "EVT-B87BC39E5A7D",
-    "title": "Animación, arte y diseño gráfico para manga, anime y videojuegos. Con EducaGamer",
-    "start": "2026-10-16",
-    "end": "2026-12-11",
-    "time": "17:00",
-    "town": "Málaga",
-    "venue": "La Térmica",
-    "category": "Talleres y aprendizaje",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-10-16",
-    "status": "publicada_en_fuente",
-    "details": "Infantil en La Térmica, Málaga, el 16 de octubre a las 17:00.",
-    "first_seen": "2026-10-12",
-    "last_checked": "2026-11-30T19:31:07+00:00",
-    "origin": "json-ld",
-    "schedule_unconfirmed": false,
-    "occurrences": [
-      "2026-10-16",
-      "2026-10-23",
-      "2026-10-30",
-      "2026-11-06",
-      "2026-11-13",
-      "2026-11-20",
-      "2026-11-27",
-      "2026-12-04",
-      "2026-12-11"
-    ],
-    "secondary_sources": [
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-04",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-11",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-11-27",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-11-20",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-11-13",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-11-06",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-10-30",
-      "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-10-23"
-    ],
-    "duration_minutes": null,
-    "address": "avenida de los Guindos, 48",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-10-16",
-        "quote": "avenida de los Guindos, 48",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "interval_kind": "recurring_dates",
-    "schedule_note": "Solo se celebra en los días de sesión indicados.",
-    "schedule_change_pending_review": true
-  },
-  {
     "id": "EVT-2D35DB554D7E",
     "title": "Programación de videojuegos con roblox y unity",
     "start": "2026-10-17",
@@ -1283,7 +1226,9 @@
     "first_seen": "2026-12-10",
     "last_checked": "2026-12-10T00:04:47+00:00",
     "origin": "json-ld",
-    "secondary_sources": []
+    "secondary_sources": [
+      "https://informalaga.es/agenda/destino-navidad-en-la-casita-de-papa-noel-de-muelle-uno-visitas-tall-szhrk"
+    ]
   },
   {
     "id": "EVT-87FD6789DAF5",
@@ -1312,93 +1257,6 @@
     "first_seen": "2026-11-02",
     "last_checked": "2026-11-02T16:17:58+00:00",
     "origin": "json-ld"
-  },
-  {
-    "id": "EVT-F8B367CE3DB6",
-    "title": "Animación, arte y diseño gráfico para manga, anime y videojuegos. Con EducaGamer",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "17:00",
-    "town": "Málaga",
-    "venue": "La Térmica",
-    "category": "Talleres y aprendizaje",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "avenida de los Guindos, 48",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-11",
-        "quote": "avenida de los Guindos, 48",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/agenda/animacion-arte-y-diseno-grafico-para-manga-anime-y-videojuegos-con-educagamer-2026-12-11",
-    "status": "publicada_en_fuente",
-    "details": "Infantil en La Térmica, Málaga, el 11 de diciembre a las 17:00.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-07",
-    "last_checked": "2026-12-10T00:04:47+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
-    "id": "EVT-IA-0807D3A8E9",
-    "title": "Espectáculo infantil: Ana de Frozen",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "18:00",
-    "town": "Málaga",
-    "venue": "Limón Loco Málaga",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Limón Loco",
-    "source_url": "https://limon-loco.es/",
-    "secondary_sources": [],
-    "details": "La programación de diciembre anuncia Ana de Frozen el 11 de diciembre a las 18:00; la pista del organizador identifica estos espectáculos como infantiles en Málaga.",
-    "evidence": "La programación de diciembre anuncia Ana de Frozen el 11 de diciembre a las 18:00; la pista del organizador identifica estos espectáculos como infantiles en Málaga.",
-    "first_seen": "2026-12-07",
-    "last_checked": "2026-12-07T09:40:32+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente"
-  },
-  {
-    "id": "EVT-IA-6D97783918",
-    "title": "Fiesta infantil y visita de Papá Noel · El Cruce",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "17:30",
-    "town": "Marbella",
-    "venue": "Sede AVV El Cruce, plaza de la Libertad, San Pedro Alcántara",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Marbella",
-    "source_url": "https://www.marbella.es/agenda/participacion-ciudadana/fiesta-infantil-y-visita-de-papa-noel-el-cruce.html",
-    "secondary_sources": [
-      "https://www.marbella.es/agenda/participacion-ciudadana/fiesta-infantil-y-visita-de-papa-noel-el-cruce.html"
-    ],
-    "details": "Ficha municipal de Navidad entre vecinos confirma fiesta infantil, fecha 2026-12-11, hora 17:30 y recinto Sede AVV El Cruce, plaza de la Libertad, San Pedro Alcántara.",
-    "evidence": "Ficha municipal de Navidad entre vecinos confirma fiesta infantil, fecha 2026-12-11, hora 17:30 y recinto Sede AVV El Cruce, plaza de la Libertad, San Pedro Alcántara.",
-    "first_seen": "2026-12-02",
-    "last_checked": "2026-12-02T09:20:34+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente"
   },
   {
     "id": "EVT-TXT-11DF959FAF",
@@ -1452,41 +1310,6 @@
     "confidence_score": 100,
     "verification_method": "evidencia textual fuerte",
     "evidence": "actividad concreta · evento multidía con fechas explícitas · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo · titular coherente con la pista"
-  },
-  {
-    "id": "EVT-E9DF1EFD5F40",
-    "title": "Talleres en familia especial Navidad en la biblioteca Manuel Altolaguirre",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "17:00",
-    "town": "Málaga",
-    "venue": "Biblioteca Pública Municipal Manuel Altolaguirre",
-    "category": "Lectura y cuentos",
-    "age_min": 4,
-    "age_max": 10,
-    "age_label": "4–10 años",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": "Calle Calatrava 6, Cruz del Humilladero",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/talleres-en-familia-especial-navidad-en-la-biblioteca-manuel-altolagui-fa5gg",
-        "quote": "Calle Calatrava 6, Cruz del Humilladero",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/agenda/talleres-en-familia-especial-navidad-en-la-biblioteca-manuel-altolagui-fa5gg",
-    "status": "publicada_en_fuente",
-    "details": "Talleres de manualidades creativas relacionados con los libros y la lectura, para niños de 4 a 10 años y familias. Previa inscripción telefónica (951 92 61 76).",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-10",
-    "last_checked": "2026-12-10T00:04:47+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
   },
   {
     "id": "EVT-IA-F122FB0102",
@@ -1543,31 +1366,43 @@
     "origin": "json-ld"
   },
   {
-    "id": "EVT-IA-176425B9C0",
-    "title": "¡Hazlo tú mismo! · Manualidad navideña en la biblioteca",
-    "start": "2026-12-11",
-    "end": "2026-12-11",
-    "time": "17:30–19:30",
-    "town": "Benalmádena",
-    "venue": "Biblioteca Arroyo de la Miel",
-    "category": "Talleres y manualidades",
-    "age_min": 8,
+    "id": "EVT-A5ECD8B8B857",
+    "title": "Arte en movimiento. ¡Pies quietos!, taller de expresión corporal en el Museo Carmen Thyssen",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "12:00",
+    "town": "Málaga",
+    "venue": "Museo Carmen Thyssen Málaga",
+    "category": "Talleres y aprendizaje",
+    "age_min": 6,
     "age_max": 12,
-    "age_label": "8–12 años",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Benalmádena · Agenda cultural",
-    "source_url": "https://www.benalmadena.es/agenda/A8096/HAZLO-T-MISMO-Decora-tu-hogar-con-una-manualidad-navidea-hecha-en-la-Biblioteca.html",
-    "secondary_sources": [
-      "https://www.benalmadena.es/agenda/A8096/HAZLO-T-MISMO-Decora-tu-hogar-con-una-manualidad-navidea-hecha-en-la-Biblioteca.html"
-    ],
-    "details": "Taller creativo navideño coordinado por Nancy Quijano para elaborar decoración con materiales reutilizables. Niños de 8 a 12 años. Plazas limitadas; inscripción previa desde el 27 de noviembre.",
-    "evidence": "El Ayuntamiento anuncia el 11/12/2026 de 17:30 a 19:30 en Biblioteca Arroyo de la Miel el taller de manualidades navideñas con materiales reutilizables, expresamente para niños de 8 a 12 años; inscripción previa desde el 27/11.",
-    "first_seen": "2026-10-29",
-    "last_checked": "2026-10-29T09:52:26+00:00",
-    "origin": "Investigación IA independiente, con fuente",
-    "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "age_label": "6–12 años",
+    "price_label": "6 EUR",
+    "duration_minutes": null,
+    "address": "Plaza Carmen Thyssen (C/ Compañía, 10)",
+    "reservation_url": "https://ventaonline.carmenthyssenmalaga.org/reservarEntradas.aspx?m=ACTIVIDADES&opc=1577&lg=es-ES&ca=0",
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/arte-en-movimiento-pies-quietos-taller-de-expresion-corporal-en-el-ohcij",
+        "quote": "Plaza Carmen Thyssen (C/ Compañía, 10)",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://informalaga.es/agenda/arte-en-movimiento-pies-quietos-taller-de-expresion-corporal-en-el-ohcij",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/arte-en-movimiento-pies-quietos-taller-de-expresion-corporal-en-el-ohcij",
+    "status": "publicada_en_fuente",
+    "details": "Sesión de movimiento para niños de 6 a 12 años a partir de las obras de Julio González, con la bailarina Vanessa López.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:48:57+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-8E6EA33D3FDE",
@@ -1841,12 +1676,46 @@
     "details": "Musical en directo protagonizado por los personajes Momonsters: canciones, bailes, humor y aventura sobre los talentos personales, la amistad y el trabajo en equipo. Público infantil y familiar.",
     "evidence": "La cartelera oficial GTM fija sábado 12 de diciembre de 2026 a las 17:00 en Auditorio AM, Málaga; la sinopsis presenta un musical interactivo en vivo donde los más pequeños cantan y bailan con Momonsters.",
     "first_seen": "2026-10-25",
-    "last_checked": "2026-12-10T23:08:41+00:00",
+    "last_checked": "2026-12-11T23:44:51+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
     "reservation_required": true,
     "reservation_url": "https://gtmmalaga.com/evento/a_56679-momonsters-mi-primer-musical-en-malaga"
+  },
+  {
+    "id": "EVT-7A16E9065404",
+    "title": "Pasacalles solidario de recogida de juguetes en San Pedro Alcántara",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "12:00",
+    "town": "San Pedro Alcántara",
+    "venue": "Calles céntricas de San Pedro Alcántara",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Centro de San Pedro Alcántara, Marbella",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/pasacalles-solidario-de-recogida-de-juguetes-en-san-pedro-alcantara-54plb",
+        "quote": "Centro de San Pedro Alcántara, Marbella",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/pasacalles-solidario-de-recogida-de-juguetes-en-san-pedro-alcantara-54plb",
+    "status": "publicada_en_fuente",
+    "details": "Cuarta recogida solidaria de juguetes, con pasacalles de pajes reales, charanga y banda de música.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:48:57+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-F80C240CCE",
@@ -1872,6 +1741,40 @@
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente"
+  },
+  {
+    "id": "EVT-B079304037EA",
+    "title": "Poblado navideño en la avenida de España",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "11:00",
+    "town": "Alhaurín de la Torre",
+    "venue": "Avenida de España, Avenida de España",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Avenida de España, Avenida de España",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/poblado-navideno-en-la-avenida-de-espana-wjkv2",
+        "quote": "Avenida de España, Avenida de España",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/poblado-navideno-en-la-avenida-de-espana-wjkv2",
+    "status": "publicada_en_fuente",
+    "details": "Poblado navideño con talleres, nieve y la visita de Mamá Noel, pensado para familias y niños.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:48:57+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-5F010DC2E46C",
@@ -1975,6 +1878,45 @@
     "occurrences": null,
     "first_seen": "2026-12-10",
     "last_checked": "2026-12-10T00:04:47+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-B23325F13F2E",
+    "title": "Taller «Cómic-Collage en familia»",
+    "start": "2026-12-12",
+    "end": "2026-12-12",
+    "time": "11:30",
+    "town": "Ronda",
+    "venue": "C/ Sor Ángela de la Cruz, s/n",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": "C/ Sor Ángela de la Cruz, s/n",
+    "reservation_url": "https://www.fundacionunicaja.com/reservas",
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/taller-comic-collage-en-familia-iwkgm",
+        "quote": "C/ Sor Ángela de la Cruz, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://informalaga.es/agenda/taller-comic-collage-en-familia-iwkgm",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/taller-comic-collage-en-familia-iwkgm",
+    "status": "publicada_en_fuente",
+    "details": "Taller de cómic-collage dirigido por Omar Janaan para jóvenes y familiares adultos.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:48:57+00:00",
     "origin": "json-ld"
   },
   {
@@ -2639,6 +2581,34 @@
     "status": "publicada_en_fuente"
   },
   {
+    "id": "EVT-4297CF1F6B24",
+    "title": "Tardes de Cuento en la biblioteca Vicente Espinel",
+    "start": "2026-12-17",
+    "end": "2026-12-17",
+    "time": "18:00",
+    "town": "Málaga",
+    "venue": "Biblioteca Vicente Espinel",
+    "category": "Lectura y cuentos",
+    "age_min": 4,
+    "age_max": 10,
+    "age_label": "4–10 años",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/tardes-de-cuento-en-la-biblioteca-vicente-espinel-89cf4",
+    "status": "publicada_en_fuente",
+    "details": "Sesión de cuentacuentos para niños de 4 a 10 años.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:49:16+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-IA-61354D5BC6",
     "title": "Beto, una historia de Navidad · teatro de títeres",
     "start": "2026-12-18",
@@ -2947,6 +2917,40 @@
     "discovery_channel": "ai_independent",
     "status": "por_contrastar",
     "schedule_unconfirmed": true
+  },
+  {
+    "id": "EVT-D47DE52AC3CF",
+    "title": "«Te cuento mi cuento» en la Biblioteca de Cártama Pueblo",
+    "start": "2026-12-18",
+    "end": "2026-12-18",
+    "time": "17:00",
+    "town": "Cártama",
+    "venue": "Biblioteca Pública Municipal de Cártama Pueblo",
+    "category": "Lectura y cuentos",
+    "age_min": 2,
+    "age_max": 8,
+    "age_label": "2–8 años",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": "calle San Rafael Alto, 32",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/te-cuento-mi-cuento-en-la-biblioteca-de-cartama-pueblo-7cidf",
+        "quote": "calle San Rafael Alto, 32",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/te-cuento-mi-cuento-en-la-biblioteca-de-cartama-pueblo-7cidf",
+    "status": "publicada_en_fuente",
+    "details": "Narración oral para familias con niños de 2 a 8 años; plazas limitadas con inscripción.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-12",
+    "last_checked": "2026-12-11T23:48:48+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-5E36CB506FDD",
@@ -5440,7 +5444,7 @@
     "details": "UNA VIDA DE PRINCESAS, EL MUSICAL EN MÁLAGA en Auditorio AM | GTM - Málaga Inicio ¿Qué es? Eventos La Sala Contacto UNA VIDA DE PRINCESAS, EL MUSICAL EN MÁLAGA GTM - Málaga domingo, 03 de enero de 2027 18:30h Auditorio AM Av de Sor Teresa Prat, 51, Carretera de Cádiz, 29003 Málaga, España \"Una vida de princesas, el musical\" Para recuperar sus finales felices, las protagonistas deben superar varias pruebas y descubrir quién está detrás del enredo",
     "schedule_unconfirmed": false,
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-10T23:08:41+00:00",
+    "last_checked": "2026-12-11T23:44:51+00:00",
     "origin": "programación oficial GTM (HTML verificado)",
     "secondary_sources": []
   },
