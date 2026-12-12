@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T23:50:51+00:00",
+  "generated_at": "2026-12-12T02:26:55+00:00",
   "level": "attention",
   "events": 200,
   "sources": 86,
@@ -62,16 +62,16 @@
     }
   ],
   "last_full_scan": "2026-12-10T00:02:57+00:00",
-  "days_since_full_scan": 2.0,
+  "days_since_full_scan": 2.1,
   "last_radar": "2026-12-11T23:46:05+00:00",
-  "days_since_radar": 0.0,
+  "days_since_radar": 0.1,
   "last_verifier": "2026-12-11T23:49:16+00:00",
-  "days_since_verifier": 0.0,
+  "days_since_verifier": 0.1,
   "cases_total": 505,
   "cases_to_investigate": 26,
   "cases_high_confidence": 26,
-  "cases_stale_high_confidence": 12,
-  "cases_uninvestigated_high_confidence": 2,
+  "cases_stale_high_confidence": 21,
+  "cases_uninvestigated_high_confidence": 8,
   "last_case_investigation": "2026-12-11T23:48:11+00:00",
   "last_broad_scout": "2026-12-11T23:46:06+00:00",
   "broad_scout_new_leads": 21,
@@ -106,6 +106,6 @@
   "alerts": [
     "9 fuentes con error en su última consulta",
     "3 fuentes aún sin primera revisión",
-    "2 casos de alta confianza llevan más de 48 h sin investigar"
+    "8 casos de alta confianza llevan más de 48 h sin investigar"
   ]
 }
