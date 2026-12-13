@@ -65,7 +65,7 @@
   "scan_partial": false,
   "scan_elapsed_seconds": 673.4,
   "sources_pending_next_cycle": 0,
-  "total_events": 200,
+  "total_events": 181,
   "total_sources": 86,
   "method": "rastreo prudente por fuentes, enlaces estacionales y JSON-LD con validación geográfica",
   "caveat": "No se garantizan plazas ni exhaustividad; comprobar organizador.",
@@ -87,6 +87,6 @@
       "result": "accepted"
     }
   ],
-  "last_expiration_check": "2026-12-11T23:50:50+00:00",
-  "expired_removed_this_run": 6
+  "last_expiration_check": "2026-12-13T01:15:29+00:00",
+  "expired_removed_this_run": 19
 }
