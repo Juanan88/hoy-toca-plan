@@ -1,15 +1,12 @@
 {
-  "last_run": "2026-12-16T02:33:30+00:00",
+  "last_run": "2026-12-16T23:18:17+00:00",
   "examined": 30,
-  "new_published_events": 2,
-  "jsonld_published": 2,
+  "new_published_events": 0,
+  "jsonld_published": 0,
   "text_published": 0,
-  "published_event_ids": [
-    "EVT-AF7FD8E0A501",
-    "EVT-4FA3B77692C8"
-  ],
+  "published_event_ids": [],
   "high_priority_pending": 0,
-  "inaccessible": 1,
-  "total_events": 181,
+  "inaccessible": 0,
+  "total_events": 249,
   "method": "JSON-LD preferente + evidencia textual ≥90/100 con fuente aprobada o corroboración independiente; respeta robots.txt"
 }
