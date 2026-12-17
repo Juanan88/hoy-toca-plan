@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:19:51+00:00",
+  "updated_at": "2026-12-17T17:54:20+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -22,6 +22,15 @@
             "17:50"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2026-12-17",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-17",
@@ -724,7 +733,7 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "17:50"
+            "15:50"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -1314,6 +1323,15 @@
             "17:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2026-12-17",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-18",
