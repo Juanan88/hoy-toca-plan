@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:55:07+00:00",
+  "updated_at": "2026-12-18T17:41:46+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -21,15 +21,6 @@
             "16:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
-        },
-        {
-          "date": "2026-12-18",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-18",
@@ -494,15 +485,6 @@
       "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
       "showtimes": [
         {
-          "date": "2026-12-18",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
           "date": "2026-12-19",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
@@ -598,15 +580,6 @@
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
       "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
       "showtimes": [
-        {
-          "date": "2026-12-18",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
         {
           "date": "2026-12-19",
           "cinema": "mk2 Cines Miramar",
@@ -765,8 +738,6 @@
           "town": "Málaga",
           "times": [
             "10:00",
-            "16:00",
-            "17:00",
             "19:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -1320,46 +1291,6 @@
       "id": "MOV-D5C85A8F3B2E"
     },
     {
-      "title": "MOMONSTERS, LA PELÍCULA",
-      "classification": "Apta",
-      "duration_minutes": 70,
-      "genres": [
-        "Animación"
-      ],
-      "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
-      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
-      "showtimes": [
-        {
-          "date": "2026-12-18",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-19",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-20",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        }
-      ],
-      "id": "MOV-921A1AA7364C"
-    },
-    {
       "title": "RATONES AL ATAQUE. OPERACIÓN NAVIDAD",
       "classification": "Apta",
       "duration_minutes": 80,
@@ -1378,15 +1309,6 @@
             "17:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
-        },
-        {
-          "date": "2026-12-18",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "17:50"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-19",
