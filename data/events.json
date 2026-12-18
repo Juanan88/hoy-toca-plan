@@ -1756,56 +1756,6 @@
     "status": "publicada_en_fuente"
   },
   {
-    "id": "EVT-TXT-9D326EAED9",
-    "title": "La Tenencia de Alcaldía de El Boquetillo acogerá el 18 de diciembre un taller gratuito de pintura en tela dirigido a niños de 6 a 12 años",
-    "start": "2026-12-18",
-    "end": "2026-12-18",
-    "time": "Por confirmar",
-    "town": "Fuengirola",
-    "venue": "Por confirmar",
-    "category": "Talleres y aprendizaje",
-    "age_min": 6,
-    "age_max": 12,
-    "age_label": "6–12 años",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_required": null,
-    "reservation_url": null,
-    "field_sources": {
-      "start": {
-        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
-        "quote": "La Tenencia de Alcaldía de El Boquetillo acogerá el 18 de diciembre un taller gratuito de pintura en tela dirigido a niños de 6 a 12 años Fuengirola Más de 6.700 jóvenes han partic",
-        "evidence": "Fecha futura explícita vinculada al evento."
-      },
-      "town": {
-        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
-        "quote": "Fuengirola",
-        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
-      },
-      "audience": {
-        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
-        "quote": "infantil/familiar",
-        "evidence": "El evento se presenta explícitamente como infantil o familiar."
-      }
-    },
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento Fuengirola",
-    "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Fuengirola",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "interval_kind": null,
-    "schedule_note": null,
-    "first_seen": "2026-12-03",
-    "last_checked": "2026-12-04T15:08:27+00:00",
-    "origin": "evidencia textual automatizada",
-    "confidence_score": 95,
-    "verification_method": "evidencia textual fuerte",
-    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
-  },
-  {
     "id": "EVT-5E4877C90BD8",
     "title": "Luli Pampín",
     "start": "2026-12-18",
@@ -1934,19 +1884,30 @@
         "source_url": "https://informalaga.es/agenda/taller-infantil-de-pintura-en-tela-en-la-tenencia-de-alcaldia-de-el-bo-58ksm",
         "quote": "Tenencia de Alcaldía de El Boquetillo",
         "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "audience": {
+        "source_url": "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
       }
     },
-    "audience": "Consultar organizador",
+    "audience": "Infantil y familiar",
     "source_name": "InforMálaga",
     "source_url": "https://informalaga.es/agenda/taller-infantil-de-pintura-en-tela-en-la-tenencia-de-alcaldia-de-el-bo-58ksm",
     "status": "publicada_en_fuente",
     "details": "Taller gratuito de pintura en tela para niños de 6 a 12 años. Inscripción desde el 9 de diciembre en boquetillo@fuengirola.org o en el 951 91 85 55.",
     "schedule_unconfirmed": false,
     "occurrences": null,
-    "first_seen": "2026-12-14",
+    "first_seen": "2026-12-03",
     "last_checked": "2026-12-16T23:04:11+00:00",
     "origin": "json-ld",
-    "secondary_sources": []
+    "secondary_sources": [
+      "https://www.fuengirola.es/mas-de-6-700-jovenes-han-participado-en-las-70-actividades-impulsadas-por-el-area-de-juventud-de-fuengirola-en-2026/"
+    ],
+    "aliases": [
+      "EVT-TXT-9D326EAED9"
+    ],
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
   },
   {
     "id": "EVT-IA-E762682456",
@@ -4293,46 +4254,6 @@
     "origin": "json-ld"
   },
   {
-    "id": "EVT-985D18443B94",
-    "title": "El lobo feroz",
-    "start": "2026-12-26",
-    "end": "2026-12-26",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio Eduardo Ocón",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "Paseo del Parque, s/n",
-    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga",
-        "quote": "Paseo del Parque, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga",
-    "status": "publicada_en_fuente",
-    "details": "El lobo feroz llega al Auditorio Eduardo Ocón, en el Paseo del Parque de Málaga, el sábado 26 de diciembre de 2026 a las 12:00, dentro del ciclo municipal de teatro gratis «Teatro en Familia» (Teatro en Navidad). Lo pone en escena Jabetín Teatro. El cuento de los tres cerditos contado desde el otro",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-12-16T23:04:00+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
     "id": "EVT-IA-70692E7AD2",
     "title": "El lobo feroz · Teatro en Navidad",
     "start": "2026-12-26",
@@ -4348,14 +4269,33 @@
     "audience": "Infantil y familiar",
     "source_name": "Ayuntamiento de Málaga · Teatro en Familia",
     "source_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "secondary_sources": [],
+    "secondary_sources": [
+      "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga"
+    ],
     "details": "Nueva versión del cuento de los tres cerditos desde la perspectiva del lobo, con canciones y humor; entrada libre.",
     "evidence": "Programa municipal Teatro en Familia 2026–2027, páginas 20 y 22, confirma 26 de diciembre 'El lobo feroz' de Jabetín Teatro, género infantil y familiar, a las 12:00 en el Eduardo Ocón.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-10-30T09:55:49+00:00",
+    "last_checked": "2026-12-16T23:04:00+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "aliases": [
+      "EVT-985D18443B94"
+    ],
+    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
+    "field_sources": {
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      },
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/el-lobo-feroz-auditorio-eduardo-ocon-malaga",
+        "quote": "Paseo del Parque, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "address": "Paseo del Parque, s/n"
   },
   {
     "id": "EVT-IA-A647B7A949",
@@ -4835,46 +4775,6 @@
     "secondary_sources": []
   },
   {
-    "id": "EVT-F5EFF6944E3D",
-    "title": "Algo especial",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio Eduardo Ocón",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "Paseo del Parque, s/n",
-    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
-        "quote": "Paseo del Parque, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
-    "status": "publicada_en_fuente",
-    "details": "Algo especial llega al Auditorio Eduardo Ocón, en el Paseo del Parque de Málaga, el domingo 27 de diciembre de 2026 a las 12:00, dentro del ciclo municipal de teatro gratis «Teatro en Familia» (Teatro en Navidad). Lo pone en escena Artea-T. En la época más mágica del año, sus protagonistas buscan «",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-12-16T23:04:00+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
     "id": "EVT-IA-6BF9A16FBC",
     "title": "Algo especial · Teatro en Navidad",
     "start": "2026-12-27",
@@ -4890,14 +4790,33 @@
     "audience": "Infantil y familiar",
     "source_name": "Ayuntamiento de Málaga · Teatro en Familia",
     "source_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "secondary_sources": [],
+    "secondary_sources": [
+      "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga"
+    ],
     "details": "Historia navideña sobre amistad, empatía y generosidad, para público infantil y familiar. Entrada libre.",
     "evidence": "Programa oficial Teatro en Familia 2026–2027, páginas 20 y 23, anuncia el 27 de diciembre 'Algo especial' a las 12:00 en el Eduardo Ocón, teatro infantil y familiar; sinopsis de la búsqueda del regalo perfecto.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-10-30T09:55:49+00:00",
+    "last_checked": "2026-12-16T23:04:00+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "aliases": [
+      "EVT-F5EFF6944E3D"
+    ],
+    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
+    "field_sources": {
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      },
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
+        "quote": "Paseo del Parque, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "address": "Paseo del Parque, s/n"
   },
   {
     "id": "EVT-774BD7B8012F",
@@ -5237,46 +5156,6 @@
     "schedule_unconfirmed": false
   },
   {
-    "id": "EVT-630A2BBA8413",
-    "title": "Se busca",
-    "start": "2026-12-28",
-    "end": "2026-12-28",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio Eduardo Ocón",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "Paseo del Parque, s/n",
-    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga",
-        "quote": "Paseo del Parque, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga",
-    "status": "publicada_en_fuente",
-    "details": "Se busca llega al Auditorio Eduardo Ocón, en el Paseo del Parque de Málaga, el lunes 28 de diciembre de 2026 a las 12:00, dentro del ciclo municipal de teatro gratis «Teatro en Familia» (Teatro en Navidad). Lo pone en escena Sésamo Teatro. Tragicomedia visual y sin palabras: una payasa detenida por",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-12-16T23:04:00+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
     "id": "EVT-IA-B52F845312",
     "title": "Se busca · Teatro en Navidad",
     "start": "2026-12-28",
@@ -5292,14 +5171,33 @@
     "audience": "Infantil y familiar",
     "source_name": "Ayuntamiento de Málaga · Teatro en Familia",
     "source_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "secondary_sources": [],
+    "secondary_sources": [
+      "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga"
+    ],
     "details": "Tragicomedia visual sin palabras y con clown sobre una payasa que busca su libertad e identidad. Entrada libre.",
     "evidence": "El programa municipal Teatro en Familia 2026–2027, páginas 20 y 24, confirma 28 diciembre 'Se busca' de Sésamo Teatro, teatro infantil y familiar, a las 12:00 en el Eduardo Ocón.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-10-30T09:55:49+00:00",
+    "last_checked": "2026-12-16T23:04:00+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "aliases": [
+      "EVT-630A2BBA8413"
+    ],
+    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
+    "field_sources": {
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      },
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/se-busca-auditorio-eduardo-ocon-malaga",
+        "quote": "Paseo del Parque, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "address": "Paseo del Parque, s/n"
   },
   {
     "id": "EVT-IA-389707C440",
@@ -6557,13 +6455,13 @@
     "source_name": "TakaTicket · agenda cultural",
     "source_url": "https://takaticket.es/evento/la-magia-de-las-guerreras-kpop",
     "secondary_sources": [
-      "https://cronicasdelaaxarquia.com/agenda/magia-guerreras-kpop",
-      "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja"
+      "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja",
+      "https://cronicasdelaaxarquia.com/agenda/magia-guerreras-kpop"
     ],
     "details": "Espectáculo familiar de temática K-pop con dos pases confirmados. Entradas a 12 €. La magia de las guerreras kpop llega al Centro Cultural Villa de Nerja el lunes 4 de enero de 2027, con pases a las 17:00 y a las 20:00. Un espectáculo familiar para las vísperas de Reyes. Entradas a 12 €.",
     "evidence": "TakaTicket confirma 4 de enero de 2027 a las 17:00 en Centro Cultural Villa de Nerja como espectáculo familiar; Crónicas de la Axarquía confirma fecha, recinto, público y dos funciones a las 17:00 y 20:00.",
     "first_seen": "2026-11-02",
-    "last_checked": "2026-11-23T10:10:16+00:00",
+    "last_checked": "2026-12-16T23:04:00+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -6587,86 +6485,6 @@
     "schedule_unconfirmed": false
   },
   {
-    "id": "EVT-2B187A4B7CE4",
-    "title": "La magia de las guerreras kpop",
-    "start": "2027-01-04",
-    "end": "2027-01-04",
-    "time": "17:00",
-    "town": "Nerja",
-    "venue": "Centro Cultural Villa de Nerja",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "12 EUR",
-    "duration_minutes": null,
-    "address": "Calle Granada, 45, Nerja",
-    "reservation_url": "https://cultura.nerja.es/",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja",
-        "quote": "Calle Granada, 45, Nerja",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/la-magia-de-las-guerreras-kpop-nerja",
-    "status": "publicada_en_fuente",
-    "details": "La magia de las guerreras kpop llega al Centro Cultural Villa de Nerja el lunes 4 de enero de 2027, con pases a las 17:00 y a las 20:00. Un espectáculo familiar para las vísperas de Reyes. Entradas a 12 €. Las entradas se compran en la taquilla del centro, de lunes a viernes de 11:00 a 14:00 y dos",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-07",
-    "last_checked": "2026-12-16T23:04:00+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
-    "id": "EVT-494BE740C29E",
-    "title": "La mirada de Lino",
-    "start": "2027-01-04",
-    "end": "2027-01-04",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio Eduardo Ocón",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": "Paseo del Parque, s/n",
-    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga",
-        "quote": "Paseo del Parque, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga",
-    "status": "publicada_en_fuente",
-    "details": "La mirada de Lino llega al Auditorio Eduardo Ocón, en el Paseo del Parque de Málaga, el lunes 4 de enero de 2027 a las 12:00, dentro del ciclo municipal de teatro gratis «Teatro en Familia» (Teatro en Navidad). Lo pone en escena Acuario Teatro. Lina, pequeña y curiosa, baja al desván de una escuela",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-11-30",
-    "last_checked": "2026-12-16T23:04:00+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
     "id": "EVT-IA-8DE67CFD68",
     "title": "La mirada de Lino · Teatro en Navidad",
     "start": "2027-01-04",
@@ -6682,14 +6500,33 @@
     "audience": "Infantil y familiar",
     "source_name": "Ayuntamiento de Málaga · Teatro en Familia",
     "source_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "secondary_sources": [],
+    "secondary_sources": [
+      "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga"
+    ],
     "details": "Espectáculo visual y musical sobre una niña que explora un mundo de colores inspirado en Picasso. Entrada libre.",
     "evidence": "Programa municipal Teatro en Familia 2026–2027, páginas 21 y 27, confirma 'La mirada de Lino' de Acuario Teatro el lunes 4 de enero de 2027, teatro infantil y familiar a las 12:00 en Eduardo Ocón.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-10-30T09:55:49+00:00",
+    "last_checked": "2026-12-16T23:04:00+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "aliases": [
+      "EVT-494BE740C29E"
+    ],
+    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
+    "field_sources": {
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      },
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/la-mirada-de-lino-auditorio-eduardo-ocon-malaga",
+        "quote": "Paseo del Parque, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "address": "Paseo del Parque, s/n"
   },
   {
     "id": "EVT-IA-FC7BCA91DC",

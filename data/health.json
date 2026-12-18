@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T17:54:21+00:00",
+  "generated_at": "2026-12-18T10:25:01+00:00",
   "level": "attention",
-  "events": 249,
+  "events": 243,
   "sources": 86,
-  "catalog_drift": false,
+  "catalog_drift": true,
   "last_scan_snapshot": {
     "events": 249,
     "sources": 86
@@ -11,7 +11,7 @@
   "discoveries_pending": 783,
   "discoveries_unresolved": 868,
   "unverified_events": 54,
-  "known_age": 21,
+  "known_age": 20,
   "sources_never_checked": 3,
   "sources_failed": 8,
   "source_errors": [
@@ -57,16 +57,16 @@
     }
   ],
   "last_full_scan": "2026-12-16T23:02:51+00:00",
-  "days_since_full_scan": 0.8,
+  "days_since_full_scan": 1.5,
   "last_radar": "2026-12-16T23:14:12+00:00",
-  "days_since_radar": 0.8,
+  "days_since_radar": 1.5,
   "last_verifier": "2026-12-16T23:18:17+00:00",
-  "days_since_verifier": 0.8,
+  "days_since_verifier": 1.5,
   "cases_total": 564,
   "cases_to_investigate": 26,
   "cases_high_confidence": 24,
-  "cases_stale_high_confidence": 15,
-  "cases_uninvestigated_high_confidence": 8,
+  "cases_stale_high_confidence": 20,
+  "cases_uninvestigated_high_confidence": 14,
   "last_case_investigation": "2026-12-16T23:17:23+00:00",
   "last_broad_scout": "2026-12-16T23:14:13+00:00",
   "broad_scout_new_leads": 28,
@@ -74,17 +74,17 @@
   "ai_hunt_broad_candidates": 22,
   "ai_independent_published": 49,
   "ai_case_published": 28,
-  "age_missing": 228,
+  "age_missing": 223,
   "municipalities_with_events": 22,
   "coverage_by_town": {
-    "Málaga": 112,
-    "Fuengirola": 22,
+    "Málaga": 108,
+    "Fuengirola": 21,
     "Marbella": 18,
     "Benalmádena": 12,
     "Rincón de la Victoria": 11,
     "Torremolinos": 9,
-    "Nerja": 9,
     "Ronda": 8,
+    "Nerja": 8,
     "Estepona": 8,
     "Mijas": 7,
     "Alhaurín de la Torre": 7,
@@ -103,6 +103,6 @@
   "alerts": [
     "8 fuentes con error en su última consulta",
     "3 fuentes aún sin primera revisión",
-    "8 casos de alta confianza llevan más de 48 h sin investigar"
+    "14 casos de alta confianza llevan más de 48 h sin investigar"
   ]
 }
