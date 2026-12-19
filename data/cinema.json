@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:02:11+00:00",
+  "updated_at": "2026-12-19T16:59:10+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -21,15 +21,6 @@
             "12:20"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
-        },
-        {
-          "date": "2026-12-19",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-19",
@@ -430,15 +421,6 @@
       "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
       "showtimes": [
         {
-          "date": "2026-12-19",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
           "date": "2026-12-20",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
@@ -516,15 +498,6 @@
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
       "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
       "showtimes": [
-        {
-          "date": "2026-12-19",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
         {
           "date": "2026-12-20",
           "cinema": "mk2 Cines Miramar",
@@ -675,8 +648,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "16:00",
-            "17:00",
             "19:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -856,6 +827,7 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
+            "16:00",
             "17:00",
             "19:10"
           ],
@@ -944,6 +916,7 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
+            "16:00",
             "17:00",
             "19:10"
           ],
