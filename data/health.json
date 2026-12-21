@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:54:47+00:00",
+  "generated_at": "2026-12-21T21:01:54+00:00",
   "level": "attention",
   "events": 220,
   "sources": 86,
@@ -62,11 +62,11 @@
     }
   ],
   "last_full_scan": "2026-12-21T09:43:32+00:00",
-  "days_since_full_scan": 0.4,
+  "days_since_full_scan": 0.5,
   "last_radar": "2026-12-21T09:55:59+00:00",
-  "days_since_radar": 0.4,
+  "days_since_radar": 0.5,
   "last_verifier": "2026-12-21T09:58:51+00:00",
-  "days_since_verifier": 0.4,
+  "days_since_verifier": 0.5,
   "cases_total": 521,
   "cases_to_investigate": 23,
   "cases_high_confidence": 23,
