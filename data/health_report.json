@@ -1,51 +1,51 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T17:17:36.009592+00:00",
+  "generated_at": "2026-12-21T10:01:01.343272+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
-    "event": "schedule",
+    "event": "issues",
     "schedule_cron": null,
-    "run_id": "50655590445",
+    "run_id": "50772719975",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/50655590445",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/50772719975",
     "job_status": "success"
   },
   "last_success": {
-    "full_scan": "2026-12-16T23:02:51+00:00",
-    "radar": "2026-12-20T12:39:18+00:00",
-    "verifier": "2026-12-20T12:42:39+00:00",
-    "cases": "2026-12-20T12:44:29+00:00",
-    "case_investigation": "2026-12-20T12:41:45+00:00"
+    "full_scan": "2026-12-21T09:43:32+00:00",
+    "radar": "2026-12-21T09:55:59+00:00",
+    "verifier": "2026-12-21T09:58:51+00:00",
+    "cases": "2026-12-21T09:59:50+00:00",
+    "case_investigation": "2026-12-21T09:57:59+00:00"
   },
   "catalog": {
-    "events": 201,
+    "events": 220,
     "drift": false
   },
   "radar": {
-    "examined": 257,
-    "new_candidates": 2,
-    "warnings_count": 1
+    "examined": 1179,
+    "new_candidates": 93,
+    "warnings_count": 0
   },
   "verifier": {
     "examined": 30,
-    "published": 14,
-    "inaccessible": 3
+    "published": 0,
+    "inaccessible": 2
   },
   "cases": {
-    "total": 551,
-    "investigate": 22,
-    "resolved": 31,
-    "monitor": 207,
-    "low_priority": 286,
+    "total": 521,
+    "investigate": 23,
+    "resolved": 23,
+    "monitor": 223,
+    "low_priority": 251,
     "ai_queue": 20,
-    "high_priority": 21,
-    "stale_high_confidence": 20
+    "high_priority": 23,
+    "stale_high_confidence": 18
   },
   "investigation": {
-    "examined": 10,
-    "new_evidence": 39,
-    "skipped_same_day": 10,
-    "warnings_count": 0
+    "examined": 12,
+    "new_evidence": 60,
+    "skipped_same_day": 12,
+    "warnings_count": 1
   },
-  "sources_failed": 8
+  "sources_failed": 9
 }
