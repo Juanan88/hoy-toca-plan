@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:35:34+00:00",
+  "updated_at": "2026-12-23T18:12:18+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -15,16 +15,6 @@
       "showtimes": [
         {
           "date": "2026-12-23",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:20",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-23",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
@@ -34,59 +24,12 @@
         },
         {
           "date": "2026-12-23",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "Yelmo Cines Plaza Mayor",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-12-23",
           "cinema": "Yelmo Cines Vialia",
           "town": "Málaga",
           "times": [
             "15:50"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "12:30",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "Yelmo Cines Rincón de la Victoria",
-          "town": "Rincón de la Victoria",
-          "times": [
-            "15:45"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:15",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         },
         {
           "date": "2026-12-24",
@@ -113,7 +56,7 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "16:00"
+            "15:50"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -447,15 +390,6 @@
       "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
       "showtimes": [
         {
-          "date": "2026-12-23",
-          "cinema": "Yelmo Cines Plaza Mayor",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
           "date": "2026-12-24",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
@@ -487,33 +421,6 @@
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
       "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
       "showtimes": [
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:05"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
-        },
         {
           "date": "2026-12-24",
           "cinema": "mk2 Cines Miramar",
@@ -698,17 +605,6 @@
         },
         {
           "date": "2026-12-23",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:25",
-            "16:10",
-            "16:45"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-23",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
@@ -718,17 +614,6 @@
             "18:20"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00",
-            "17:00",
-            "19:10"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-23",
@@ -753,31 +638,9 @@
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
-            "12:25",
-            "16:00",
             "18:20"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "Yelmo Cines Rincón de la Victoria",
-          "town": "Rincón de la Victoria",
-          "times": [
-            "16:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:20",
-            "15:45",
-            "17:55"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         },
         {
           "date": "2026-12-24",
@@ -871,7 +734,7 @@
           "cinema": "mk2 Cines Miramar",
           "town": "Fuengirola",
           "times": [
-            "17:05",
+            "16:55",
             "19:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
@@ -957,7 +820,7 @@
           "town": "Fuengirola",
           "times": [
             "12:00",
-            "15:50"
+            "15:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
         },
@@ -1045,7 +908,7 @@
           "town": "Fuengirola",
           "times": [
             "12:00",
-            "15:50"
+            "15:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
         },
@@ -1135,7 +998,7 @@
           "town": "Fuengirola",
           "times": [
             "12:00",
-            "16:05",
+            "15:55",
             "18:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
@@ -1154,7 +1017,8 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "17:00"
+            "17:00",
+            "19:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -1225,7 +1089,7 @@
           "town": "Fuengirola",
           "times": [
             "12:00",
-            "16:05",
+            "15:55",
             "18:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
@@ -1245,7 +1109,8 @@
           "town": "Málaga",
           "times": [
             "12:10",
-            "17:00"
+            "17:00",
+            "19:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
@@ -1323,24 +1188,6 @@
             "17:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "12:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-23",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "12:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
         },
         {
           "date": "2026-12-24",
