@@ -500,8 +500,53 @@ function renderHealth(){
   (failures?'<p><strong>Detalle de fuentes fallidas:</strong></p><ul>'+failures+'</ul>':'');
 }
 function renderSources(){const q=$('searchSource').value.trim().toLocaleLowerCase('es');const rows=state.sources.filter(s=>[s.name,s.type,s.area,s.notes].some(v=>String(v||'').toLocaleLowerCase('es').includes(q)));$('sources').innerHTML=rows.map(s=>`<article class="source-card"><div><span class="pill soft">${safe(s.priority||'Normal')}</span><span class="pill ${s.status==='pendiente'?'pending':''}">${safe(s.status||'Pendiente')}</span></div><h3>${safe(s.name)}</h3><p>${safe(s.type)} · ${safe(s.area)}</p><p>${safe(s.notes||'')}</p>${link(s.url)?`<a href="${safe(link(s.url))}" target="_blank" rel="noopener noreferrer">Visitar fuente ↗</a>`:''}</article>`).join('')||'<div class="empty">No hay fuentes con este filtro.</div>';const suggestions=state.suggestions||[];$('sourceSuggestions').innerHTML=suggestions.length?suggestions.map(s=>`<article class="source-card"><span class="pill pending">Candidata</span><h3>${safe(s.name||s.domain)}</h3><p>${safe(s.reason||'Pendiente de valorar')}</p>${link(s.url)?`<a href="${safe(link(s.url))}" target="_blank" rel="noopener noreferrer">Revisar fuente ↗</a>`:''}</article>`).join(''):'<div class="empty">Sin propuestas nuevas. El catálogo no incorpora dominios sin revisión.</div>';}
-async function getJson(name){const res=await fetch('data/'+name+'.json',{cache:'no-store'});if(!res.ok)throw new Error(name+': HTTP '+res.status);return res.json();}
-async function init(){try{$('reloadData').hidden=true;const events=await getJson('events');if(!Array.isArray(events))throw new Error('events.json inválido');const optional=await Promise.all(['sources','discoveries','source_suggestions','status','radar_status','verification_status','health','cinema'].map(n=>getJson(n).catch(()=>n==='cinema'?{movies:[]}:['status','radar_status','verification_status','health'].includes(n)?{}:[])));const [sources,discoveries,suggestions,status,radar,verification,health,cinema]=optional;Object.assign(state,{events,sources:Array.isArray(sources)?sources:[],discoveries:Array.isArray(discoveries)?discoveries:[],suggestions:Array.isArray(suggestions)?suggestions:[],status:status||{},radar:radar||{},verification:verification||{},health:health||{},cinema:cinema&&Array.isArray(cinema.movies)?cinema:{movies:[]}});choices('town',[...new Set(events.filter(relevant).map(e=>e.town))]);choices('category',[...new Set(events.filter(relevant).map(e=>e.category))]);statusMessage();stats();syncAgeControl();renderEvents();renderCalendar();syncExplorerView();renderAdvanceBookings();renderCinema();}catch(e){$('statusLine').classList.add('warn');$('statusLine').textContent='No se pudo cargar la agenda. Comprueba la conexión y vuelve a intentarlo.';$('reloadData').hidden=false;document.querySelector('.diagnostics').open=true;$('projectInfo').open=true;$('cards').innerHTML='<div class="empty">No se pudo cargar la agenda. Usa el botón de reintentar de la sección de actualización.</div>';console.error(e);}}
+function distinctEvents(rows){
+  const result=[], positions=new Map();
+  for(const e of rows){
+    const fields=[e.title,e.town,e.venue,e.start,e.end,e.time,e.source_url];
+    if(!fields.every(Boolean)||!['pendiente','publicada_en_fuente'].includes(e.status)||
+       e.cancelled_occurrences?.length||e.sessions?.length){
+      result.push(e);
+      continue;
+    }
+    const key=JSON.stringify([...fields,e.reservation_url]);
+    const i=positions.get(key);
+    if(i===undefined){
+      positions.set(key,result.length);
+      result.push(e);
+      continue;
+    }
+    const old=result[i];
+    // Two explicit calendars can describe separate performances.
+    if(old.occurrences?.length && e.occurrences?.length &&
+       JSON.stringify(old.occurrences)!==JSON.stringify(e.occurrences)){
+      result.push(e);
+      continue;
+    }
+    const rank=row=>2*Number(!!row.occurrences?.length)+Number(row.status==='publicada_en_fuente');
+    if(rank(e)>rank(old))result[i]=e;
+  }
+  return result;
+}
+
+async function getJson(name){
+  for(let attempt=0;attempt<2;attempt++){
+    let res;
+    try{
+      res=await fetch('data/'+name+'.json',{
+        cache:'no-store',
+        signal:globalThis.AbortSignal?.timeout?.(10000)
+      });
+      if(!res.ok)throw new Error(name+': HTTP '+res.status);
+      return await res.json();
+    }catch(error){
+      if(attempt || (res && !res.ok && res.status<500 && res.status!==408))throw error;
+      await new Promise(resolve=>setTimeout(resolve,500));
+    }
+  }
+}
+
+async function init(){try{$('reloadData').hidden=true;const rows=await getJson('events');if(!Array.isArray(rows))throw new Error('events.json inválido');const events=distinctEvents(rows);const optional=await Promise.all(['sources','discoveries','source_suggestions','status','radar_status','verification_status','health','cinema'].map(n=>getJson(n).catch(()=>n==='cinema'?{movies:[]}:['status','radar_status','verification_status','health'].includes(n)?{}:[])));const [sources,discoveries,suggestions,status,radar,verification,health,cinema]=optional;Object.assign(state,{events,sources:Array.isArray(sources)?sources:[],discoveries:Array.isArray(discoveries)?discoveries:[],suggestions:Array.isArray(suggestions)?suggestions:[],status:status||{},radar:radar||{},verification:verification||{},health:health||{},cinema:cinema&&Array.isArray(cinema.movies)?cinema:{movies:[]}});choices('town',[...new Set(events.filter(relevant).map(e=>e.town))]);choices('category',[...new Set(events.filter(relevant).map(e=>e.category))]);statusMessage();stats();syncAgeControl();renderEvents();renderCalendar();syncExplorerView();renderAdvanceBookings();renderCinema();}catch(e){$('statusLine').classList.add('warn');$('statusLine').textContent='No se pudo cargar la agenda. Comprueba la conexión y vuelve a intentarlo.';$('reloadData').hidden=false;document.querySelector('.diagnostics').open=true;$('projectInfo').open=true;$('cards').innerHTML='<div class="empty">No se pudo cargar la agenda. Usa el botón de reintentar de la sección de actualización.</div>';console.error(e);}}
 // Dos modos de explorar sin acumular dos listados verticales.
 let activeView='reservas';
 function viewFromUrl(){return window.location.hash==='#cine'?'cine':window.location.hash==='#agenda'?'agenda':'reservas';}
