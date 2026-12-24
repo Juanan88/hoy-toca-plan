@@ -1,13 +1,13 @@
 {
-  "last_run": "2026-12-21T09:43:32+00:00",
-  "checked": 74,
-  "attempted": 83,
-  "failed": 9,
-  "new_events": 62,
-  "new_discoveries": 129,
+  "last_run": "2026-12-24T14:05:31+00:00",
+  "checked": 77,
+  "attempted": 85,
+  "failed": 8,
+  "new_events": 78,
+  "new_discoveries": 120,
   "new_sources_suggested": 0,
   "merged_duplicates": 0,
-  "sources_without_structured_events": 67,
+  "sources_without_structured_events": 70,
   "errors": [
     {
       "source": "Teatro Cervantes y Echegaray",
@@ -18,20 +18,20 @@
       "reason": "403 Client Error: Forbidden for url: https://www.teatrocervantes.com/es/programacion/teatro-echegaray/"
     },
     {
-      "source": "Turismo Estepona",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "source": "SERpeques / Cadena SER Málaga",
+      "reason": "enlace secundario: 403 Client Error: Forbidden for url: https://cadenaser.com/audio/1797857926579/"
     },
     {
       "source": "CC Vialia Málaga",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no permite esta ruta"
     },
     {
       "source": "Turismo Costa del Sol",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no pudo comprobarse: HTTP 405"
     },
     {
       "source": "Ayuntamiento Torremolinos",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no permite esta ruta"
     },
     {
       "source": "Cultura Antequera · talleres municipales 2026/27",
@@ -43,15 +43,15 @@
     },
     {
       "source": "Entradas.com Málaga · espectáculos",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no pudo comprobarse: ReadTimeout"
     },
     {
       "source": "AVV Teatinos Ciudad de la Justicia",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no permite esta ruta"
     },
     {
       "source": "Luces de La Concepción · espectáculo navideño",
-      "reason": "robots.txt no permite o no pudo comprobarse"
+      "reason": "robots.txt no pudo comprobarse: HTTP 403"
     },
     {
       "source": "Benalmádena · calendario municipal de cultura",
@@ -59,10 +59,10 @@
     }
   ],
   "scan_partial": false,
-  "scan_elapsed_seconds": 676.5,
+  "scan_elapsed_seconds": 612.1,
   "sources_pending_next_cycle": 0,
-  "total_events": 204,
-  "total_sources": 86,
+  "total_events": 263,
+  "total_sources": 88,
   "method": "rastreo prudente por fuentes, enlaces estacionales y JSON-LD con validación geográfica",
   "caveat": "No se garantizan plazas ni exhaustividad; comprobar organizador.",
   "gtm_watch_diagnostics": [
@@ -83,6 +83,6 @@
       "result": "rejected_by_parser"
     }
   ],
-  "last_expiration_check": "2026-12-23T14:08:57+00:00",
-  "expired_removed_this_run": 8
+  "last_expiration_check": "2026-12-24T14:21:17+00:00",
+  "expired_removed_this_run": 0
 }
