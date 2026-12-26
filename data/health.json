@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:40:55+00:00",
+  "generated_at": "2026-12-26T17:39:08+00:00",
   "level": "attention",
   "events": 253,
   "sources": 88,
@@ -59,9 +59,9 @@
   "last_full_scan": "2026-12-24T14:05:31+00:00",
   "days_since_full_scan": 2.1,
   "last_radar": "2026-12-26T13:28:55+00:00",
-  "days_since_radar": 0.1,
+  "days_since_radar": 0.2,
   "last_verifier": "2026-12-26T13:32:10+00:00",
-  "days_since_verifier": 0.1,
+  "days_since_verifier": 0.2,
   "cases_total": 526,
   "cases_to_investigate": 19,
   "cases_high_confidence": 19,
