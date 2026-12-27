@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:08:15+00:00",
+  "updated_at": "2026-12-27T17:29:54+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -125,16 +125,6 @@
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
       "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
       "showtimes": [
-        {
-          "date": "2026-12-27",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "12:10",
-            "16:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
         {
           "date": "2026-12-28",
           "cinema": "mk2 Cines Miramar",
@@ -387,15 +377,6 @@
       "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
       "showtimes": [
         {
-          "date": "2026-12-27",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "12:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
           "date": "2026-12-28",
           "cinema": "mk2 Cines Miramar",
           "town": "Fuengirola",
@@ -528,8 +509,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "12:10",
-            "17:00",
             "19:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -913,15 +892,6 @@
             "17:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
-        },
-        {
-          "date": "2026-12-27",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-28",
