@@ -957,79 +957,6 @@
     "secondary_sources": []
   },
   {
-    "id": "EVT-EC6F1EF5EA38",
-    "title": "JABETÍN TEATRO – PINOCHO",
-    "start": "2026-12-20",
-    "end": "2026-12-27",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "La Cochera Cabaret",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "10 EUR",
-    "duration_minutes": null,
-    "address": "Av. de los Guindos, 19",
-    "reservation_url": "https://lacocheracabaret.com/evento/jabetin-teatro-pinocho/",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/jabetin-teatro-pinocho-la-cochera-malaga",
-        "quote": "Av. de los Guindos, 19",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/jabetin-teatro-pinocho-la-cochera-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/jabetin-teatro-pinocho-la-cochera-malaga",
-    "status": "pendiente",
-    "details": "Pinocho, de Jabetín Teatro, llega a La Cochera Cabaret de Málaga los domingos 20 y 27 de diciembre de 2026 a las 12:00. La compañía malagueña lleva a escena, dentro de su colección Los cuentos del Conejo Blanco, la historia del carpintero Gepetto, que solo deseaba ser padre, y del muñeco de madera · Fechas de programación: consultar los días concretos de función.",
-    "schedule_unconfirmed": true,
-    "occurrences": null,
-    "first_seen": "2026-11-02",
-    "last_checked": "2026-12-21T09:45:39+00:00",
-    "origin": "json-ld",
-    "secondary_sources": [
-      "https://informalaga.es/agenda/jabetin-teatro-pinocho-yhrdh"
-    ],
-    "aliases": [
-      "EVT-240E27CCF149"
-    ]
-  },
-  {
-    "id": "EVT-64D81F086C55",
-    "title": "Poblado de Navidad de Álora",
-    "start": "2026-12-20",
-    "end": "2026-12-27",
-    "time": "Por confirmar",
-    "town": "Álora",
-    "venue": "Mirador de la plaza de la Legión",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "pendiente",
-    "details": "Poblado navideño con actividades gratuitas en el mirador de la plaza de la Legión, los días 20, 24 y 27 de diciembre. · Fechas de programación: consultar los días concretos de función.",
-    "schedule_unconfirmed": true,
-    "occurrences": null,
-    "first_seen": "2026-12-21",
-    "last_checked": "2026-12-21T09:45:39+00:00",
-    "origin": "json-ld"
-  },
-  {
     "id": "EVT-DDD72F7B3295",
     "title": "Campamento de Navidad en el Jardín Botánico La Concepción",
     "start": "2026-12-21",
@@ -1301,7 +1228,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1359,89 +1286,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-IA-AB94511383",
-    "title": "Escape Room Odio la Navidad",
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "time": "12:00–14:00 y 17:00–20:00",
-    "town": "Estepona",
-    "venue": "Centro Cultural Padre Manuel",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Estepona",
-    "source_url": "https://ayuntamiento.estepona.es/agenda/programa-de-actividades-culturales-y-de-ocio-para-navidad",
-    "secondary_sources": [],
-    "details": "Programa municipal identifica el escape room del 26 y 27 como evento para disfrutar en familia.",
-    "evidence": "Programa municipal identifica el escape room del 26 y 27 como evento para disfrutar en familia.",
-    "first_seen": "2026-12-02",
-    "last_checked": "2026-12-02T09:20:34+00:00",
-    "origin": "Investigación IA independiente, con fuente",
-    "discovery_channel": "ai_independent",
-    "status": "por_contrastar",
-    "schedule_unconfirmed": true
-  },
-  {
-    "id": "EVT-D6A3047559CE",
-    "title": "Gran Fiesta Medieval de Navidad de Fuengirola",
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "time": "11:00",
-    "town": "Fuengirola",
-    "venue": "Avenida Condes de San Isidro y calles del centro",
-    "category": "Talleres y aprendizaje",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "pendiente",
-    "details": "Fiesta medieval con juegos, talleres infantiles, pasacalles, cetrería y puestos de época el 26 y 27 de diciembre.",
-    "schedule_unconfirmed": true,
-    "occurrences": null,
-    "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
-  },
-  {
-    "id": "EVT-IA-568522F65D",
-    "title": "La Navidad se ha perdido en Laberintus Park",
-    "start": "2026-12-26",
-    "end": "2026-12-27",
-    "time": "10:30–14:00 y 15:00–17:30",
-    "town": "Humilladero",
-    "venue": "Laberintus Park",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Adulto 12 €, niño 10 €, pack familiar 40 € en taquilla",
-    "audience": "Infantil y familiar",
-    "source_name": "Laberintus Park",
-    "source_url": "https://www.laberintuspark.com/navidad-antequera/",
-    "secondary_sources": [],
-    "details": "El organizador anuncia un juego navideño para familias con niños, cinco pruebas y personajes en el laberinto los días 26 y 27 de diciembre.",
-    "evidence": "El organizador anuncia un juego navideño para familias con niños, cinco pruebas y personajes en el laberinto los días 26 y 27 de diciembre.",
-    "first_seen": "2026-12-09",
-    "last_checked": "2026-12-09T09:17:07+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
-    "status": "por_contrastar",
-    "schedule_unconfirmed": true
   },
   {
     "id": "EVT-61930A9D8B94",
@@ -1479,7 +1326,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": [
       "https://teatromalaga.com/cartelera/tuc-echegaray-malaga"
@@ -1575,7 +1422,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -1636,8 +1483,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-795D633A3BC1",
@@ -1670,8 +1518,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-8A63061925E0",
@@ -1704,351 +1553,59 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-IA-6BF9A16FBC",
-    "title": "Algo especial · Teatro en Navidad",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio Eduardo Ocón",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Entrada libre",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Málaga · Teatro en Familia",
-    "source_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "secondary_sources": [
-      "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga"
-    ],
-    "details": "Historia navideña sobre amistad, empatía y generosidad, para público infantil y familiar. Entrada libre.",
-    "evidence": "Programa oficial Teatro en Familia 2026–2027, páginas 20 y 23, anuncia el 27 de diciembre 'Algo especial' a las 12:00 en el Eduardo Ocón, teatro infantil y familiar; sinopsis de la búsqueda del regalo perfecto.",
-    "first_seen": "2026-10-30",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "Investigación IA independiente, con fuente",
-    "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente",
-    "aliases": [
-      "EVT-F5EFF6944E3D"
-    ],
-    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
-        "quote": "Paseo del Parque, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/algo-especial-auditorio-eduardo-ocon-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "address": "Paseo del Parque, s/n",
-    "duration_minutes": null,
-    "schedule_unconfirmed": false,
-    "occurrences": null
-  },
-  {
-    "id": "EVT-304B08621ED5",
-    "title": "EL LAGO DE LOS CISNES",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "16:30",
-    "town": "Málaga",
-    "venue": "Teatro Cervantes",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "18.43 EUR",
-    "duration_minutes": null,
-    "address": "C. Ramos Marín, s/n",
-    "reservation_url": "https://www.teatrocervantes.com/es/genero/danza/danza-malaga-2026/el-lago-de-los-cisnes-2185",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/el-lago-de-los-cisnes-cervantes-malaga",
-        "quote": "C. Ramos Marín, s/n",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/el-lago-de-los-cisnes-cervantes-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/el-lago-de-los-cisnes-cervantes-malaga",
-    "status": "publicada_en_fuente",
-    "details": "El lago de los cisnes, por el Ballet Clásico Internacional, se representa en el Teatro Cervantes de Málaga el domingo 27 de diciembre de 2026, con funciones a las 16:30 y a las 19:30. El príncipe Sigfrido conoce en el bosque a Odette, una princesa convertida en cisne por el mago Von Rothbart, y pro",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-7090BB64BAB5",
-    "title": "Entrega de llaves de la ciudad a los Reyes Magos en Ronda",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "17:30",
-    "town": "Ronda",
-    "venue": "Teatro Municipal Vicente Espinel",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Acto de entrega de las llaves de la ciudad a los Reyes Magos en el Teatro Municipal Vicente Espinel, el domingo 27 de diciembre a las 17:30.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
   {
-    "id": "EVT-774BD7B8012F",
-    "title": "Entrega de llaves de la ciudad a los Reyes Magos en Ronda",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "18:00",
-    "town": "Ronda",
-    "venue": "Teatro Municipal Vicente Espinel",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Acto de entrega de las llaves de la ciudad a los Reyes Magos en el Teatro Municipal Vicente Espinel, el domingo 27 de diciembre a las 18:00.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-17",
-    "last_checked": "2026-12-16T23:04:12+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-IA-8EB669F32C",
-    "title": "Gran fiesta infantil de Navidad",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "17:00",
-    "town": "Málaga",
-    "venue": "Carpa Navideña del Parque de Atracciones, calle Decano Agustín Moreno",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "No indicada",
-    "price_label": "Por confirmar",
-    "audience": "Infantil y familiar",
-    "source_name": "Ayuntamiento de Málaga",
-    "source_url": "https://www.malaga.eu/visorcontenido/AGDDocumentDisplayer/48469/DocumentoAgenda48469",
-    "secondary_sources": [],
-    "details": "Fiesta infantil con espectáculo, animación y bingo musical.",
-    "evidence": "Fiesta infantil con espectáculo, animación y bingo musical.",
-    "first_seen": "2026-12-06",
-    "last_checked": "2026-12-06T09:09:58+00:00",
-    "origin": "Investigación IA programada, con fuente",
-    "discovery_channel": "ai_case",
-    "status": "publicada_en_fuente"
-  },
-  {
-    "id": "EVT-TXT-B51457D2BF",
-    "title": "Qué ver en Estepa en Navidad 2026: 7 paradas y un plan en familia el 26 y 27 de diciembre",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "Por confirmar",
-    "town": "Humilladero",
+    "id": "EVT-TXT-6682C9A5C4",
+    "title": "CINE FAMILIAR DE NAVIDAD",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "12:00",
+    "town": "Benalmádena",
     "venue": "Por confirmar",
     "category": "Otros planes familiares",
     "age_min": null,
     "age_max": null,
     "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
+    "price_label": "Gratis",
     "duration_minutes": null,
     "address": null,
     "reservation_required": null,
     "reservation_url": null,
     "field_sources": {
       "start": {
-        "source_url": "https://www.laberintuspark.com/estepa-en-navidad/",
-        "quote": "Qué ver en Estepa en Navidad 2026: 7 paradas y un plan en familia el 26 y 27 de diciembre Qué ver en Estepa en Navidad 2026: luces, mantecados y Ciudad de Chocolate, más La Navidad",
+        "source_url": "https://www.benalmadena.es/agenda/A8135/CINE-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "enda Mensual Semanal Hoy Diary in English Calendario de Actividades Delegación de cultura CINE FAMILIAR DE NAVIDAD 28/12/2026 Compartir Localización : Casa de la Cultura CINE FAMIL",
         "evidence": "Fecha futura explícita vinculada al evento."
       },
       "town": {
-        "source_url": "https://www.laberintuspark.com/estepa-en-navidad/",
-        "quote": "Humilladero",
-        "evidence": "Municipio heredado del ámbito inequívoco de la fuente oficial."
+        "source_url": "https://www.benalmadena.es/agenda/A8135/CINE-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "Benalmádena",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
       },
       "audience": {
-        "source_url": "https://www.laberintuspark.com/estepa-en-navidad/",
+        "source_url": "https://www.benalmadena.es/agenda/A8135/CINE-FAMILIAR-DE-NAVIDAD.html",
         "quote": "infantil/familiar",
         "evidence": "El evento se presenta explícitamente como infantil o familiar."
-      },
-      "corroboration": {
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CaFltcDJaTFdvWXBfdzN5b0VwNkN2RlZaRkhDQ0VFaWpfd283QmljeXgzeGJnTS16eG95S1dyLWlRb09zV2t2LUp5aVJyQVpSelRNb3NTbExnNzk2Q2c?oc=5",
-        "quote": "Qué ver en Estepa en Navidad 2026: 7 paradas entre mantecados, luces y miradores - Laberintus Park",
-        "evidence": "Segunda fuente independiente con varias palabras relevantes coincidentes."
       }
     },
     "audience": "Infantil y familiar",
-    "source_name": "Laberintus Park · eventos y Halloween",
-    "source_url": "https://www.laberintuspark.com/estepa-en-navidad/",
+    "source_name": "Ayuntamiento Benalmádena",
+    "source_url": "https://www.benalmadena.es/agenda/A8135/CINE-FAMILIAR-DE-NAVIDAD.html",
     "status": "publicada_en_fuente",
-    "details": "Qué ver en Estepa en Navidad 2026: luces, mantecados y Ciudad de Chocolate, más La Navidad se ha perdido, evento en familia el 26 y 27 de diciembre.",
+    "details": "Información y acceso a los servicios del Ayuntamiento de Benalmádena (Málaga - Costa del Sol - Andalucía). Sede Electrónica, Transparencia, Redes sociales, Información y búsqueda sobre Alojamientos, Puntos de Interés, Videos, Imágenes del Municipio, su Historia, Meteorología, Geografía, etc.",
     "schedule_unconfirmed": false,
     "occurrences": null,
     "interval_kind": null,
     "schedule_note": null,
-    "first_seen": "2026-12-21",
-    "last_checked": "2026-12-23T14:06:43+00:00",
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:14:11+00:00",
     "origin": "evidencia textual automatizada",
-    "confidence_score": 100,
+    "confidence_score": 95,
     "verification_method": "evidencia textual fuerte",
-    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio de fuente oficial fija · fuente aprobada del catálogo · titular coherente con la pista"
-  },
-  {
-    "id": "EVT-12E33106D08D",
-    "title": "Teatro en familia: «Luces, magia… ¡¡¡Navidad!!!»",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "12:00",
-    "town": "Málaga",
-    "venue": "Auditorio del Parque de Playa Virginia",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Gratis",
-    "duration_minutes": null,
-    "address": "El Palo",
-    "reservation_url": null,
-    "field_sources": {
-      "address": {
-        "source_url": "https://informalaga.es/agenda/teatro-en-familia-luces-magia-navidad-nssgm",
-        "quote": "El Palo",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Radar · informalaga.es",
-    "source_url": "https://informalaga.es/agenda/teatro-en-familia-luces-magia-navidad-nssgm",
-    "status": "publicada_en_fuente",
-    "details": "Teatro familiar navideño en el auditorio del parque de Playa Virginia, dentro de La Navidad del Este.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-25",
-    "last_checked": "2026-12-25T14:06:56+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-0A56BA3DE036",
-    "title": "X San Silvestre de Torremolinos",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "10:30",
-    "town": "Torremolinos",
-    "venue": "De la plaza Federico García Lorca a la plaza Costa del Sol",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Sale de la plaza Federico García Lorca y llega a la plaza Costa del Sol. Concentración e inscripciones desde las 9:30; la inscripción es un donativo para el comedor social de Emaús.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
-    "id": "EVT-A9563EE10C54",
-    "title": "XIV Carrera San Silvestre «Kilómetro Solidario» de Rincón de la Victoria",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "12:00",
-    "town": "Rincón de la Victoria",
-    "venue": "Paseo Marítimo, junto a la Oficina de Turismo",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Carrera popular solidaria el domingo 27 de diciembre a las 12:00 en el paseo marítimo, junto a la Oficina de Turismo.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld",
-    "secondary_sources": []
-  },
-  {
-    "id": "EVT-0AFEC7B18855",
-    "title": "XXVIII Navidad Flamenca de Antequera",
-    "start": "2026-12-27",
-    "end": "2026-12-27",
-    "time": "18:00",
-    "town": "Antequera",
-    "venue": "Plaza del Coso Viejo",
-    "category": "Otros planes familiares",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "Por confirmar",
-    "duration_minutes": null,
-    "address": null,
-    "reservation_url": null,
-    "field_sources": {},
-    "audience": "Consultar organizador",
-    "source_name": "InforMálaga",
-    "source_url": "https://informalaga.es/especiales/navidad-2026/",
-    "status": "publicada_en_fuente",
-    "details": "Flamenco y villancicos con Las Soles, Las Carlotas y María de la Colina en la plaza del Coso Viejo, el domingo 27 de diciembre a las 18:00. Estaba anunciada para el sábado 19.",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
   },
   {
     "id": "EVT-IA-C86C8F2989",
@@ -2115,7 +1672,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:12:02+00:00",
+    "last_checked": "2026-12-28T17:04:54+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -2227,6 +1784,71 @@
     "origin": "json-ld"
   },
   {
+    "id": "EVT-D4D8FCE36CF4",
+    "title": "Cine infantil de Navidad en Colmenar",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "17:00",
+    "town": "Colmenar",
+    "venue": "Casa de la Cultura",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/cine-infantil-de-navidad-en-colmenar-9xvb7",
+    "status": "publicada_en_fuente",
+    "details": "Sesión de cine infantil en la Casa de la Cultura.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:13:51+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-707CFA82C316",
+    "title": "Destino: Navidad en Muelle Uno 2026-2027 en Málaga",
+    "start": "2026-12-28",
+    "end": "2026-12-29",
+    "time": "12:00",
+    "town": "Málaga",
+    "venue": "Muelle Uno",
+    "category": "Lectura y cuentos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/navidad-muelleuno-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "La Navidad vuelve a Muelle Uno con una amplia programación familiar que incluye la nueva Casita de Papá Noel, talleres creativos, cuentacuentos, visitas de personajes navideños, conciertos, espectáculos infantiles y actividades al aire libre junto al mar. Desde finales de noviembre hasta principios de enero, el paseo del puerto se transforma en uno de los principales puntos de encuentro navideños de Málaga para disfrutar con niños y en familia. L",
+    "schedule_unconfirmed": false,
+    "occurrences": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:00:26+00:00",
+    "origin": "json-ld",
+    "aliases": [
+      "EVT-6147C16FB2D0"
+    ],
+    "interval_kind": "recurring_dates",
+    "schedule_note": "Solo los días concretos indicados.",
+    "secondary_sources": []
+  },
+  {
     "id": "EVT-0BED087612F5",
     "title": "FALTÁNDONOS AL RESPETO",
     "start": "2026-12-28",
@@ -2262,8 +1884,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-B626ED2FDC36",
@@ -2290,9 +1913,72 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-0927384FE513",
+    "title": "La Cochera Cirquera llena de circo en familia la Navidad de Málaga",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "18:00",
+    "town": "Málaga",
+    "venue": "La Cochera Cabaret",
+    "category": "Otros planes familiares",
+    "age_min": 5,
+    "age_max": null,
+    "age_label": "Desde 5 años",
+    "price_label": "9 EUR",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/la-cochera-cirquera-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "Malabares, monociclos, equilibrios y mucho humor: La Cochera Cirquera convierte La Cochera Cabaret de Málaga en una pequeña carpa durante tres días de Navidad, del sábado 26 al lunes 28 de diciembre de 2026. Cada jornada trae una compañía distinta, con funciones de menos de una hora pensadas para público familiar y niños a partir de 5 años. Es una forma sencilla de llenar las mañanas y tardes de vacaciones escolares sin salir de la capital. Lo es",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:00:26+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-138316448D70",
+    "title": "Musical «El Rey León» en La Cala de Mijas",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "20:00",
+    "town": "Mijas",
+    "venue": "Parking del Bulevar",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "La Cala de Mijas",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/musical-el-rey-leon-en-la-cala-de-mijas-ghqux",
+        "quote": "La Cala de Mijas",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/musical-el-rey-leon-en-la-cala-de-mijas-ghqux",
+    "status": "publicada_en_fuente",
+    "details": "Musical infantil «El Rey León» en el Parking del Bulevar de La Cala de Mijas.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-FF7AEC54F1",
@@ -2359,6 +2045,80 @@
     "schedule_note": "Horarios publicados por sesión: 28/12: 11:00; 29/12: 11:00–13:00; 30/12: 11:00–13:00"
   },
   {
+    "id": "EVT-4A9C108B9FCA",
+    "title": "Navidad en Muelle Uno",
+    "start": "2026-12-28",
+    "end": "2026-12-29",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "Muelle Uno",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/zoco-muelleuno-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "El Mercado de Navidad más bonito en Muelle Uno, Puerto de Málaga ✨🎄 La magia navideña vuelve a brillar frente al mar con uno de los planes imprescindibles de estas fechas: el Mercado de Navidad de Muelle Uno, abierto todos los días de 10:00 a 22:00h en el Puerto de Málaga. Pasear por el Mercado de Navidad de Muelle Uno es como entrar en un cuento: encontrarás puestos de moda, complementos artesanales, decoración navideña, juguetes, ideas para reg",
+    "schedule_unconfirmed": false,
+    "occurrences": [
+      "2026-12-28",
+      "2026-12-29"
+    ],
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:00:26+00:00",
+    "origin": "json-ld",
+    "aliases": [
+      "EVT-A6109EFA655B"
+    ],
+    "interval_kind": "recurring_dates",
+    "schedule_note": "Solo los días concretos indicados.",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-B4211A958C4A",
+    "title": "Navidad y Reyes en Nerja: Nochevieja en el Balcón de Europa y cabalgata",
+    "start": "2026-12-28",
+    "end": "2026-12-30",
+    "time": "18:00",
+    "town": "Nerja",
+    "venue": "Nerja",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/navidad-nerja/",
+    "status": "publicada_en_fuente",
+    "details": "Nerja cierra la Navidad a lo grande entre la plaza de España y el Balcón de Europa: minicampanadas infantiles y zambombá hoy, chocolatada el día 30, Nochevieja con fuegos artificiales sobre el mar y cabalgata de Reyes el 5 de enero. El plan de pueblo blanco con vistas al Mediterráneo para despedir el año y recibir a los Reyes. Lo esencial de un vistazo Fechas: 28, 30 y 31 de diciembre de 2026 y 3, 5 y 6 de enero de 2027 Lugares: plaza de España,",
+    "schedule_unconfirmed": false,
+    "occurrences": [
+      "2026-12-28",
+      "2026-12-30"
+    ],
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:00:26+00:00",
+    "origin": "json-ld",
+    "aliases": [
+      "EVT-AFD03655C61C"
+    ],
+    "interval_kind": "recurring_dates",
+    "schedule_note": "Solo los días concretos indicados.",
+    "secondary_sources": []
+  },
+  {
     "id": "EVT-IA-0B89EE9535",
     "title": "Parque de Navidad con hinchables",
     "start": "2026-12-28",
@@ -2410,7 +2170,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -2436,7 +2196,7 @@
     "details": "Tragicomedia visual sin palabras y con clown sobre una payasa que busca su libertad e identidad. Entrada libre.",
     "evidence": "El programa municipal Teatro en Familia 2026–2027, páginas 20 y 24, confirma 28 diciembre 'Se busca' de Sésamo Teatro, teatro infantil y familiar, a las 12:00 en el Eduardo Ocón.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -2462,13 +2222,128 @@
     "occurrences": null
   },
   {
+    "id": "EVT-8C359B856AB3",
+    "title": "Talleres familiares e infantiles en el Museo Picasso Málaga",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "11:30",
+    "town": "Málaga",
+    "venue": "Museo Picasso Málaga",
+    "category": "Talleres y aprendizaje",
+    "age_min": 4,
+    "age_max": 12,
+    "age_label": "4–12 años",
+    "price_label": "25 EUR",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Más Málaga",
+    "source_url": "https://mmalaga.es/agenda/taller-familiar-museo-picasso-malaga/",
+    "status": "publicada_en_fuente",
+    "details": "Los talleres familiares e infantiles del Museo Picasso Málaga convierten las salas del Palacio de Buenavista en un espacio para crear en familia. Esta Navidad, el museo propone «Laboratorio de inviernos», tres mañanas de arte y ciencia para niños y niñas de 4 a 12 años, del 28 al 30 de diciembre de 2026. Lo esencial de un vistazo Fechas: 28, 29 y 30 de diciembre de 2026, de 10:00 a 14:00 h (ludoteca opcional desde las 9:00 h, incluida en el preci",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:00:26+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-TXT-8C8B772106",
+    "title": "Talleres infantiles y cuentacuentos en los poblados navideños",
+    "start": "2026-12-28",
+    "end": "2027-01-03",
+    "time": "Por confirmar",
+    "town": "Mijas",
+    "venue": "Por confirmar",
+    "category": "Lectura y cuentos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_required": null,
+    "reservation_url": null,
+    "field_sources": {
+      "start": {
+        "source_url": "https://informalaga.es/agenda/talleres-infantiles-y-cuentacuentos-en-los-poblados-navidenos-2026-12-19",
+        "quote": "dejas medir tu visita con Google Analytics y saber si vuelves? Nos ayuda a mejorar el portal. Más detalle . Lunes, 28 de diciembre 15º · Parcialmente nublado Inicio Noticias Hemero",
+        "evidence": "Fecha futura explícita vinculada al evento."
+      },
+      "town": {
+        "source_url": "https://informalaga.es/agenda/talleres-infantiles-y-cuentacuentos-en-los-poblados-navidenos-2026-12-19",
+        "quote": "Mijas",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
+      },
+      "audience": {
+        "source_url": "https://informalaga.es/agenda/talleres-infantiles-y-cuentacuentos-en-los-poblados-navidenos-2026-12-19",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
+      }
+    },
+    "audience": "Infantil y familiar",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/talleres-infantiles-y-cuentacuentos-en-los-poblados-navidenos-2026-12-19",
+    "status": "publicada_en_fuente",
+    "details": "Talleres infantiles y cuentacuentos en los poblados navideños en Poblados navideños de los tres distritos, Mijas, del 19 de diciembre al 3 de enero.",
+    "schedule_unconfirmed": false,
+    "occurrences": [
+      "2026-12-28",
+      "2027-01-03"
+    ],
+    "interval_kind": "recurring_dates",
+    "schedule_note": "Se celebra únicamente en las fechas indicadas.",
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:13:59+00:00",
+    "origin": "evidencia textual automatizada",
+    "confidence_score": 100,
+    "verification_method": "evidencia textual fuerte",
+    "evidence": "actividad concreta · evento multidía con fechas explícitas · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo · titular coherente con la pista"
+  },
+  {
+    "id": "EVT-40AFEAF59CF6",
+    "title": "Teatro en Familia: «Se busca», en el recinto Eduardo Ocón",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "12:00",
+    "town": "Málaga",
+    "venue": "Recinto Eduardo Ocón",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Gratis",
+    "duration_minutes": null,
+    "address": "Parque de Málaga",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/teatro-en-familia-se-busca-en-el-recinto-eduardo-ocon-ox2sz",
+        "quote": "Parque de Málaga",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/teatro-en-familia-se-busca-en-el-recinto-eduardo-ocon-ox2sz",
+    "status": "publicada_en_fuente",
+    "details": "Teatro familiar de Sésamo Teatro, con entrada libre, dentro del ciclo navideño Teatro en Familia del Parque de Málaga.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-IA-389707C440",
     "title": "Visita de princesas en Mijas Pueblo",
     "start": "2026-12-28",
     "end": "2026-12-28",
     "time": "17:00",
     "town": "Mijas",
-    "venue": "Plaza Virgen de la Peña",
+    "venue": "Plaza Virgen de la Peña, Mijas Pueblo",
     "category": "Otros planes familiares",
     "age_min": null,
     "age_max": null,
@@ -2477,14 +2352,128 @@
     "audience": "Infantil y familiar",
     "source_name": "Ayuntamiento de Mijas",
     "source_url": "https://www.mijas.es/wp-content/uploads/2026/11/Mijas-un-cuento-de-Navidad_Def_digital-1-2.pdf#page=9",
-    "secondary_sources": [],
+    "secondary_sources": [
+      "https://informalaga.es/agenda/visita-de-princesas-en-mijas-pueblo-hdjvy"
+    ],
     "details": "Visita de princesas el 28 de diciembre, parte de las visitas de personajes del programa infantil municipal.",
     "evidence": "Visita de princesas el 28 de diciembre, parte de las visitas de personajes del programa infantil municipal.",
     "first_seen": "2026-12-05",
-    "last_checked": "2026-12-05T09:08:16+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
-    "status": "publicada_en_fuente"
+    "status": "publicada_en_fuente",
+    "duration_minutes": null,
+    "address": "Plaza Virgen de la Peña, Mijas Pueblo",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/visita-de-princesas-en-mijas-pueblo-hdjvy",
+        "quote": "Plaza Virgen de la Peña, Mijas Pueblo",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "aliases": [
+      "EVT-C5999318B224"
+    ]
+  },
+  {
+    "id": "EVT-4E0350C1B161",
+    "title": "Visita del Cartero Real en Av. Pedro Salinas",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "17:00",
+    "town": "Málaga",
+    "venue": "Av. Pedro Salinas",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Av. Pedro Salinas",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/visita-del-cartero-real-en-av-pedro-salinas-2026-12-28",
+        "quote": "Av. Pedro Salinas",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/visita-del-cartero-real-en-av-pedro-salinas-2026-12-28",
+    "status": "publicada_en_fuente",
+    "details": "Visita del Cartero Real para que los más pequeños entreguen sus cartas.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-C87020AC242A",
+    "title": "«La Magia de la Navidad» en La Malagueta",
+    "start": "2026-12-28",
+    "end": "2026-12-28",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "Sede de la AV de La Malagueta (Hospital Noble)",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Plaza del General Torrijos, 2",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/la-magia-de-la-navidad-en-la-malagueta-wnixi",
+        "quote": "Plaza del General Torrijos, 2",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/la-magia-de-la-navidad-en-la-malagueta-wnixi",
+    "status": "publicada_en_fuente",
+    "details": "«La Magia de la Navidad», de la Asociación de Vecinos de La Malagueta, el lunes 28 de diciembre de 10:00 a 14:00 y de 17:00 a 19:00 en su sede del Hospital Noble.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-0B4C3DE3F287",
+    "title": "Campamento infantil ¡Imaginando mundos! en el MUCAC La Coracha (segunda semana)",
+    "start": "2026-12-29",
+    "end": "2026-12-30",
+    "time": "10:15",
+    "town": "Málaga",
+    "venue": "MUCAC La Coracha",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/campamento-infantil-imaginando-mundos-en-el-mucac-la-coracha-segund-m1ppi",
+    "status": "pendiente",
+    "details": "Segunda semana del campamento que combina visitas a las exposiciones con talleres prácticos.",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-B889B54D5A",
@@ -2547,7 +2536,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -2576,7 +2565,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -2630,9 +2619,48 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-5F6D408A2E5F",
+    "title": "Museo de Navidad. La Navidad y sus sentidos, en el Museo Carmen Thyssen",
+    "start": "2026-12-29",
+    "end": "2026-12-30",
+    "time": "10:00",
+    "town": "Málaga",
+    "venue": "Museo Carmen Thyssen Málaga",
+    "category": "Talleres y aprendizaje",
+    "age_min": 5,
+    "age_max": 12,
+    "age_label": "5–12 años",
+    "price_label": "20 EUR",
+    "duration_minutes": null,
+    "address": "Plaza Carmen Thyssen (C/ Compañía, 10)",
+    "reservation_url": "https://ventaonline.carmenthyssenmalaga.org/reservarEntradas.aspx?m=ACTIVIDADES&opc=1587&lg=es-ES&ca=1",
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/museo-de-navidad-la-navidad-y-sus-sentidos-en-el-museo-carmen-thysse-wfmya",
+        "quote": "Plaza Carmen Thyssen (C/ Compañía, 10)",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://informalaga.es/agenda/museo-de-navidad-la-navidad-y-sus-sentidos-en-el-museo-carmen-thysse-wfmya",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/museo-de-navidad-la-navidad-y-sus-sentidos-en-el-museo-carmen-thysse-wfmya",
+    "status": "pendiente",
+    "details": "Dos mañanas de talleres navideños sobre los sentidos para niños de 5 a 12 años en el Museo Carmen Thyssen.",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-IA-14C9441C43",
@@ -2709,9 +2737,37 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-4C9380D7E5E0",
+    "title": "Poblado Navideño de Álora",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "11:00",
+    "town": "Álora",
+    "venue": "Mirador de la Plaza de la Legión",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/poblado-navideno-de-alora-wutnp",
+    "status": "publicada_en_fuente",
+    "details": "Apertura del Poblado Navideño con atracciones infantiles en el mirador de la Plaza de la Legión.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-C56CF9378BD7",
@@ -2738,7 +2794,86 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-TXT-A8F144AAFF",
+    "title": "TEATRO FAMILIAR DE NAVIDAD",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "12:00",
+    "town": "Benalmádena",
+    "venue": "Por confirmar",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_required": null,
+    "reservation_url": null,
+    "field_sources": {
+      "start": {
+        "source_url": "https://www.benalmadena.es/agenda/A8136/TEATRO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "da Mensual Semanal Hoy Diary in English Calendario de Actividades Delegación de cultura TEATRO FAMILIAR DE NAVIDAD 29/12/2026 Compartir Localización : Casa de la Cultura TEATRO FAM",
+        "evidence": "Fecha futura explícita vinculada al evento."
+      },
+      "town": {
+        "source_url": "https://www.benalmadena.es/agenda/A8136/TEATRO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "Benalmádena",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
+      },
+      "audience": {
+        "source_url": "https://www.benalmadena.es/agenda/A8136/TEATRO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
+      }
+    },
+    "audience": "Infantil y familiar",
+    "source_name": "Ayuntamiento Benalmádena",
+    "source_url": "https://www.benalmadena.es/agenda/A8136/TEATRO-FAMILIAR-DE-NAVIDAD.html",
+    "status": "publicada_en_fuente",
+    "details": "Información y acceso a los servicios del Ayuntamiento de Benalmádena (Málaga - Costa del Sol - Andalucía). Sede Electrónica, Transparencia, Redes sociales, Información y búsqueda sobre Alojamientos, Puntos de Interés, Videos, Imágenes del Municipio, su Historia, Meteorología, Geografía, etc.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "interval_kind": null,
+    "schedule_note": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:14:11+00:00",
+    "origin": "evidencia textual automatizada",
+    "confidence_score": 95,
+    "verification_method": "evidencia textual fuerte",
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
+  },
+  {
+    "id": "EVT-435725ADA564",
+    "title": "Taller de Navidad de la Cofradía de Zamarrilla",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "17:30",
+    "town": "Málaga",
+    "venue": "Casa Hermandad de Zamarrilla",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/taller-de-navidad-de-la-cofradia-de-zamarrilla-2026-12-29",
+    "status": "publicada_en_fuente",
+    "details": "Tarde de convivencia y manualidades navideñas para los más pequeños.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -2775,6 +2910,84 @@
     ],
     "interval_kind": "recurring_dates",
     "schedule_note": "Solo los días concretos indicados."
+  },
+  {
+    "id": "EVT-BA7729799F42",
+    "title": "Visita del Cartero Real en Pl. Monseñor Bocanegra",
+    "start": "2026-12-29",
+    "end": "2026-12-29",
+    "time": "17:00",
+    "town": "Málaga",
+    "venue": "Pl. Monseñor Bocanegra",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "InforMálaga",
+    "source_url": "https://informalaga.es/agenda/visita-del-cartero-real-en-pl-monsenor-bocanegra-2026-12-29",
+    "status": "publicada_en_fuente",
+    "details": "Visita del Cartero Real para que los más pequeños entreguen sus cartas.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-TXT-4B91B77EE0",
+    "title": "CONCIERTO FAMILIAR DE NAVIDAD",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
+    "time": "12:00",
+    "town": "Benalmádena",
+    "venue": "Por confirmar",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_required": null,
+    "reservation_url": null,
+    "field_sources": {
+      "start": {
+        "source_url": "https://www.benalmadena.es/agenda/A8137/CONCIERTO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "Mensual Semanal Hoy Diary in English Calendario de Actividades Delegación de cultura CONCIERTO FAMILIAR DE NAVIDAD 30/12/2026 Compartir Localización : Casa de la Cultura CONCERTO F",
+        "evidence": "Fecha futura explícita vinculada al evento."
+      },
+      "town": {
+        "source_url": "https://www.benalmadena.es/agenda/A8137/CONCIERTO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "Benalmádena",
+        "evidence": "Municipio mencionado en el titular, entradilla o contexto inmediato de la fecha."
+      },
+      "audience": {
+        "source_url": "https://www.benalmadena.es/agenda/A8137/CONCIERTO-FAMILIAR-DE-NAVIDAD.html",
+        "quote": "infantil/familiar",
+        "evidence": "El evento se presenta explícitamente como infantil o familiar."
+      }
+    },
+    "audience": "Infantil y familiar",
+    "source_name": "Ayuntamiento Benalmádena",
+    "source_url": "https://www.benalmadena.es/agenda/A8137/CONCIERTO-FAMILIAR-DE-NAVIDAD.html",
+    "status": "publicada_en_fuente",
+    "details": "Información y acceso a los servicios del Ayuntamiento de Benalmádena (Málaga - Costa del Sol - Andalucía). Sede Electrónica, Transparencia, Redes sociales, Información y búsqueda sobre Alojamientos, Puntos de Interés, Videos, Imágenes del Municipio, su Historia, Meteorología, Geografía, etc.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "interval_kind": null,
+    "schedule_note": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:14:11+00:00",
+    "origin": "evidencia textual automatizada",
+    "confidence_score": 95,
+    "verification_method": "evidencia textual fuerte",
+    "evidence": "actividad concreta · fecha futura explícita · público infantil/familiar · municipio malagueño explícito · fuente aprobada del catálogo"
   },
   {
     "id": "EVT-1F5924BD9457",
@@ -2896,7 +3109,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-16",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3008,9 +3221,43 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-E2A5F9D2946D",
+    "title": "Campanadas infantiles en Pizarra",
+    "start": "2026-12-31",
+    "end": "2026-12-31",
+    "time": "11:00",
+    "town": "Pizarra",
+    "venue": "Plaza de la Cultura",
+    "category": "Talleres y aprendizaje",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Plaza de la Cultura",
+    "reservation_url": null,
+    "field_sources": {
+      "address": {
+        "source_url": "https://informalaga.es/agenda/campanadas-infantiles-en-pizarra-2026-12-31",
+        "quote": "Plaza de la Cultura",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/campanadas-infantiles-en-pizarra-2026-12-31",
+    "status": "publicada_en_fuente",
+    "details": "Fiesta de Fin de Año para los más pequeños, con campanadas, música y muñecos de animación en la plaza de la Cultura.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:14:21+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-F447A1311A73",
@@ -3037,7 +3284,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3066,7 +3313,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3095,7 +3342,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3124,7 +3371,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": [],
     "aliases": [
@@ -3156,7 +3403,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3185,7 +3432,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3214,7 +3461,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3243,7 +3490,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3272,7 +3519,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3301,7 +3548,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3330,7 +3577,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3359,8 +3606,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-273B872937D4",
@@ -3387,7 +3635,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3416,8 +3664,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-ED2AE632A8E8",
@@ -3444,7 +3693,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3473,7 +3722,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3513,7 +3762,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-19",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3542,7 +3791,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3621,7 +3870,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3650,7 +3899,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3679,7 +3928,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3708,7 +3957,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3737,7 +3986,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3772,7 +4021,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3801,8 +4050,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-6AFA56DFD8C0",
@@ -3908,7 +4158,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3937,7 +4187,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -3977,8 +4227,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-9822A5E62089",
@@ -4005,7 +4256,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4034,7 +4285,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": [],
     "aliases": [
@@ -4066,9 +4317,37 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
+  },
+  {
+    "id": "EVT-996BBCFE9405",
+    "title": "Torneo de fútbol 3x3 familiar en Almáchar",
+    "start": "2027-01-03",
+    "end": "2027-01-03",
+    "time": "10:30",
+    "town": "Almáchar",
+    "venue": "Campo de fútbol María Ruiz Gámez",
+    "category": "Otros planes familiares",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": null,
+    "reservation_url": null,
+    "field_sources": {},
+    "audience": "Consultar organizador",
+    "source_name": "Radar · informalaga.es",
+    "source_url": "https://informalaga.es/agenda/torneo-de-futbol-3x3-familiar-en-almachar-lxas0",
+    "status": "publicada_en_fuente",
+    "details": "Torneo de fútbol 3x3 en familia.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T17:14:21+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-GTM-9326F20A3141",
@@ -4093,7 +4372,7 @@
     "details": "UNA VIDA DE PRINCESAS, EL MUSICAL EN MÁLAGA en Auditorio AM | GTM - Málaga Inicio ¿Qué es? Eventos La Sala Contacto UNA VIDA DE PRINCESAS, EL MUSICAL EN MÁLAGA GTM - Málaga domingo, 03 de enero de 2027 18:30h Auditorio AM Av de Sor Teresa Prat, 51, Carretera de Cádiz, 29003 Málaga, España \"Una vida de princesas, el musical\" Para recuperar sus finales felices, las protagonistas deben superar varias pruebas y descubrir quién está detrás del enredo",
     "schedule_unconfirmed": false,
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-27T13:39:22+00:00",
+    "last_checked": "2026-12-28T17:10:12+00:00",
     "origin": "programación oficial GTM (HTML verificado)",
     "secondary_sources": []
   },
@@ -4133,7 +4412,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-30",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4187,7 +4466,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4216,7 +4495,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4245,7 +4524,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4285,7 +4564,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-23",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4314,7 +4593,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4343,7 +4622,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4372,8 +4651,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-774446C866",
@@ -4398,7 +4678,7 @@
     "details": "Espectáculo familiar de temática K-pop con dos pases confirmados. Entradas a 12 €. La magia de las guerreras kpop llega al Centro Cultural Villa de Nerja el lunes 4 de enero de 2027, con pases a las 17:00 y a las 20:00. Un espectáculo familiar para las vísperas de Reyes. Entradas a 12 €.",
     "evidence": "TakaTicket confirma 4 de enero de 2027 a las 17:00 en Centro Cultural Villa de Nerja como espectáculo familiar; Crónicas de la Axarquía confirma fecha, recinto, público y dos funciones a las 17:00 y 20:00.",
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -4445,7 +4725,7 @@
     "details": "Espectáculo visual y musical sobre una niña que explora un mundo de colores inspirado en Picasso. Entrada libre.",
     "evidence": "Programa municipal Teatro en Familia 2026–2027, páginas 21 y 27, confirma 'La mirada de Lino' de Acuario Teatro el lunes 4 de enero de 2027, teatro infantil y familiar a las 12:00 en Eduardo Ocón.",
     "first_seen": "2026-10-30",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -4495,7 +4775,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4549,7 +4829,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4578,7 +4858,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4607,7 +4887,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4672,7 +4952,7 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4748,7 +5028,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4777,7 +5057,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4806,7 +5086,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4835,7 +5115,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4861,7 +5141,7 @@
     "details": "Cabalgata de los Reyes Magos, celebración tradicional para los pequeños, con salida a las 16 horas.",
     "evidence": "Cabalgata de los Reyes Magos, celebración tradicional para los pequeños, con salida a las 16 horas.",
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "Investigación IA independiente, con fuente",
     "discovery_channel": "ai_independent",
     "status": "publicada_en_fuente",
@@ -4900,7 +5180,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4935,8 +5215,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-676D1CB56885",
@@ -4963,7 +5244,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -4992,8 +5273,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-8B808498694E",
@@ -5020,7 +5302,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5055,7 +5337,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5090,8 +5372,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-B9509756E8CA",
@@ -5118,7 +5401,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5147,8 +5430,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-8364DB6E4038",
@@ -5175,7 +5459,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5204,8 +5488,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-42FD70C44A3E",
@@ -5238,7 +5523,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5267,8 +5552,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-719B4DBED326",
@@ -5324,7 +5610,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5353,7 +5639,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5382,7 +5668,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-11-02",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5411,8 +5697,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:12+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:18+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-B930574BDE0B",
@@ -5439,7 +5726,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5468,7 +5755,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5579,7 +5866,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5608,7 +5895,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:12+00:00",
+    "last_checked": "2026-12-28T16:59:18+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -5648,8 +5935,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-CCDCEB2A582E",
@@ -5687,8 +5975,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-30328A3D44E0",
@@ -5726,8 +6015,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-26817A944F83",
@@ -5765,8 +6055,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-BA9448247779",
@@ -5804,8 +6095,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-3E6F00BEBE8E",
@@ -5843,8 +6135,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-2CD6B55ABF6F",
@@ -5882,8 +6175,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-174D2EB104A1",
@@ -5921,7 +6215,47 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-5124EB7236E1",
+    "title": "Tula",
+    "start": "2027-01-13",
+    "end": "2027-01-13",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Cervantes",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "27 EUR",
+    "duration_minutes": null,
+    "address": "C. Ramos Marín, s/n",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/tula-2384",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/tula-cervantes-malaga",
+        "quote": "C. Ramos Marín, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/tula-cervantes-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/tula-cervantes-malaga",
+    "status": "publicada_en_fuente",
+    "details": "Tula, la primera adaptación al teatro de «La tía Tula» de Miguel de Unamuno, se representa en el Teatro Cervantes de Málaga el miércoles 13 de enero de 2027 a las 20:00, dentro del 44 Festival de Teatro de Málaga. María José Goyanes interpreta a Gertrudis, Tula. Tras la muerte de su hermana Rosa, r",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld"
   },
   {
@@ -5999,8 +6333,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-4F8CD0C26A30",
@@ -6038,8 +6373,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-60BB8BAC6629",
@@ -6077,8 +6413,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-12849D40EBC8",
@@ -6116,8 +6453,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-300B5F3E4D89",
@@ -6155,7 +6493,47 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-9ECBD8969BDB",
+    "title": "YERMA",
+    "start": "2027-01-16",
+    "end": "2027-01-17",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Cervantes",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "15.36 EUR",
+    "duration_minutes": null,
+    "address": "C. Ramos Marín, s/n",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/yerma-2326",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/yerma-cervantes-malaga",
+        "quote": "C. Ramos Marín, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/yerma-cervantes-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/yerma-cervantes-malaga",
+    "status": "pendiente",
+    "details": "Yerma, de Federico García Lorca, se representa en el Teatro Cervantes de Málaga el 16 de enero a las 20:00 y el 17 de enero de 2027 a las 19:00, dentro del ciclo Teatro en Femenino. Una producción del Teatro Español y Amor al Teatro con versión y dirección de Eduardo Vasco. Yerma desea con todas su",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld"
   },
   {
@@ -6233,8 +6611,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-30F01BE627A5",
@@ -6272,8 +6651,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-60F15A130F26",
@@ -6311,7 +6691,47 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-A9638258D67F",
+    "title": "SINÉ",
+    "start": "2027-01-18",
+    "end": "2027-01-20",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Echegaray",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "24 EUR",
+    "duration_minutes": null,
+    "address": "C. Echegaray, 6",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/sine-2348",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/sine-echegaray-malaga",
+        "quote": "C. Echegaray, 6",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/sine-echegaray-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/sine-echegaray-malaga",
+    "status": "pendiente",
+    "details": "Siné, de Teatro del Gato, se representa en el Teatro Echegaray de Málaga del 18 al 20 de enero de 2027 a las 20:00. A partir de un relato de José Antonio Sánchez Gómez nacido de un cuaderno comprado en París, la obra cuenta la historia de amor y muerte de dos jóvenes japoneses: Adokirou, que se ded",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld"
   },
   {
@@ -6351,6 +6771,45 @@
     "occurrences": null,
     "first_seen": "2026-12-24",
     "last_checked": "2026-12-24T14:07:03+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-5AF238D31EAD",
+    "title": "GOLA",
+    "start": "2027-01-20",
+    "end": "2027-01-20",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Cervantes",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "30.72 EUR",
+    "duration_minutes": null,
+    "address": "C. Ramos Marín, s/n",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/gola-2192",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/gola-cervantes-malaga",
+        "quote": "C. Ramos Marín, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/gola-cervantes-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/gola-cervantes-malaga",
+    "status": "publicada_en_fuente",
+    "details": "Gola, de Oriol Pla y Pau Matas Nogué, se representa en el Teatro Cervantes de Málaga el miércoles 20 de enero de 2027 a las 20:00. Un espectáculo multidisciplinar sobre la gula entendida como la necesidad, casi un vicio, de tragar todo lo que deseamos o lo que nos hacen desear. Su protagonista no p",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld"
   },
   {
@@ -6428,47 +6887,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
-  },
-  {
-    "id": "EVT-43CA37C17C18",
-    "title": "UNO",
-    "start": "2027-01-21",
-    "end": "2027-01-21",
-    "time": "20:00",
-    "town": "Málaga",
-    "venue": "Teatro Echegaray",
-    "category": "Teatro y espectáculos",
-    "age_min": null,
-    "age_max": null,
-    "age_label": "Edad sin confirmar",
-    "price_label": "24 EUR",
-    "duration_minutes": null,
-    "address": "C. Echegaray, 6",
-    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/uno-2201",
-    "field_sources": {
-      "address": {
-        "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
-        "quote": "C. Echegaray, 6",
-        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
-      },
-      "reservation_url": {
-        "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
-        "quote": "Enlace de oferta para la sesión",
-        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
-      }
-    },
-    "audience": "Consultar organizador",
-    "source_name": "Teatro Málaga",
-    "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
-    "status": "publicada_en_fuente",
-    "details": "Uno, del actor malagueño Miguel Muñoz Zurita, se representa en el Teatro Echegaray de Málaga el jueves 21 de enero de 2027 a las 20:00. Con este montaje cierra su trilogía sobre la familia, tras Tres y Dos. Esta vez el foco está en la familia elegida, la que no nos llega por sangre. Desde una habit",
-    "schedule_unconfirmed": false,
-    "occurrences": null,
-    "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-EC8D8A3EB0AD",
@@ -6503,6 +6924,48 @@
     "source_url": "https://teatromalaga.com/cartelera/uno-teatro-echegaray",
     "status": "publicada_en_fuente",
     "details": "UNO (teatro) llega a Teatro Echegaray el jueves 21 de enero de 2027. Dentro de la cartelera de teatro de Málaga. La venta de entradas está abierta en Unientradas, desde 24 €.",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-24",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": [
+      "https://teatromalaga.com/cartelera/uno-echegaray-malaga"
+    ]
+  },
+  {
+    "id": "EVT-43CA37C17C18",
+    "title": "UNO",
+    "start": "2027-01-21",
+    "end": "2027-01-21",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Echegaray",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "24 EUR",
+    "duration_minutes": null,
+    "address": "C. Echegaray, 6",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/uno-2201",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
+        "quote": "C. Echegaray, 6",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/uno-echegaray-malaga",
+    "status": "publicada_en_fuente",
+    "details": "Uno, del actor malagueño Miguel Muñoz Zurita, se representa en el Teatro Echegaray de Málaga el jueves 21 de enero de 2027 a las 20:00. Con este montaje cierra su trilogía sobre la familia, tras Tres y Dos. Esta vez el foco está en la familia elegida, la que no nos llega por sangre. Desde una habit",
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
@@ -6545,8 +7008,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-4259722B125C",
@@ -6584,8 +7048,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-DB4452F12C1B",
@@ -6623,8 +7088,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-32C3E02B9BC0",
@@ -6662,8 +7128,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-D0A8C42C2A95",
@@ -6794,7 +7261,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -6834,8 +7301,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-C3E58E1D5266",
@@ -6873,7 +7341,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -6913,7 +7381,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-07",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -6953,8 +7421,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-BEC8457BA582",
@@ -6992,8 +7461,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-ADA0B66B9A87",
@@ -7031,8 +7501,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-5CE550E88764",
@@ -7070,7 +7541,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-14",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -7110,7 +7581,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-17",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -7150,8 +7621,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-8A1ADADCEED6",
@@ -7189,8 +7661,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-C74AFCAFD7",
@@ -7253,7 +7726,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -7293,8 +7766,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-FD2C026E3EA4",
@@ -7332,8 +7806,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-1C3CE22A7C3E",
@@ -7371,8 +7846,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-EA2B4375E09C",
@@ -7410,8 +7886,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-IA-A4FBF6AF72",
@@ -7474,8 +7951,9 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-586333EF18F9",
@@ -7513,7 +7991,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -7553,7 +8031,86 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-21",
-    "last_checked": "2026-12-21T09:45:29+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
+  },
+  {
+    "id": "EVT-9FB2EFCA6223",
+    "title": "Con mucho clown 2",
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "time": "12:00",
+    "town": "Málaga",
+    "venue": "Auditorio Eduardo Ocón",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "Por confirmar",
+    "duration_minutes": null,
+    "address": "Paseo del Parque, s/n",
+    "reservation_url": "https://cultura.malaga.eu/opencms/export/sites/cultura/.content/galerias/documentos/TEATRO-EN-FAMILIA-2026-2027.pdf",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/con-mucho-clown-2-auditorio-eduardo-ocon-malaga",
+        "quote": "Paseo del Parque, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/con-mucho-clown-2-auditorio-eduardo-ocon-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/con-mucho-clown-2-auditorio-eduardo-ocon-malaga",
+    "status": "publicada_en_fuente",
+    "details": "Con mucho clown 2 llega al Auditorio Eduardo Ocón, en el Paseo del Parque de Málaga, el domingo 28 de febrero de 2027 a las 12:00, dentro del ciclo municipal de teatro gratis «Teatro en Familia» (Los domingos en el Ocón). Lo pone en escena Petit Teatro. Nasu y Basi, dos payasos desternillantes, des",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-C9CDF6EA8196",
+    "title": "La Sirenita, Tributo Musical",
+    "start": "2027-02-28",
+    "end": "2027-02-28",
+    "time": "00:00",
+    "town": "Málaga",
+    "venue": "Teatro ESAD",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "19.85 EUR",
+    "duration_minutes": null,
+    "address": "Calle Béla Bartók, 2",
+    "reservation_url": "https://www.awin1.com/cread.php?awinmid=13034&awinaffid=2915561&clickref=&ued=https%3A%2F%2Fwww.elcorteingles.es%2Fentradas%2Fen-familia%2Fentradas-la-sirenita-tributo-musical-malaga%2F",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/la-sirenita-tributo-musical-teatro-esad",
+        "quote": "Calle Béla Bartók, 2",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/la-sirenita-tributo-musical-teatro-esad",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/la-sirenita-tributo-musical-teatro-esad",
+    "status": "publicada_en_fuente",
+    "details": "La Sirenita, Tributo Musical sube al escenario del Teatro ESAD de Málaga el 28 de febrero de 2027 como espectáculo para toda la familia. Es un homenaje musical a la película de Disney que sigue a Ariel, una joven sirena que sueña con explorar el mundo humano y cuenta con la ayuda de sus inseparables",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld"
   },
   {
@@ -7610,6 +8167,45 @@
     ]
   },
   {
+    "id": "EVT-FDD3402F4CD2",
+    "title": "Lala Soul y la canción mágica",
+    "start": "2027-03-06",
+    "end": "2027-03-07",
+    "time": "19:00",
+    "town": "Málaga",
+    "venue": "Teatro Cánovas",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "8 EUR",
+    "duration_minutes": null,
+    "address": "Pl. del Ejido, 5",
+    "reservation_url": "https://teatrocanovas.sacatuentrada.es/es/entradas/lala-soul-y-la-cancion-magica",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/lala-soul-y-la-cancion-magica-canovas-malaga",
+        "quote": "Pl. del Ejido, 5",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/lala-soul-y-la-cancion-magica-canovas-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/lala-soul-y-la-cancion-magica-canovas-malaga",
+    "status": "pendiente",
+    "details": "Lala Soul y la canción mágica, de Dharma Producciones, se representa en el Teatro Cánovas de Málaga el sábado 6 de marzo a las 19:00 y el domingo 7 de marzo de 2027 a las 12:00. A Lala Soul le encanta cantar, pero la presión por encajar le ha hecho dudar de sí misma. Cuando gana un sorteo para cant",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld"
+  },
+  {
     "id": "EVT-B58BD3B0F0C1",
     "title": "OFM · Glinka, Tchaikovsky, Stravinski y Falla",
     "start": "2027-03-11",
@@ -7645,8 +8241,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-9035F843AD54",
@@ -7684,7 +8281,7 @@
     "schedule_unconfirmed": false,
     "occurrences": null,
     "first_seen": "2026-12-06",
-    "last_checked": "2026-12-24T14:07:03+00:00",
+    "last_checked": "2026-12-28T16:59:09+00:00",
     "origin": "json-ld",
     "secondary_sources": []
   },
@@ -7724,8 +8321,9 @@
     "schedule_unconfirmed": true,
     "occurrences": null,
     "first_seen": "2026-12-24",
-    "last_checked": "2026-12-24T14:07:03+00:00",
-    "origin": "json-ld"
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld",
+    "secondary_sources": []
   },
   {
     "id": "EVT-TXT-C322038987",
@@ -7784,6 +8382,84 @@
     "secondary_sources": [
       "https://saposyprincesas.elmundo.es/consejos/actualidad/planes-ninos-malaga-octubre"
     ]
+  },
+  {
+    "id": "EVT-AB729C6902DF",
+    "title": "EL REY DE LA FARÁNDULA",
+    "start": "2027-03-29",
+    "end": "2027-03-29",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Cervantes",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "27.65 EUR",
+    "duration_minutes": null,
+    "address": "C. Ramos Marín, s/n",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/el-rey-de-la-farandula-2320",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/el-rey-de-la-farandula-cervantes-malaga",
+        "quote": "C. Ramos Marín, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/el-rey-de-la-farandula-cervantes-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/el-rey-de-la-farandula-cervantes-malaga",
+    "status": "publicada_en_fuente",
+    "details": "El rey de la farándula, de y con Ángel Ruiz, se representa en el Teatro Cervantes de Málaga el lunes 29 de marzo de 2027 a las 20:00. Un cabaré del Siglo de Oro en la corte de Felipe IV, el reinado que vio brillar a Lope, Calderón, Quevedo y Velázquez y, a la vez, el principio del declive del Imper",
+    "schedule_unconfirmed": false,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld"
+  },
+  {
+    "id": "EVT-B0C9B6B5E4BE",
+    "title": "EL CLUB DE LOS POETAS MUERTOS",
+    "start": "2027-03-30",
+    "end": "2027-03-31",
+    "time": "20:00",
+    "town": "Málaga",
+    "venue": "Teatro Cervantes",
+    "category": "Teatro y espectáculos",
+    "age_min": null,
+    "age_max": null,
+    "age_label": "Edad sin confirmar",
+    "price_label": "14.34 EUR",
+    "duration_minutes": null,
+    "address": "C. Ramos Marín, s/n",
+    "reservation_url": "https://www.teatrocervantes.com/es/genero/teatro/44-festival-de-teatro/el-club-de-los-poetas-muertos-2257",
+    "field_sources": {
+      "address": {
+        "source_url": "https://teatromalaga.com/cartelera/el-club-de-los-poetas-muertos-cervantes-malaga",
+        "quote": "C. Ramos Marín, s/n",
+        "evidence": "Campo streetAddress publicado en la ficha JSON-LD del evento."
+      },
+      "reservation_url": {
+        "source_url": "https://teatromalaga.com/cartelera/el-club-de-los-poetas-muertos-cervantes-malaga",
+        "quote": "Enlace de oferta para la sesión",
+        "evidence": "El campo offers.url dirige a la oferta anunciada para esta actividad."
+      }
+    },
+    "audience": "Consultar organizador",
+    "source_name": "Teatro Málaga",
+    "source_url": "https://teatromalaga.com/cartelera/el-club-de-los-poetas-muertos-cervantes-malaga",
+    "status": "pendiente",
+    "details": "El club de los poetas muertos, con Juanjo Artero, se representa en el Teatro Cervantes de Málaga el 30 y 31 de marzo de 2027 a las 20:00. La adaptación teatral firmada por Tom Schulman, ganador del Óscar por el guion de la película, lleva a escena la historia del profesor John Keating y sus alumnos",
+    "schedule_unconfirmed": true,
+    "occurrences": null,
+    "first_seen": "2026-12-28",
+    "last_checked": "2026-12-28T16:59:09+00:00",
+    "origin": "json-ld"
   },
   {
     "id": "EVT-TXT-5EE0B90450",

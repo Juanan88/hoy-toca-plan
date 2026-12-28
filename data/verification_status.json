@@ -1,14 +1,20 @@
 {
-  "last_run": "2026-12-27T13:43:04+00:00",
+  "last_run": "2026-12-28T17:14:25+00:00",
   "examined": 30,
-  "new_published_events": 1,
-  "jsonld_published": 1,
-  "text_published": 0,
+  "new_published_events": 7,
+  "jsonld_published": 3,
+  "text_published": 4,
   "published_event_ids": [
-    "EVT-1F5924BD9457"
+    "EVT-D4D8FCE36CF4",
+    "EVT-TXT-8C8B772106",
+    "EVT-TXT-6682C9A5C4",
+    "EVT-TXT-A8F144AAFF",
+    "EVT-TXT-4B91B77EE0",
+    "EVT-E2A5F9D2946D",
+    "EVT-996BBCFE9405"
   ],
-  "high_priority_pending": 0,
+  "high_priority_pending": 1,
   "inaccessible": 0,
-  "total_events": 254,
+  "total_events": 249,
   "method": "JSON-LD preferente + evidencia textual ≥90/100 con fuente aprobada o corroboración independiente; respeta robots.txt"
 }
