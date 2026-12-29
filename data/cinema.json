@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T15:44:41+00:00",
+  "updated_at": "2026-12-29T17:13:54+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -37,6 +37,16 @@
         },
         {
           "date": "2027-01-01",
+          "cinema": "Kinépolis La Cañada",
+          "town": "Marbella",
+          "times": [
+            "17:40",
+            "19:45"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-01",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
@@ -54,6 +64,17 @@
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "17:15",
+            "18:00",
+            "20:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-01",
@@ -116,6 +137,20 @@
         },
         {
           "date": "2027-01-02",
+          "cinema": "Kinépolis La Cañada",
+          "town": "Marbella",
+          "times": [
+            "12:15",
+            "12:30",
+            "14:40",
+            "15:50",
+            "18:15",
+            "20:40"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-02",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
@@ -135,6 +170,17 @@
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:45",
+            "18:00",
+            "20:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-02",
@@ -197,6 +243,16 @@
             "22:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Kinépolis La Cañada",
+          "town": "Marbella",
+          "times": [
+            "12:15",
+            "14:40"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
         {
           "date": "2027-01-03",
@@ -223,6 +279,18 @@
         },
         {
           "date": "2027-01-03",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "12:10",
+            "15:45",
+            "18:00",
+            "20:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-03",
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
@@ -285,6 +353,20 @@
         },
         {
           "date": "2027-01-04",
+          "cinema": "Kinépolis La Cañada",
+          "town": "Marbella",
+          "times": [
+            "12:15",
+            "12:25",
+            "14:40",
+            "15:45",
+            "18:15",
+            "20:40"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-04",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
@@ -304,6 +386,17 @@
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:45",
+            "18:00",
+            "20:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-04",
@@ -391,15 +484,6 @@
             "15:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-12-29",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "15:45"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2026-12-29",
@@ -576,6 +660,15 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
         },
         {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:45"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
           "date": "2027-01-03",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
@@ -594,6 +687,15 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
         },
         {
+          "date": "2027-01-03",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:45"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
           "date": "2027-01-04",
           "cinema": "Yelmo Cines Plaza Mayor",
           "town": "Málaga",
@@ -601,6 +703,15 @@
             "16:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:45"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         }
       ],
       "id": "MOV-772C1657086E"
@@ -811,15 +922,6 @@
         },
         {
           "date": "2026-12-29",
-          "cinema": "Kinépolis La Cañada",
-          "town": "Marbella",
-          "times": [
-            "12:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
-        },
-        {
-          "date": "2026-12-29",
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
@@ -843,7 +945,6 @@
           "cinema": "Yelmo Cines Vialia",
           "town": "Málaga",
           "times": [
-            "15:45",
             "18:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
@@ -1074,6 +1175,15 @@
         },
         {
           "date": "2027-01-01",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "17:30"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-01",
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
@@ -1117,6 +1227,15 @@
             "18:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:55"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-02",
@@ -1169,6 +1288,16 @@
         },
         {
           "date": "2027-01-03",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "12:35",
+            "15:55"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-03",
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
@@ -1208,12 +1337,30 @@
         },
         {
           "date": "2027-01-04",
+          "cinema": "Kinépolis La Cañada",
+          "town": "Marbella",
+          "times": [
+            "12:45"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-04",
           "cinema": "Yelmo Cines Plaza Mayor",
           "town": "Málaga",
           "times": [
             "18:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "15:55"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-04",
