@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:14:32+00:00",
+  "updated_at": "2026-12-31T17:09:55+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -513,7 +513,8 @@
           "times": [
             "15:45",
             "16:45",
-            "17:55"
+            "17:55",
+            "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
         },
@@ -548,7 +549,8 @@
           "town": "Rincón de la Victoria",
           "times": [
             "15:45",
-            "18:00"
+            "18:00",
+            "20:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
         },
@@ -605,7 +607,9 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
+            "16:00",
             "18:15",
+            "19:15",
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -691,61 +695,6 @@
             "17:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Multicines Rosaleda",
-          "town": "Málaga",
-          "times": [
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Yelmo Cines Plaza Mayor",
-          "town": "Málaga",
-          "times": [
-            "16:20"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "15:50"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "12:30"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Yelmo Cines Rincón de la Victoria",
-          "town": "Rincón de la Victoria",
-          "times": [
-            "17:30"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:15",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         },
         {
           "date": "2027-01-01",
@@ -874,7 +823,6 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "16:00",
             "18:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
@@ -884,20 +832,9 @@
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
-            "12:05",
-            "15:45",
             "18:00"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:05"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         },
         {
           "date": "2027-01-01",
@@ -1066,58 +1003,18 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
-            "16:00",
             "18:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2026-12-31",
-          "cinema": "Yelmo Cines Plaza Mayor",
-          "town": "Málaga",
-          "times": [
-            "16:50"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "15:55"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
-        },
-        {
-          "date": "2026-12-31",
           "cinema": "mk2 Cines Málaga Nostrum",
           "town": "Málaga",
           "times": [
-            "12:25",
-            "15:45",
             "17:50"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "Yelmo Cines Rincón de la Victoria",
-          "town": "Rincón de la Victoria",
-          "times": [
-            "16:45"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:20",
-            "15:50"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         },
         {
           "date": "2027-01-01",
@@ -1559,6 +1456,15 @@
         },
         {
           "date": "2027-01-06",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-06",
           "cinema": "Yelmo Cines Plaza Mayor",
           "town": "Málaga",
           "times": [
@@ -1617,34 +1523,6 @@
       "source_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica",
       "showtimes": [
         {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "15:45"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "12:20",
-            "16:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines El Ingenio",
-          "town": "Vélez-Málaga",
-          "times": [
-            "12:30"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
-        },
-        {
           "date": "2027-01-01",
           "cinema": "Cines La Verónica",
           "town": "Antequera",
@@ -1850,6 +1728,15 @@
             "17:30"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         }
       ],
       "id": "MOV-F48E7E463787"
@@ -1862,8 +1749,31 @@
         "Comedia"
       ],
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
-      "source_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada",
+      "source_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica",
       "showtimes": [
+        {
+          "date": "2027-01-01",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00",
+            "22:30"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "17:15",
+            "19:15",
+            "21:15",
+            "23:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+        },
         {
           "date": "2027-01-01",
           "cinema": "Kinépolis La Cañada",
@@ -1874,6 +1784,94 @@
             "22:05"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00",
+            "18:00",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "17:00",
+            "19:00",
+            "21:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-01",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "17:15",
+            "19:15",
+            "21:15",
+            "23:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00",
+            "22:30"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "11:55",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
         },
         {
           "date": "2027-01-02",
@@ -1889,6 +1887,98 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
         {
+          "date": "2027-01-02",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00",
+            "18:00",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "12:30",
+            "16:00",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "15:45",
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-02",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "12:25",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "11:55",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+        },
+        {
           "date": "2027-01-03",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
@@ -1900,6 +1990,100 @@
             "22:20"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "12:10",
+            "16:00",
+            "18:00",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "12:05",
+            "16:05",
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "12:30",
+            "16:00",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "15:45",
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-03",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "12:25",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "11:55",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
         },
         {
           "date": "2027-01-04",
@@ -1915,6 +2099,99 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
         {
+          "date": "2027-01-04",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00",
+            "18:00",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "12:30",
+            "16:00",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "15:45",
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-04",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "12:25",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00",
+            "22:30"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "11:55",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+        },
+        {
           "date": "2027-01-05",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
@@ -1928,6 +2205,98 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
         },
         {
+          "date": "2027-01-05",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "15:50",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "12:30",
+            "16:00",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "15:45",
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-05",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "12:25",
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Cines La Verónica",
+          "town": "Antequera",
+          "times": [
+            "17:30",
+            "20:00",
+            "22:30"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "mk2 Cines Miramar",
+          "town": "Fuengirola",
+          "times": [
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+        },
+        {
           "date": "2027-01-06",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
@@ -1937,6 +2306,73 @@
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
+          "times": [
+            "16:00",
+            "18:00",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Yelmo Cines Plaza Mayor",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:05",
+            "20:05"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Yelmo Cines Vialia",
+          "town": "Málaga",
+          "times": [
+            "16:05",
+            "18:10",
+            "20:10"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "mk2 Cines Málaga Nostrum",
+          "town": "Málaga",
+          "times": [
+            "16:00",
+            "18:00",
+            "20:00"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "Yelmo Cines Rincón de la Victoria",
+          "town": "Rincón de la Victoria",
+          "times": [
+            "15:45",
+            "18:20",
+            "20:20"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/rincon-de-la-victoria/yelmo-cines-rincon-de-la-victoria"
+        },
+        {
+          "date": "2027-01-06",
+          "cinema": "mk2 Cines El Ingenio",
+          "town": "Vélez-Málaga",
+          "times": [
+            "16:15",
+            "18:15",
+            "20:15",
+            "22:15"
+          ],
+          "booking_url": "https://www.publicine.net/cartelera-cine/velez-malaga/mk2-cines-el-ingenio"
         }
       ],
       "id": "MOV-1361619D5120"

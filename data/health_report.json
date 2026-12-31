@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T15:03:25.362484+00:00",
+  "generated_at": "2026-12-31T17:09:59.897758+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
     "event": "schedule",
     "schedule_cron": null,
-    "run_id": "52984119663",
+    "run_id": "53005701039",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/52984119663",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/53005701039",
     "job_status": "success"
   },
   "last_success": {
