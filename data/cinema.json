@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:09:55+00:00",
+  "updated_at": "2026-12-31T18:59:20+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -685,16 +685,16 @@
         "Familiar"
       ],
       "family_reason": "Clasificación infantil y temática familiar verificadas en la cartelera.",
-      "source_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar",
+      "source_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda",
       "showtimes": [
         {
           "date": "2026-12-31",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
+          "cinema": "Multicines Rosaleda",
+          "town": "Málaga",
           "times": [
-            "17:30"
+            "16:00"
           ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
+          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
         },
         {
           "date": "2027-01-01",
@@ -823,18 +823,11 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
+            "16:00",
+            "18:00",
             "18:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "18:00"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
         },
         {
           "date": "2027-01-01",
@@ -982,15 +975,6 @@
       "showtimes": [
         {
           "date": "2026-12-31",
-          "cinema": "mk2 Cines Miramar",
-          "town": "Fuengirola",
-          "times": [
-            "17:05"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/fuengirola/mk2-cines-miramar"
-        },
-        {
-          "date": "2026-12-31",
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
@@ -1003,18 +987,11 @@
           "cinema": "Multicines Rosaleda",
           "town": "Málaga",
           "times": [
+            "16:00",
+            "18:00",
             "18:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
-        },
-        {
-          "date": "2026-12-31",
-          "cinema": "mk2 Cines Málaga Nostrum",
-          "town": "Málaga",
-          "times": [
-            "17:50"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/mk2-cines-malaga-nostrum"
         },
         {
           "date": "2027-01-01",
@@ -1792,6 +1769,7 @@
           "times": [
             "16:00",
             "18:00",
+            "19:00",
             "20:10"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/multicines-rosaleda"
