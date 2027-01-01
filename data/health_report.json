@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:48:08.571419+00:00",
+  "generated_at": "2027-01-01T22:15:13.136072+00:00",
   "workflow": {
     "name": "Hoy Toca Plan · motor y publicación segura",
     "event": "schedule",
     "schedule_cron": null,
-    "run_id": "53028000331",
+    "run_id": "53207809363",
     "run_attempt": "1",
-    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/53028000331",
+    "run_url": "https://github.com/Juanan88/hoy-toca-plan-motor/actions/runs/53207809363",
     "job_status": "success"
   },
   "last_success": {
     "full_scan": "2026-12-31T14:44:14+00:00",
-    "radar": "2026-12-31T14:57:37+00:00",
-    "verifier": "2026-12-31T15:01:10+00:00",
-    "cases": "2026-12-31T15:02:44+00:00",
-    "case_investigation": "2026-12-31T15:00:16+00:00"
+    "radar": "2027-01-01T15:11:04+00:00",
+    "verifier": "2027-01-01T15:13:39+00:00",
+    "cases": "2027-01-01T15:14:36+00:00",
+    "case_investigation": "2027-01-01T15:12:52+00:00"
   },
   "catalog": {
-    "events": 218,
+    "events": 199,
     "drift": false
   },
   "radar": {
-    "examined": 1169,
-    "new_candidates": 117,
-    "warnings_count": 0
+    "examined": 594,
+    "new_candidates": 27,
+    "warnings_count": 1
   },
   "verifier": {
     "examined": 30,
     "published": 1,
-    "inaccessible": 1
+    "inaccessible": 6
   },
   "cases": {
-    "total": 515,
-    "investigate": 36,
-    "resolved": 18,
-    "monitor": 230,
-    "low_priority": 228,
+    "total": 527,
+    "investigate": 34,
+    "resolved": 17,
+    "monitor": 226,
+    "low_priority": 246,
     "ai_queue": 20,
-    "high_priority": 36,
-    "stale_high_confidence": 22
+    "high_priority": 34,
+    "stale_high_confidence": 25
   },
   "investigation": {
     "examined": 15,
-    "new_evidence": 24,
+    "new_evidence": 26,
     "skipped_same_day": 15,
     "warnings_count": 0
   },

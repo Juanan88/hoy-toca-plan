@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:00:21+00:00",
+  "updated_at": "2027-01-01T22:15:09+00:00",
   "scope": "Provincia de Málaga · películas infantiles/familiares con sesiones verificadas",
   "movies": [
     {
@@ -39,7 +39,6 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "17:25",
             "19:45"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/marbella/kinepolis-la-canada"
@@ -52,17 +51,6 @@
             "20:15"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2027-01-01",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "17:15",
-            "18:00",
-            "20:15"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-01",
@@ -1043,15 +1031,6 @@
           "booking_url": "https://www.publicine.net/cartelera-cine/antequera/cines-la-veronica"
         },
         {
-          "date": "2027-01-01",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "17:30"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
-        },
-        {
           "date": "2027-01-02",
           "cinema": "Cines La Verónica",
           "town": "Antequera",
@@ -1813,7 +1792,6 @@
           "cinema": "Kinépolis La Cañada",
           "town": "Marbella",
           "times": [
-            "17:20",
             "19:35",
             "22:05"
           ],
@@ -1827,16 +1805,6 @@
             "20:05"
           ],
           "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-plaza-mayor"
-        },
-        {
-          "date": "2027-01-01",
-          "cinema": "Yelmo Cines Vialia",
-          "town": "Málaga",
-          "times": [
-            "18:10",
-            "20:10"
-          ],
-          "booking_url": "https://www.publicine.net/cartelera-cine/malaga/yelmo-cines-vialia-malaga"
         },
         {
           "date": "2027-01-01",
